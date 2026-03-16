@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest Policies</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9d006",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#231f0f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="font-display">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- TopNavBar Component -->
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-4 sm:px-10 py-3 bg-white dark:bg-background-dark dark:border-primary/30">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-3 text-gray-800 dark:text-white">
+                        <div class="size-6 text-primary">
+                            <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-xl font-bold leading-tight tracking-tighter">TechNest</h2>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-9">
+                        <a class="text-gray-800 dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                            href="#">Products</a>
+                        <a class="text-gray-800 dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                            href="#">Builds</a>
+                        <a class="text-gray-800 dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                            href="#">Deals</a>
+                        <a class="text-primary dark:text-primary text-sm font-medium leading-normal"
+                            href="#">Support</a>
+                    </nav>
+                </div>
+                <div class="flex flex-1 justify-end gap-2 sm:gap-4 items-center">
+                    <label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+                        <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                            <div
+                                class="text-gray-500 dark:text-gray-400 flex bg-gray-100 dark:bg-white/10 items-center justify-center pl-3 rounded-l-lg border-r-0">
+                                <span class="material-symbols-outlined" style="font-size: 20px;">search</span>
+                            </div>
+                            <input
+                                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-gray-100 dark:bg-white/10 h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                                placeholder="Search" value="" />
+                        </div>
+                    </label>
+                    <div class="flex gap-2">
+                        <button
+                            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-white/10 text-gray-800 dark:text-white hover:bg-gray-200 dark:hover:bg-white/20 text-sm font-bold">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                        </button>
+                        <button
+                            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-white/10 text-gray-800 dark:text-white hover:bg-gray-200 dark:hover:bg-white/20 text-sm font-bold">
+                            <span class="material-symbols-outlined">account_circle</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+            <main class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5 sm:py-10">
+                <div class="layout-content-container flex flex-col max-w-4xl flex-1 gap-6">
+                    <!-- Breadcrumbs Component -->
+                    <div class="flex flex-wrap gap-2 px-4">
+                        <a class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                            href="#">Home</a>
+                        <span class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <span class="text-gray-900 dark:text-white text-sm font-medium leading-normal">Policies</span>
+                    </div>
+                    <!-- PageHeading Component -->
+                    <div class="flex flex-wrap justify-between gap-3 px-4">
+                        <h1
+                            class="text-gray-900 dark:text-white text-4xl sm:text-5xl font-black leading-tight tracking-tighter">
+                            TechNest Policies</h1>
+                    </div>
+                    <!-- Tabs Component -->
+                    <div class="pb-3 sticky top-0 bg-background-light dark:bg-background-dark z-10">
+                        <div
+                            class="flex border-b border-gray-200 dark:border-white/20 px-4 gap-4 sm:gap-8 overflow-x-auto">
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-gray-900 dark:text-white pb-3 pt-4 whitespace-nowrap"
+                                href="#">
+                                <p class="text-sm sm:text-base font-bold leading-normal tracking-wide">Warranty</p>
+                            </a>
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-3 pt-4 whitespace-nowrap hover:border-b-primary/50 hover:text-gray-800 dark:hover:text-gray-200"
+                                href="#">
+                                <p class="text-sm sm:text-base font-bold leading-normal tracking-wide">Returns</p>
+                            </a>
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-3 pt-4 whitespace-nowrap hover:border-b-primary/50 hover:text-gray-800 dark:hover:text-gray-200"
+                                href="#">
+                                <p class="text-sm sm:text-base font-bold leading-normal tracking-wide">Privacy</p>
+                            </a>
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-3 pt-4 whitespace-nowrap hover:border-b-primary/50 hover:text-gray-800 dark:hover:text-gray-200"
+                                href="#">
+                                <p class="text-sm sm:text-base font-bold leading-normal tracking-wide">Payment</p>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Accordions Component -->
+                    <div class="flex flex-col p-4 gap-2">
+                        <details class="flex flex-col border-t border-gray-200 dark:border-white/20 py-2 group" open="">
+                            <summary class="flex cursor-pointer items-center justify-between gap-6 py-4 list-none">
+                                <h3 class="text-gray-900 dark:text-white text-lg font-bold leading-normal">What is
+                                    Covered?</h3>
+                                <div class="text-gray-800 dark:text-white group-open:rotate-180 transition-transform">
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </div>
+                            </summary>
+                            <div
+                                class="text-gray-600 dark:text-gray-300 text-base font-normal leading-relaxed pb-2 space-y-4">
+                                <p>This section details the warranty periods for different product categories, including
+                                    CPUs, GPUs, motherboards, and peripherals. All TechNest branded components come with
+                                    a standard 2-year manufacturer's warranty covering defects in materials and
+                                    workmanship under normal use.</p>
+                                <p>Custom-built PCs from TechNest are covered by a comprehensive 3-year parts and labor
+                                    warranty.</p>
+                            </div>
+                        </details>
+                        <details class="flex flex-col border-t border-gray-200 dark:border-white/20 py-2 group">
+                            <summary class="flex cursor-pointer items-center justify-between gap-6 py-4 list-none">
+                                <h3 class="text-gray-900 dark:text-white text-lg font-bold leading-normal">Warranty
+                                    Exclusions</h3>
+                                <div class="text-gray-800 dark:text-white group-open:rotate-180 transition-transform">
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </div>
+                            </summary>
+                            <div class="text-gray-600 dark:text-gray-300 text-base font-normal leading-relaxed pb-2">
+                                <p>The warranty does not cover damage resulting from accidents, misuse, abuse, neglect,
+                                    unauthorized product modification, or failure to follow instructions supplied with
+                                    the product. Cosmetic damage and normal wear and tear are also not covered.</p>
+                            </div>
+                        </details>
+                        <details
+                            class="flex flex-col border-t border-b border-gray-200 dark:border-white/20 py-2 group">
+                            <summary class="flex cursor-pointer items-center justify-between gap-6 py-4 list-none">
+                                <h3 class="text-gray-900 dark:text-white text-lg font-bold leading-normal">How to File a
+                                    Claim?</h3>
+                                <div class="text-gray-800 dark:text-white group-open:rotate-180 transition-transform">
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </div>
+                            </summary>
+                            <div class="text-gray-600 dark:text-gray-300 text-base font-normal leading-relaxed pb-2">
+                                <p>To file a warranty claim, please contact our support team with your order number and
+                                    a detailed description of the issue. You may be asked to provide photographic
+                                    evidence. Our team will guide you through the RMA (Return Merchandise Authorization)
+                                    process.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </main>
+            <!-- Footer Component -->
+            <footer
+                class="bg-gray-100 dark:bg-background-dark border-t border-primary/20 dark:border-primary/30 text-gray-700 dark:text-gray-300">
+                <div class="container mx-auto px-4 sm:px-10 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-xl font-bold text-gray-800 dark:text-white">TechNest</h2>
+                            </div>
+                            <p class="text-sm">Your destination for the latest in PC components and tech accessories.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-4 text-gray-800 dark:text-white">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li><a class="hover:text-primary" href="#">Home</a></li>
+                                <li><a class="hover:text-primary" href="#">About Us</a></li>
+                                <li><a class="hover:text-primary" href="#">Contact</a></li>
+                                <li><a class="hover:text-primary" href="#">Blog</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-4 text-gray-800 dark:text-white">Support</h3>
+                            <ul class="space-y-2">
+                                <li><a class="hover:text-primary" href="#">FAQ</a></li>
+                                <li><a class="hover:text-primary" href="#">Shipping</a></li>
+                                <li><a class="hover:text-primary" href="#">Returns</a></li>
+                                <li><a class="hover:text-primary" href="#">My Account</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-4 text-gray-800 dark:text-white">Newsletter</h3>
+                            <p class="mb-4 text-sm">Sign up for our newsletter to get the latest deals and updates.</p>
+                            <form class="flex">
+                                <input
+                                    class="form-input flex-grow rounded-l-lg border-gray-300 dark:border-white/20 bg-white dark:bg-white/10 dark:text-white focus:ring-primary focus:border-primary text-sm"
+                                    placeholder="Your email" type="email" />
+                                <button
+                                    class="bg-primary text-gray-900 font-bold px-4 py-2 rounded-r-lg hover:bg-yellow-400"
+                                    type="submit">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="mt-12 border-t border-gray-300 dark:border-white/20 pt-8 text-center text-sm">
+                        <p>© 2024 TechNest. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

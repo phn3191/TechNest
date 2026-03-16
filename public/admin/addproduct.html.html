@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest - Add Product</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9d006",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#231f0f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181711] dark:text-white">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="flex min-h-screen">
+            <!-- SideNavBar -->
+            <aside
+                class="w-64 flex-shrink-0 bg-white dark:bg-background-dark dark:border-r dark:border-gray-700/50 p-4 border-r border-[#e6e4db]">
+                <div class="flex h-full flex-col justify-between">
+                    <div class="flex flex-col gap-8">
+                        <div class="flex items-center gap-3 px-3">
+                            <div class="bg-primary p-2 rounded-lg">
+                                <span class="material-symbols-outlined text-black"> memory </span>
+                            </div>
+                            <h1 class="text-[#181711] dark:text-white text-xl font-bold leading-normal">TechNest</h1>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5"
+                                href="#">
+                                <span class="material-symbols-outlined text-[#181711] dark:text-white">dashboard</span>
+                                <p class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Dashboard
+                                </p>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 dark:bg-primary/30"
+                                href="#">
+                                <span class="material-symbols-outlined text-[#181711] dark:text-white"
+                                    style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+                                <p class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Products
+                                </p>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5"
+                                href="#">
+                                <span
+                                    class="material-symbols-outlined text-[#181711] dark:text-white">shopping_cart</span>
+                                <p class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Orders</p>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5"
+                                href="#">
+                                <span class="material-symbols-outlined text-[#181711] dark:text-white">group</span>
+                                <p class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Customers
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-black/5 dark:hover:bg-white/5"
+                            href="#">
+                            <span class="material-symbols-outlined text-[#181711] dark:text-white">settings</span>
+                            <p class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Settings</p>
+                        </a>
+                        <div class="border-t border-[#e6e4db] dark:border-gray-700/50 my-2"></div>
+                        <div class="flex gap-3 px-3 items-center">
+                            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                data-alt="Admin user avatar"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6dpDKvZZi4lLdIZ2tcecWBeJVTy-Tnp9Jxd9zB2oxrlvp2DRoTtpxut4R-ACRfq2M3iMQSAcqFu5es1D0dgso3uCNaAxvyfNXHt7dMr7Ht4IuPiyOrGsRmc6JXHym44BxdRuiXwkk441IpsM3ii6l_BfoXNxh8DfhgjeNcc-n2_QtSzd6h11fBY5n_w_GYIKkyNCZyZ2h6mEc1NL0Q56Ey5Cz3pSg5uI5okQ7Lc2Lypv21H1z8MRtEgPpqbTbhTzyYxJ18VzC7mg");'>
+                            </div>
+                            <div class="flex flex-col">
+                                <h1 class="text-[#181711] dark:text-white text-base font-medium leading-normal">Admin
+                                </h1>
+                                <p class="text-[#8c845f] dark:text-gray-400 text-sm font-normal leading-normal">TechNest
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            <!-- Main Content -->
+            <main class="flex-1 p-8">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Breadcrumbs -->
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <a class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal"
+                            href="#">Admin</a>
+                        <span class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <a class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal"
+                            href="#">Products</a>
+                        <span class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <span class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Add
+                            Product</span>
+                    </div>
+                    <!-- PageHeading -->
+                    <div class="flex flex-wrap justify-between gap-3 mb-8">
+                        <div class="flex min-w-72 flex-col gap-2">
+                            <p
+                                class="text-[#181711] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">
+                                Add New Product</p>
+                            <p class="text-[#8c845f] dark:text-gray-400 text-base font-normal leading-normal">Fill in
+                                the details below to add a new product to the catalog.</p>
+                        </div>
+                    </div>
+                    <!-- Form sections -->
+                    <div class="space-y-8">
+                        <!-- Product Information -->
+                        <div
+                            class="bg-white dark:bg-background-dark dark:border dark:border-gray-700/50 p-6 rounded-xl border border-[#e6e4db]">
+                            <h3 class="text-xl font-semibold mb-6 text-[#181711] dark:text-white">Product Information
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="md:col-span-2">
+                                    <label class="flex flex-col">
+                                        <p
+                                            class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">
+                                            Product Name</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-700/50 bg-background-light dark:bg-gray-800/50 focus:border-primary/50 h-12 placeholder:text-[#8c845f] p-[15px] text-base font-normal leading-normal"
+                                            placeholder="e.g., GeForce RTX 4090" value="" />
+                                    </label>
+                                </div>
+                                <div>
+                                    <label class="flex flex-col">
+                                        <p
+                                            class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">
+                                            Category</p>
+                                        <select
+                                            class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-700/50 bg-background-light dark:bg-gray-800/50 focus:border-primary/50 h-12 placeholder:text-[#8c845f] p-[15px] text-base font-normal leading-normal">
+                                            <option disabled="" selected="" value="">Select a category</option>
+                                            <option value="cpu">CPU</option>
+                                            <option value="gpu">GPU</option>
+                                            <option value="motherboard">Motherboard</option>
+                                            <option value="ram">RAM</option>
+                                            <option value="storage">Storage</option>
+                                        </select>
+                                    </label>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="flex flex-col">
+                                        <p
+                                            class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">
+                                            Description</p>
+                                        <textarea
+                                            class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-700/50 bg-background-light dark:bg-gray-800/50 focus:border-primary/50 min-h-32 placeholder:text-[#8c845f] p-[15px] text-base font-normal leading-normal"
+                                            placeholder="Enter a detailed description of the product..."></textarea>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pricing and Inventory -->
+                        <div
+                            class="bg-white dark:bg-background-dark dark:border dark:border-gray-700/50 p-6 rounded-xl border border-[#e6e4db]">
+                            <h3 class="text-xl font-semibold mb-6 text-[#181711] dark:text-white">Pricing &amp;
+                                Inventory</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <label class="flex flex-col">
+                                    <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">
+                                        Price</p>
+                                    <div class="relative">
+                                        <span
+                                            class="absolute inset-y-0 left-0 flex items-center pl-4 text-[#8c845f] dark:text-gray-400">$</span>
+                                        <input
+                                            class="form-input pl-8 flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-700/50 bg-background-light dark:bg-gray-800/50 focus:border-primary/50 h-12 placeholder:text-[#8c845f] p-[15px] text-base font-normal leading-normal"
+                                            placeholder="1599.00" type="number" />
+                                    </div>
+                                </label>
+                                <label class="flex flex-col">
+                                    <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">
+                                        Stock Quantity</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-700/50 bg-background-light dark:bg-gray-800/50 focus:border-primary/50 h-12 placeholder:text-[#8c845f] p-[15px] text-base font-normal leading-normal"
+                                        placeholder="e.g., 100" type="number" />
+                                </label>
+                            </div>
+                        </div>
+                        <!-- Product Images -->
+                        <div
+                            class="bg-white dark:bg-background-dark dark:border dark:border-gray-700/50 p-6 rounded-xl border border-[#e6e4db]">
+                            <h3 class="text-xl font-semibold mb-6 text-[#181711] dark:text-white">Product Images</h3>
+                            <div
+                                class="flex flex-col items-center justify-center w-full p-8 border-2 border-dashed border-[#e6e4db] dark:border-gray-700/50 rounded-lg text-center cursor-pointer hover:bg-black/5 dark:hover:bg-white/5">
+                                <span
+                                    class="material-symbols-outlined text-5xl text-[#8c845f] dark:text-gray-400 mb-2">cloud_upload</span>
+                                <p class="text-lg font-semibold text-[#181711] dark:text-white">Drag &amp; drop files
+                                    here</p>
+                                <p class="text-[#8c845f] dark:text-gray-400">or</p>
+                                <button
+                                    class="mt-2 px-4 py-2 text-sm font-semibold rounded-lg bg-primary/20 dark:bg-primary/30 text-[#181711] dark:text-white hover:bg-primary/30 dark:hover:bg-primary/40"
+                                    type="button">Browse Files</button>
+                                <input class="hidden" multiple="" type="file" />
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Action Buttons -->
+                    <div class="mt-8 flex justify-end gap-4">
+                        <button
+                            class="px-6 py-3 text-base font-semibold text-[#181711] dark:text-white bg-transparent rounded-lg hover:bg-black/5 dark:hover:bg-white/5">Cancel</button>
+                        <button
+                            class="px-6 py-3 text-base font-semibold text-black bg-primary rounded-lg hover:bg-yellow-400">Save
+                            Product</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

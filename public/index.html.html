@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest - Your PC Component Hub</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd400",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23200f",
+                        "neutral": "#f5f5f5"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-[#1A1A1A] dark:text-neutral">
+    <!-- Wrapper -->
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header & Navigation -->
+            <header
+                class="sticky top-0 z-50 flex items-center justify-center whitespace-nowrap border-b border-solid border-neutral bg-white/80 backdrop-blur-sm dark:bg-background-dark/80 dark:border-white/10 px-4 sm:px-8 lg:px-10">
+                <div class="flex items-center justify-between w-full max-w-7xl py-3">
+                    <div class="flex items-center gap-8">
+                        <div class="flex items-center gap-3 text-[#181710] dark:text-white">
+                            <div class="size-6 text-primary">
+                                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <h2
+                                class="text-[#181710] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">
+                                TechNest</h2>
+                        </div>
+                        <nav class="hidden lg:flex items-center gap-9">
+                            <a class="text-[#181710] dark:text-neutral text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                href="#">CPUs</a>
+                            <a class="text-[#181710] dark:text-neutral text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                href="#">GPUs</a>
+                            <a class="text-[#181710] dark:text-neutral text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                href="#">RAM</a>
+                            <a class="text-[#181710] dark:text-neutral text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                href="#">Storage</a>
+                            <a class="text-[#181710] dark:text-neutral text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                href="#">Motherboards</a>
+                        </nav>
+                    </div>
+                    <div class="flex flex-1 justify-end items-center gap-2 sm:gap-4">
+                        <label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+                            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                                <div
+                                    class="text-[#8d855e] flex border-none bg-neutral dark:bg-white/10 items-center justify-center pl-3 rounded-l-lg border-r-0">
+                                    <span class="material-symbols-outlined text-xl">search</span>
+                                </div>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-neutral focus:outline-0 focus:ring-0 border-none bg-neutral dark:bg-white/10 h-full placeholder:text-[#8d855e] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                                    placeholder="Search components..." value="" />
+                            </div>
+                        </label>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-neutral dark:bg-white/10 text-[#181710] dark:text-neutral gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                                <span class="material-symbols-outlined text-xl">person</span>
+                            </button>
+                            <button
+                                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-neutral dark:bg-white/10 text-[#181710] dark:text-neutral gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                                <span class="material-symbols-outlined text-xl">shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <main class="flex flex-col items-center">
+                <div class="w-full max-w-7xl px-4 sm:px-8 lg:px-10 py-5">
+                    <!-- Hero Section -->
+                    <section class="@container">
+                        <div class="@[480px]:p-0">
+                            <div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-start justify-end px-4 pb-10 @[480px]:px-10"
+                                data-alt="A modern, high-tech computer motherboard with glowing circuits"
+                                style='background-image: linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-e8IqWucYWI4zqjGkPZIvKD6P9-KooMMRuWQaZBbGavtXcc9_un7uIpFtEOC_skx-a9jBceNK5_8OOj0QRvmvQRH_905SqZLYwfmiP3bmjIqGYz-qV4WYfkzSlafkyDUBHNe6PQusdzT5qXs7jXVUNbXlYoo_uEC6hnhcAbkZIEgWTRQc06qTVMb28OJVKBZxkQGqF7h2U7HMkHbkjlAKVFBvWRw93LWf4arFNdURiZOdjWTqKClKkEFupEvGjl_sku_sR968Cqg");'>
+                                <div class="flex flex-col gap-2 text-left">
+                                    <h1
+                                        class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        Build Your Dream PC - Up to 20% Off!</h1>
+                                    <h2
+                                        class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                                        Explore our wide range of high-performance components and accessories.</h2>
+                                </div>
+                                <button
+                                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-[#181710] text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:brightness-90 transition-all">
+                                    <span class="truncate">Shop Now</span>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Product Categories Grid -->
+                    <section class="py-10">
+                        <h2
+                            class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-0 pb-3 pt-5">
+                            Shop by Category</h2>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A powerful computer processor chip"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCM8Wn-FMy50X9H3sucsP8RorXk6RfvY1AD54Mic-i_QsKDkLLJjCkUKYQhyJXdowb2ipoT1NOOAvBRavvda_P5unk4QiT6BOaKjGkqbUpxN1Zk8qu1nLbmuQevzRNBx-2ZLRNZN1qYrcd6EtQRQLQx9kVqzUiyrqNuNP6l66uffuGYwQXi4m-vjBl4TkJhZiHx3UcR96XNKwLoAAj8HekPaLznzYV05ckXlJkEJOHI8r1zEV3Q8RNNKrBH9efKNietnPAFUfBiees");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Processors</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A high-end graphics card with multiple fans"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAcFC-GtjjQ-VhPhWsQkD3zB2SzjxD9S5XanddnoRphtW6v4Cjwcij87oDOGS2HPaH4TbpBUuZh1FAJN6KT6HL0_K-MqpiH3quq0MKhfPFEc3NlXTHrBbRqEJlSShg_BncTBnm5dAJ5jfr2w7a1DoWvzg5oXZt6DkwnZgxyomL9DXpXOL1JsPDUhYcVqz20JCbWJ5Jhp8liMD3FlFOcWqrUJCINMoL62LeHRMx5n-arqblYjb3pgpJpZGtwZJaWSYsW8o2KER4rgMc");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Graphics Cards</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="Two sticks of computer RAM memory modules"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8gwlMcpA8t9M3mju3yHIsbv32hjb9PntKvhmBlFCkvzyBXSXnI621rLRIcy1AHCII2XdiKwNSQdxcocp_Ad1D-MLxn1DuBBtlEnR6GuJth3K5BLQqU2oOJzZeXhrt9ownVvj1_0IZGxtlzsoikr_70e1PjtjBjxIdEx7YtcR9KW2_Aqpsc--Y33HrJ3eV2zVFffC1E5bygaHj7e6hlOtHTLyYj79MPvylO_wVBxLwGb12Ok3_8X5JoGQa4iArrN89-Fh0RZqsgSI");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Memory (RAM)</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A modern solid-state drive (SSD) for storage"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMXlHcyytODC7xbIKefMBvO01FXV9XbzpwC_SPfzMsY_u9aeHuPuy70CF9pJ98UnrB3TI_qfJyYudDljNpIDonq1TqRcoPZdfgOxCkBe8Sh0vD0i0_kKNsDceGbWinev_ZW5HliM8MMaVE5qJWyTBP4CC-1kMKDjqaIZ4RJWk8dTiq3156coC6y00t-zrbBWkxQuy-SFqdrkYgzPF-Pv63wSszmx4RnjRec5rLX6EA6Ornb6Z0bgKARK1MUGQgMrzEJto637TDpDk");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Storage</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A detailed shot of a PC motherboard circuit board"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBM5UsyJjNDOSYva3ejvsQlwqCTOAFQWpds424FFAxHyykHJdmWqXDtYtxtQe0qSi9eMSGUZwee-NPCq-qBju51-pqzW8udpaIeSm8zJo06PqlCmLzeUtwVgk_BFWKCKkwDJzlQ4rKyNZx7qKd9yurFbdFy6vu4bQNkiCu5OF-9Xsf4by9FjtBPOhBJq2rlGr7QqnVsu2ZXH_mIVYd4NoUMu7kPWh9ErRoF5M0U4A8kQbFhlEmgi-Hf87NeTZPskXI8diu6ANPwUU");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Motherboards</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 text-center items-center p-4 bg-white dark:bg-white/5 rounded-xl hover:shadow-lg transition-shadow cursor-pointer">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A computer power supply unit with cables"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoQvtNBxFI5utp9ReSUG3WqAC3FkMITqEdWoAAv8mX4ZWrfzGEEOn547255NhQR79OorDwuoaiRBaeaIhUaGSe5kTpc31VU1KEhXSjdPwkUBThoXNvV4Nog0tmi7z12ywR8V2lLoyTsnKGoY3RBM0LZuZuHm6LtHH5MjhJKSA3uhIzAu-S3a87pcWcSVUpNZLfEPKcTzLfoyAZCID-i3Pv7OMn-PU7T3TQCQ_Ghh6bFqoFj-CtwwFB_vyInmC0roYmHawaNXqmoVU");'>
+                                </div>
+                                <div>
+                                    <p class="text-[#181710] dark:text-neutral text-base font-medium leading-normal">
+                                        Power Supplies</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Featured Products Section -->
+                    <section class="py-10">
+                        <h2
+                            class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-0 pb-3 pt-5">
+                            Featured Products</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                            <!-- Product Card 1 -->
+                            <div
+                                class="flex flex-col gap-4 bg-white dark:bg-white/5 rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A high-performance gaming graphics card on a dark background."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbzsVN1_pO1Ia5Dy9GaAls0aCzwxp3a9kAvsjbhW9ckn-VLw4nYSS1iXgbZdY7Ph51O9lYGMyaj3QWqKRFhzWmnxjA8BMtl_bNee4kjEylCn0Sd6kSNn_UeJR9_xnmc7G0eEMyc1Z6wJeIpa76L5SY6FxbIPG897-JGZA2hbXBLuwTp223Avyc_UUEYHBuUc3KTMCYyG6BRLvc7wnjPJQx_0AHRJgUjQlewaFC4PwUpfDfdHY6KrpZsYxX4dYKDthy4DrL_6Tq8I8");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        HyperX Fury RGB 32GB RAM</h3>
+                                    <div class="flex items-center gap-1 text-primary">
+                                        <span class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star_half</span>
+                                        <span class="text-xs text-[#8d855e] ml-1">(1,254 reviews)</span>
+                                    </div>
+                                    <p class="text-xl font-black text-[#1A1A1A] dark:text-white">$129.99</p>
+                                </div>
+                                <button
+                                    class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/20 text-primary text-sm font-bold leading-normal hover:bg-primary hover:text-[#181710] dark:hover:text-[#181710] transition-colors">Add
+                                    to Cart</button>
+                            </div>
+                            <!-- Product Card 2 -->
+                            <div
+                                class="flex flex-col gap-4 bg-white dark:bg-white/5 rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A modern Intel Core i9 processor chip."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiPDsAR-JGeXm4Tv38hvD3M7Ow_KrNGKvYVD45tnRcKXf6m7mHrIAQYHgi7jGc1kJjWxiNcCwSqwBE_TtdhQhlK5HwJsWWStbhwHQwojWUW-zujItC5NsvtU_b-D_x97mkudA46j7j-QqDcpPprQMBVqH28r_mS8bFlYFrmeySwgMXIUnJ7d50nGLY4ZhX9LHFSRY9yjXAzAFBHVvRV819_nvkbFojJ1MGXolxhW0Ycsw-UTCss2MYEFtgykems-TpddcDUPnduag");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        Intel Core i9-13900K CPU</h3>
+                                    <div class="flex items-center gap-1 text-primary">
+                                        <span class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span>
+                                        <span class="text-xs text-[#8d855e] ml-1">(987 reviews)</span>
+                                    </div>
+                                    <p class="text-xl font-black text-[#1A1A1A] dark:text-white">$589.00</p>
+                                </div>
+                                <button
+                                    class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/20 text-primary text-sm font-bold leading-normal hover:bg-primary hover:text-[#181710] dark:hover:text-[#181710] transition-colors">Add
+                                    to Cart</button>
+                            </div>
+                            <!-- Product Card 3 -->
+                            <div
+                                class="flex flex-col gap-4 bg-white dark:bg-white/5 rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A sleek, black NZXT computer case with a glass side panel."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgv9KJ352Lyu5wwORhEd5PRSYLUgRQG9U7svzC6GarhO-hcc_ssGKt4JuVSMwPZcihxTE0Dlq7lBF1FyJEdjH4zo_4thBmO1U1tT1H_bE5EKKjjrQWbnfOZaTR-QfgsTFg-J3QV2jkdtb5v_a8YhmmOFjo5W0hWAFKKlbS7YzzMm_Df5J1M9YRZ9f1mVfnd4mdOsjKjbgeTcZVeyIa6k9sT887TWyxlOZPLeNzbEZmVq3clgdVHkBcwX8muY5lTFz9wCyPhLDkJmA");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">NZXT
+                                        H5 Flow Mid-Tower Case</h3>
+                                    <div class="flex items-center gap-1 text-primary">
+                                        <span class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star_half</span>
+                                        <span class="text-xs text-[#8d855e] ml-1">(542 reviews)</span>
+                                    </div>
+                                    <p class="text-xl font-black text-[#1A1A1A] dark:text-white">$94.99</p>
+                                </div>
+                                <button
+                                    class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/20 text-primary text-sm font-bold leading-normal hover:bg-primary hover:text-[#181710] dark:hover:text-[#181710] transition-colors">Add
+                                    to Cart</button>
+                            </div>
+                            <!-- Product Card 4 -->
+                            <div
+                                class="flex flex-col gap-4 bg-white dark:bg-white/5 rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A Samsung 980 Pro NVMe M.2 SSD."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAVXtXZoGR9olUIsy2wklcOxHthMn1jx5gf1onm3GVT6dk8KQdVzDdxGZmKNW_eNJjlcESAgf_gPM_8x96n471Ulk_eRfiOfDtvKo0TFo2hN8-hSV-CHOYMpF38xeP46EsOgD5T_Tiw4B87CWuMQs5kOc4FiEqMYqjTimY9HzHzqVAOeD9hZC7s8QYs8PEcWk1Rg_KyR8k5Mnv0WfcqvjFko0j5EJDLPbVnjACLXaUHQ_2dWkzZlCBvP15rph-SKWOSsYTC5nv_FY");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        Samsung 980 Pro 2TB SSD</h3>
+                                    <div class="flex items-center gap-1 text-primary">
+                                        <span class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span><span
+                                            class="material-symbols-outlined text-base">star</span>
+                                        <span class="text-xs text-[#8d855e] ml-1">(2,310 reviews)</span>
+                                    </div>
+                                    <p class="text-xl font-black text-[#1A1A1A] dark:text-white">$149.99</p>
+                                </div>
+                                <button
+                                    class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/20 text-primary text-sm font-bold leading-normal hover:bg-primary hover:text-[#181710] dark:hover:text-[#181710] transition-colors">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <!-- Flash Sale Section -->
+                <section class="py-10 bg-white dark:bg-white/5 w-full">
+                    <div class="w-full max-w-7xl px-4 sm:px-8 lg:px-10 mx-auto">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-5">
+                            <div>
+                                <h2
+                                    class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">
+                                    Flash Sale</h2>
+                                <p class="text-[#8d855e] text-sm">Deals you don't want to miss!</p>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <p class="text-sm font-medium text-[#1A1A1A] dark:text-neutral">Ends in:</p>
+                                <div class="flex gap-2 text-center">
+                                    <div class="bg-primary text-[#181710] rounded-lg px-3 py-1.5">
+                                        <div class="text-xl font-bold">08</div>
+                                        <div class="text-xs">HRS</div>
+                                    </div>
+                                    <div class="bg-primary text-[#181710] rounded-lg px-3 py-1.5">
+                                        <div class="text-xl font-bold">26</div>
+                                        <div class="text-xs">MIN</div>
+                                    </div>
+                                    <div class="bg-primary text-[#181710] rounded-lg px-3 py-1.5">
+                                        <div class="text-xl font-bold">49</div>
+                                        <div class="text-xs">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                            <!-- Sale Card 1 -->
+                            <div
+                                class="relative flex flex-col gap-4 bg-background-light dark:bg-background-dark rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div
+                                    class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
+                                    -25%</div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A Corsair modular power supply unit."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYI2JP0bvNNEgq_jD7WT3cTMmaUI-nhuS_YLZkukyO1-L6-amceFOxKcmntdiu8lE4rpmLUYzBjmTVf0Uq9p5jooyk1R6Vvh_9Tr_ReiJbcoXGbv_NECo1cmFul8J951tGiG_N9eLO-dqpaSgvQ2iBOv8t4WCDdTktoWdcMqb7glzTJYrDgcp6Yc-KrqPRqlRvqHQrDcA9pLbAoTaQPtP1vU790DcJPtTxxhquo7MR5uPGczdU1FpcCGY7yszoQcJnCDiqnQ1D1Ks");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        Corsair RM850x PSU</h3>
+                                    <div class="flex items-baseline gap-2">
+                                        <p class="text-xl font-black text-red-600">$112.49</p>
+                                        <p class="text-sm text-[#8d855e] line-through">$149.99</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Sale Card 2 -->
+                            <div
+                                class="relative flex flex-col gap-4 bg-background-light dark:bg-background-dark rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div
+                                    class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
+                                    -15%</div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A high-end MSI gaming motherboard."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDuji424k3fVdYiBUBumzXfMWqFukEjEeYaJWx9cWYtWPZY6J3B7xwwS-DrgMwZ7yNSNGnp5sCf_X80LP4wDFbZawv_m-NQwdkUvu6ZwM1YS9C2HkxEHjUKDdItbnre4IOabTKvkOAODHG2KQIrHAT6MbJOFYSYMAVMSYfyCHWuWucD5avT65wROtK8QF0QF8E7zA_RMlpxxYR7Mll4K0MBYpdna95pX4Am1yDAMrgA37EqjgDqVtqFvpkQODu0Y-DFqlkmV-0Dabg");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">MSI
+                                        MPG Z790 Carbon WiFi</h3>
+                                    <div class="flex items-baseline gap-2">
+                                        <p class="text-xl font-black text-red-600">$382.49</p>
+                                        <p class="text-sm text-[#8d855e] line-through">$449.99</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Sale Card 3 -->
+                            <div
+                                class="relative flex flex-col gap-4 bg-background-light dark:bg-background-dark rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div
+                                    class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
+                                    -30%</div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="A Logitech gaming mouse."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAReyh3qrH9HbhzK0keq4h6fEwr9lO2-MGbbwi-W0Z5GgpYKyItqIZmLSS9x-rHwXapnZd8cCufDmfQ2OhIic_Mvegbjz6wvAaFihNyxr023RzRRF6BhqSVLvzXrm1Uc3AOibaVKNDuyoVeqzVAhK-XmUHDwTkQKGnCyGtdAVYa0Tp91TApQHvk_6OAYPQiMbasXJ27vQt2IpvnN3T-vw86ATJCVkXVAbakIANRKg5brfXxu2TPiXM2dG6VZb0F1N_VETpZ6YFheX0");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        Logitech G Pro Wireless</h3>
+                                    <div class="flex items-baseline gap-2">
+                                        <p class="text-xl font-black text-red-600">$90.99</p>
+                                        <p class="text-sm text-[#8d855e] line-through">$129.99</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Sale Card 4 -->
+                            <div
+                                class="relative flex flex-col gap-4 bg-background-light dark:bg-background-dark rounded-xl p-4 overflow-hidden group hover:shadow-xl transition-shadow">
+                                <div
+                                    class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
+                                    -20%</div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg"
+                                    data-alt="An Arctic Liquid Freezer II AIO cooler."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBPlCyLTuC7__5GPTTCj3beRMhU8mbhRSz3LL77ynYk31qVJCsZWj5uHxagSoopEyGiW9M4132kXMybVl9tfBnbo-2R1Lt942Ycs2Ib_iR_O3_DDODB6q4gQ-K_A8xpiKKV0FmuEc43Ftox9mwH95_kIQwBTsAzRXzu7t1qbElrIbVtdG9LrnYvSCq2kCdy2ShCC-vUc0Y_PYgAtH4h0Cy8AESbw242QODcbUeQ4Uow1CVaF1oj3mz_rF-LGMILL5lxS2dNEmrXzc");'>
+                                </div>
+                                <div class="flex flex-col gap-2 flex-grow">
+                                    <h3 class="text-[#181710] dark:text-neutral text-base font-bold leading-normal">
+                                        Arctic Liquid Freezer II 240</h3>
+                                    <div class="flex items-baseline gap-2">
+                                        <p class="text-xl font-black text-red-600">$99.99</p>
+                                        <p class="text-sm text-[#8d855e] line-through">$124.99</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <div class="w-full max-w-7xl px-4 sm:px-8 lg:px-10 py-5">
+                    <!-- Customer Reviews / Testimonials -->
+                    <section class="py-10">
+                        <h2
+                            class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center mb-6">
+                            What Our Customers Say</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div
+                                class="bg-white dark:bg-white/5 p-6 rounded-xl flex flex-col items-center text-center shadow-sm">
+                                <img class="w-20 h-20 rounded-full mb-4 object-cover"
+                                    data-alt="Photo of customer Alex Johnson"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-flBJHHXuOBZUbmhSKsFbaK1PEQXaH7plOFDhD__pLLR5BepJdZQUrPvG3LwCKnYCvBzAdW-AMf0HhZLmQVrY6OL-M6kxxcWSIN-ODZbc1kBPuFbFxKVZDI-BQ5MSUF4ZCONl2JGswaTiDO9EH4gVgCoNMDo28YHbRymcOYTEJ2x1GvBbYlnUABvWTJeSRozsGx1BvrCoWBIkY2Ht9XhlgmM8LkhTYmh1gEwgzEuYK3N9W10h8YaTsqJymA7uQzylcml9_M9N0Yo" />
+                                <div class="flex items-center gap-1 text-primary mb-2">
+                                    <span class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span>
+                                </div>
+                                <blockquote class="text-[#1A1A1A] dark:text-neutral italic mb-4">"TechNest has the best
+                                    prices and an incredible selection. My PC build was a breeze thanks to their fast
+                                    shipping!"</blockquote>
+                                <cite class="font-bold not-italic text-[#181710] dark:text-white">Alex Johnson</cite>
+                            </div>
+                            <div
+                                class="bg-white dark:bg-white/5 p-6 rounded-xl flex flex-col items-center text-center shadow-sm">
+                                <img class="w-20 h-20 rounded-full mb-4 object-cover"
+                                    data-alt="Photo of customer Samantha Lee"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkN06e4Lh79qz0_4O3fzg5Q5dTCMCLZms4Df5p6fRHkhPAuoREnte2vmUBh9-t3C_NYW8Msw-eBLQqag1qv0gi8JBJAHEybfxy9GaTo_UtMGkU0DmrsvZjHnDeVkunHfDkvjtoRgJdyw7ekfjKjYtf-bR3YdGXssXlvff55yC-W2mZUmm4DjNWVWhVeq53ZR6JKBniw8c9sLsWqcUVUZwZkdIfQ1jh0ByRhqxTH-ux-JLnfiAiAlR9l9_J12l_Y_15dQQPYiZL9c0" />
+                                <div class="flex items-center gap-1 text-primary mb-2">
+                                    <span class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star_half</span>
+                                </div>
+                                <blockquote class="text-[#1A1A1A] dark:text-neutral italic mb-4">"Customer service was
+                                    top-notch. They helped me pick the perfect GPU for my needs. Highly recommend!"
+                                </blockquote>
+                                <cite class="font-bold not-italic text-[#181710] dark:text-white">Samantha Lee</cite>
+                            </div>
+                            <div
+                                class="bg-white dark:bg-white/5 p-6 rounded-xl flex flex-col items-center text-center shadow-sm">
+                                <img class="w-20 h-20 rounded-full mb-4 object-cover"
+                                    data-alt="Photo of customer David Chen"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOxzSJ9akqgi6qULCkQvcPe7axYruM5QNx5TiYDZa_Gc9PdXMU5IdakTaxm4sc9e1rLqdqONnyiImOheMNKcol5jOvbnvkRmozOwDzWRaqT_GtKSppanMBF_wK2MqWcjJoT6hepZuMn2-fmrvaAFJJn4emh4EjrI4yTarvVd36K5_s_QK_DbUa_KOcwNQU0WVtV0kqmW8VMATavc1aeU2d29Mx6Htj6ysEpQ8y6y0LfyObJ5I161qt3WzbwE0UN-jpKgz1lGZ_mg4" />
+                                <div class="flex items-center gap-1 text-primary mb-2">
+                                    <span class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span><span
+                                        class="material-symbols-outlined text-base">star</span>
+                                </div>
+                                <blockquote class="text-[#1A1A1A] dark:text-neutral italic mb-4">"I'm always impressed
+                                    by the quality of components from TechNest. My go-to store for all my tech
+                                    upgrades."</blockquote>
+                                <cite class="font-bold not-italic text-[#181710] dark:text-white">David Chen</cite>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Blog or News Section -->
+                    <section class="py-10">
+                        <h2
+                            class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] mb-6">
+                            Latest From The Nest</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div
+                                class="flex flex-col bg-white dark:bg-white/5 rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-shadow">
+                                <div class="w-full h-48 bg-center bg-cover"
+                                    data-alt="A person assembling a personal computer with tools."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDCrYse2z1IuvQAziFdov9bD-TLtOYK6GWNh74VGnjoUT6sDKrxSw0QcqSARIeJBGSQXujiBRJkwb_tJGK9FNiJcosQJ960orYzu-vnfWrRswB4-P5JPlbzBtgL7jQEjKFoxZcKJHbW-0-EaNCXMcMKIwiVa3tHmTuMZT-xu71hb1JdaUIDfHn2Qc7Bl8v6f_s6QF4BV73rElAMAznKJgY_NQ04IdtRVEmw0Hm3zO6fS47qxyxy2rqc2gj4_QWiM0ZGKogtZNj7_zQ')">
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <h3 class="text-lg font-bold text-[#181710] dark:text-white mb-2">How to Build a PC
+                                        in 2024: A Beginner's Guide</h3>
+                                    <p class="text-[#8d855e] text-sm mb-4 flex-grow">Ready to build your first PC? Our
+                                        step-by-step guide will walk you through the process, from picking parts to the
+                                        first boot-up.</p>
+                                    <a class="font-bold text-primary hover:underline" href="#">Read More →</a>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col bg-white dark:bg-white/5 rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-shadow">
+                                <div class="w-full h-48 bg-center bg-cover"
+                                    data-alt="A close-up of a high-end graphics card with RGB lighting."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmAhYvX1IL2kECZHPxi_ag_uRqvMgA83sKwJM09G2YWrGfXnTjxxKfFyN9O6-vTvs7m-KheXKE_n4b2zOCeLSszJ1j05Iatyv5XIYSRR6m7d11TnxShc-Q4SLlwDyn9pv1oPOMno0HCnzqdEXeaKb0Hjwy2Z0gsg0X6F6rYlpSXeG5xYKDdfTNqBRoFJ1-SzSOf2uhm51dS33Uwaj29RSzFkjgpl-UZ2sCLGwdQyorS5RuMUI7C4tZJZqtfK211Kws9c398YThk2s')">
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <h3 class="text-lg font-bold text-[#181710] dark:text-white mb-2">Choosing the Right
+                                        GPU: A Complete Buying Guide</h3>
+                                    <p class="text-[#8d855e] text-sm mb-4 flex-grow">NVIDIA vs. AMD? VRAM, clock speeds,
+                                        and ray tracing explained. We break down everything you need to know.</p>
+                                    <a class="font-bold text-primary hover:underline" href="#">Read More →</a>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col bg-white dark:bg-white/5 rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-shadow">
+                                <div class="w-full h-48 bg-center bg-cover"
+                                    data-alt="A clean and organized gaming computer setup with multiple monitors."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJF2DCNVDoUCHqGE7t5Fcusq2RjtvrmDeRLCAdmyZf5jA9m23XOSzOSnbkQd9rKDePpb5-yTL-pAooslc-UmtWQZj4ALD5qKS3MzO_N4u8OIzCVmIFBhxPk2UX3ipCZ0hKJBFu7t95x5tAEMYJqWn5UOhAfyu8SOPZ4OgKWETMVKAdQmWBOlonhfng3x5qwWixzE0u8eerD-OcdajA7PlSquuyPQlyDTsyDpt1kASmldTuAAdBCAW8rM8a8TMvXKFt9npwgZ1h12U')">
+                                </div>
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <h3 class="text-lg font-bold text-[#181710] dark:text-white mb-2">Cooling Your Rig:
+                                        Air vs. Liquid Cooling</h3>
+                                    <p class="text-[#8d855e] text-sm mb-4 flex-grow">Keep your temperatures low and
+                                        performance high. We explore the pros and cons of air coolers and AIO liquid
+                                        coolers.</p>
+                                    <a class="font-bold text-primary hover:underline" href="#">Read More →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+            <!-- Footer Section -->
+            <footer class="bg-[#1A1A1A] text-neutral mt-10">
+                <div class="w-full max-w-7xl px-4 sm:px-8 lg:px-10 mx-auto py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-white text-lg font-bold">TechNest</h2>
+                            </div>
+                            <p class="text-sm text-neutral/70">Your one-stop shop for high-performance PC components and
+                                accessories.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">About Us</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Contact</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Blog</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Careers</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Customer Service</h3>
+                            <ul class="space-y-2">
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">FAQs</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Shipping Policy</a>
+                                </li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Returns &amp;
+                                        Refunds</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Privacy Policy</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Follow Us</h3>
+                            <div class="flex gap-4">
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path
+                                            d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                                        </path>
+                                    </svg></a>
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path clip-rule="evenodd"
+                                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                            fill-rule="evenodd"></path>
+                                    </svg></a>
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path clip-rule="evenodd"
+                                            d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zM12 7.177a4.823 4.823 0 100 9.646 4.823 4.823 0 000-9.646zm0 7.924a3.102 3.102 0 110-6.204 3.102 3.102 0 010 6.204zM16.949 5.345a1.238 1.238 0 10-2.475.001 1.238 1.238 0 002.475-.001z"
+                                            fill-rule="evenodd"></path>
+                                    </svg></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-t border-neutral/20 mt-8 pt-6 text-center text-sm text-neutral/50">
+                        <p>© 2024 TechNest. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

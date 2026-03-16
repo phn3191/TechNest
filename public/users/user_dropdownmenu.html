@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TechNest - User Dropdown Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply font-display bg-background-light dark:bg-background-dark text-[#212121] dark:text-white;
+            }
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9d006",
+              "background-light": "#f8f8f5",
+              "background-dark": "#231f0f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+<div class="w-full max-w-xs bg-white dark:bg-zinc-800 rounded-lg shadow-lg overflow-hidden font-display p-2">
+<ul class="flex flex-col gap-1">
+<li>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[#757575] dark:text-zinc-400">person</span>
+<p class="text-sm font-medium text-[#212121] dark:text-zinc-200 flex-1 truncate">Tài khoản của tôi</p>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[#757575] dark:text-zinc-400">package_2</span>
+<p class="text-sm font-medium text-[#212121] dark:text-zinc-200 flex-1 truncate">Đơn hàng của tôi</p>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[#757575] dark:text-zinc-400">location_on</span>
+<p class="text-sm font-medium text-[#212121] dark:text-zinc-200 flex-1 truncate">Địa chỉ giao hàng</p>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[#757575] dark:text-zinc-400">lock</span>
+<p class="text-sm font-medium text-[#212121] dark:text-zinc-200 flex-1 truncate">Đổi mật khẩu</p>
+</a>
+</li>
+<!-- Separator -->
+<li class="px-2 py-1">
+<hr class="border-t border-zinc-200 dark:border-zinc-700"/>
+</li>
+<li>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[#757575] dark:text-zinc-400">logout</span>
+<p class="text-sm font-medium text-[#212121] dark:text-zinc-200 flex-1 truncate">Đăng xuất</p>
+</a>
+</li>
+</ul>
+</div>
+</body></html>

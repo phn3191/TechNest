@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest - Support &amp; FAQ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9d006",
+                        "background-light": "#ffffff",
+                        "background-dark": "#181711",
+                        "content-light": "#f8f8f5",
+                        "content-dark": "#231f0f",
+                        "text-light": "#181711",
+                        "text-dark": "#f8f8f5",
+                        "text-muted-light": "#8c845f",
+                        "text-muted-dark": "#a19c85",
+                        "border-light": "#f5f4f0",
+                        "border-dark": "#3a362a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <!-- TopNavBar -->
+        <header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+            <div class="layout-container flex h-full grow flex-col">
+                <div class="flex flex-1 justify-center">
+                    <div class="layout-content-container flex flex-col w-full max-w-6xl flex-1">
+                        <div
+                            class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-6 lg:px-8 py-3">
+                            <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+                            </div>
+                            <div class="hidden md:flex flex-1 justify-center gap-8">
+                                <div class="flex items-center gap-9">
+                                    <a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary"
+                                        href="#">Home</a>
+                                    <a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary"
+                                        href="#">Products</a>
+                                    <a class="text-sm font-medium leading-normal text-primary" href="#">Support</a>
+                                    <a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary"
+                                        href="#">Cart</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button
+                                    class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-content-light dark:bg-content-dark text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                                    <span class="material-symbols-outlined text-xl">person</span>
+                                </button>
+                                <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                    data-alt="User profile picture with a colorful gradient"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAXucUZZc9pPOmwk1QEcuLTPba7kWl9BQFns7f3OYRduNLgf5hC-VOnTZErmNLd8hlXopJ2JUKJVn-kGfDCC3eesgcnOKHKp6xvfaU_HQFihiwdmn8m4YK3nolEIixp1eTbBIYNsTKebV6L3oxVkG2ulc3uRe3lqZ1DIlkkM26A2GNHWve5Dl-OA0AWIeu_TXKF7I51OWVZMR1xcRTh0lrz0LxV5oKdJ6wJBDGCNBPFKNDF_5Rz9eUiUHM5Qpl8PusZD1I-Vsw-mpA");'>
+                                </div>
+                                <button
+                                    class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-content-light dark:bg-content-dark">
+                                    <span class="material-symbols-outlined text-xl">menu</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="layout-container flex h-full grow flex-col">
+            <div class="flex flex-1 justify-center py-5 sm:py-10">
+                <div class="layout-content-container flex flex-col w-full max-w-3xl flex-1 px-4 sm:px-6 lg:px-8">
+                    <!-- PageHeading -->
+                    <div class="flex flex-wrap justify-between gap-3 p-4 text-center">
+                        <div class="flex w-full flex-col items-center gap-3">
+                            <p class="text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em]">Support Center
+                            </p>
+                            <p
+                                class="text-base font-normal leading-normal text-text-muted-light dark:text-text-muted-dark">
+                                Find answers to your questions below.</p>
+                        </div>
+                    </div>
+                    <!-- SearchBar -->
+                    <div class="px-4 py-3 mt-4">
+                        <label class="flex flex-col min-w-40 h-12 w-full">
+                            <div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+                                <div
+                                    class="flex items-center justify-center pl-4 rounded-l-xl border-r-0 bg-content-light dark:bg-content-dark text-text-muted-light dark:text-text-muted-dark">
+                                    <span class="material-symbols-outlined text-2xl">search</span>
+                                </div>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-content-light dark:bg-content-dark h-full placeholder:text-text-muted-light placeholder:dark:text-text-muted-dark px-4 pl-2 text-base font-normal leading-normal"
+                                    placeholder="Search for a question..." value="" />
+                            </div>
+                        </label>
+                    </div>
+                    <!-- Chips / FAQ Categories -->
+                    <div class="flex gap-2 sm:gap-3 p-3 mt-4 overflow-x-auto">
+                        <div
+                            class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-lg bg-primary pl-4 pr-4">
+                            <p class="text-sm font-medium leading-normal text-text-light">All</p>
+                        </div>
+                        <div
+                            class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-lg bg-content-light dark:bg-content-dark hover:bg-primary/20 dark:hover:bg-primary/20 pl-4 pr-4">
+                            <p class="text-sm font-medium leading-normal">Shipping</p>
+                        </div>
+                        <div
+                            class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-lg bg-content-light dark:bg-content-dark hover:bg-primary/20 dark:hover:bg-primary/20 pl-4 pr-4">
+                            <p class="text-sm font-medium leading-normal">Returns</p>
+                        </div>
+                        <div
+                            class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-lg bg-content-light dark:bg-content-dark hover:bg-primary/20 dark:hover:bg-primary/20 pl-4 pr-4">
+                            <p class="text-sm font-medium leading-normal">Orders</p>
+                        </div>
+                        <div
+                            class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-lg bg-content-light dark:bg-content-dark hover:bg-primary/20 dark:hover:bg-primary/20 pl-4 pr-4">
+                            <p class="text-sm font-medium leading-normal">Technical Support</p>
+                        </div>
+                    </div>
+                    <!-- SectionHeader -->
+                    <h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Frequently Asked
+                        Questions</h2>
+                    <!-- Accordion Items -->
+                    <div class="flex flex-col gap-3 p-4">
+                        <details class="group rounded-xl bg-content-light dark:bg-content-dark p-4 cursor-pointer">
+                            <summary class="flex items-center justify-between list-none">
+                                <span class="text-base font-medium">How do I track my order?</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform duration-300 group-open:rotate-45">add</span>
+                            </summary>
+                            <p class="mt-4 text-sm leading-relaxed text-text-muted-light dark:text-text-muted-dark">Once
+                                your order has shipped, you will receive an email with a tracking number. You can use
+                                this number on the carrier's website to track your package's journey to your doorstep.
+                            </p>
+                        </details>
+                        <details class="group rounded-xl bg-content-light dark:bg-content-dark p-4 cursor-pointer">
+                            <summary class="flex items-center justify-between list-none">
+                                <span class="text-base font-medium">What is your return policy?</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform duration-300 group-open:rotate-45">add</span>
+                            </summary>
+                            <p class="mt-4 text-sm leading-relaxed text-text-muted-light dark:text-text-muted-dark">We
+                                offer a 30-day return policy for most items. The product must be in its original
+                                packaging and in new condition. To start a return, please visit your account's order
+                                history page.</p>
+                        </details>
+                        <details class="group rounded-xl bg-content-light dark:bg-content-dark p-4 cursor-pointer">
+                            <summary class="flex items-center justify-between list-none">
+                                <span class="text-base font-medium">Do you ship internationally?</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform duration-300 group-open:rotate-45">add</span>
+                            </summary>
+                            <p class="mt-4 text-sm leading-relaxed text-text-muted-light dark:text-text-muted-dark">Yes,
+                                we ship to over 100 countries worldwide. Shipping costs and delivery times vary by
+                                destination. Please proceed to checkout to see the available shipping options for your
+                                location.</p>
+                        </details>
+                        <details class="group rounded-xl bg-content-light dark:bg-content-dark p-4 cursor-pointer">
+                            <summary class="flex items-center justify-between list-none">
+                                <span class="text-base font-medium">How can I change or cancel my order?</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform duration-300 group-open:rotate-45">add</span>
+                            </summary>
+                            <p class="mt-4 text-sm leading-relaxed text-text-muted-light dark:text-text-muted-dark">If
+                                you need to change or cancel your order, please contact us as soon as possible. We can't
+                                guarantee changes once an order has been processed for shipping, but we will do our best
+                                to accommodate your request.</p>
+                        </details>
+                        <details class="group rounded-xl bg-content-light dark:bg-content-dark p-4 cursor-pointer">
+                            <summary class="flex items-center justify-between list-none">
+                                <span class="text-base font-medium">Which payment methods do you accept?</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform duration-300 group-open:rotate-45">add</span>
+                            </summary>
+                            <p class="mt-4 text-sm leading-relaxed text-text-muted-light dark:text-text-muted-dark">We
+                                accept all major credit cards (Visa, MasterCard, American Express), as well as PayPal,
+                                Apple Pay, and Google Pay for a secure and convenient checkout experience.</p>
+                        </details>
+                    </div>
+                    <!-- Contact/Support Section -->
+                    <div class="mt-12 mb-8 p-4">
+                        <div
+                            class="flex flex-col items-center gap-6 rounded-xl bg-content-light dark:bg-content-dark p-8 text-center">
+                            <div class="flex flex-col gap-2">
+                                <h3 class="text-2xl font-bold">Still need help?</h3>
+                                <p class="text-text-muted-light dark:text-text-muted-dark text-sm">Our support team is
+                                    here to assist you.</p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                                <button
+                                    class="flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-bold text-text-light shadow-sm transition-transform hover:scale-105">
+                                    <span class="material-symbols-outlined">email</span>
+                                    <span>Contact Us</span>
+                                </button>
+                                <button
+                                    class="flex items-center justify-center gap-2 rounded-lg bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark px-6 py-3 text-sm font-bold transition-colors hover:bg-border-light dark:hover:bg-border-dark">
+                                    <span class="material-symbols-outlined">chat</span>
+                                    <span>Start Live Chat</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="w-full bg-content-light dark:bg-content-dark">
+            <div class="layout-container flex h-full grow flex-col">
+                <div class="flex flex-1 justify-center py-5 sm:py-10">
+                    <div class="layout-content-container flex flex-col w-full max-w-6xl flex-1 px-4 sm:px-6 lg:px-8">
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center gap-2">
+                                    <div class="size-6 text-primary">
+                                        <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                                fill="currentColor"></path>
+                                        </svg>
+                                    </div>
+                                    <h2 class="text-lg font-bold">TechNest</h2>
+                                </div>
+                                <p class="text-sm text-text-muted-light dark:text-text-muted-dark">Your one-stop shop
+                                    for PC components and accessories.</p>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <h4 class="font-bold">Shop</h4>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Components</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Peripherals</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Accessories</a>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <h4 class="font-bold">Support</h4>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">FAQ</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Contact Us</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Returns</a>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <h4 class="font-bold">Company</h4>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">About Us</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Careers</a>
+                                <a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary"
+                                    href="#">Terms of Service</a>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-10 border-t border-border-light dark:border-border-dark pt-6 text-center text-sm text-text-muted-light dark:text-text-muted-dark">
+                            <p>© 2024 TechNest. All rights reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

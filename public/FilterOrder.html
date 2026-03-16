@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Filter Orders Modal</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9d006",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#231f0f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-input:focus {
+            border-color: #f9d006;
+            box-shadow: 0 0 0 2px rgba(249, 208, 6, 0.3);
+            outline: none;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark">
+    <div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-background-light p-4 font-display group/design-root dark:bg-background-dark"
+        style="--checkbox-tick-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(35,31,15)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e'); --select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(108,117,125)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48-48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');">
+        <!-- This is a background element for context, you can ignore this part -->
+        <div class="absolute inset-0 z-0 h-full w-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center">
+            <div class="text-gray-400 dark:text-gray-600">Admin Dashboard Content...</div>
+        </div>
+        <!-- Modal -->
+        <div class="fixed inset-0 z-10 flex items-center justify-center bg-black/50">
+            <div
+                class="relative mx-4 flex w-full max-w-lg flex-col rounded-xl bg-white shadow-lg dark:bg-[#231f0f] dark:border dark:border-gray-700">
+                <!-- Toolbar -->
+                <div
+                    class="flex items-center justify-between gap-2 border-b border-[#e6e4db] px-6 py-4 dark:border-gray-700">
+                    <!-- Page Heading -->
+                    <p class="text-xl font-bold tracking-tight text-[#181711] dark:text-white">Filter Orders</p>
+                    <button
+                        class="text-[#6C757D] transition-colors hover:text-[#181711] dark:text-gray-400 dark:hover:text-white">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-6 p-6">
+                    <!-- Status Checklists -->
+                    <div>
+                        <p class="pb-2 text-base font-medium leading-normal text-[#181711] dark:text-gray-200">Status
+                        </p>
+                        <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                            <label class="flex cursor-pointer items-center gap-x-3 py-2">
+                                <input
+                                    class="h-5 w-5 rounded border-2 border-[#e6e4db] bg-transparent text-primary checked:border-primary checked:bg-primary checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 dark:border-gray-600 dark:checked:border-primary"
+                                    type="checkbox" />
+                                <p class="text-base font-normal leading-normal text-[#181711] dark:text-gray-300">
+                                    Pending</p>
+                            </label>
+                            <label class="flex cursor-pointer items-center gap-x-3 py-2">
+                                <input
+                                    class="h-5 w-5 rounded border-2 border-[#e6e4db] bg-transparent text-primary checked:border-primary checked:bg-primary checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 dark:border-gray-600 dark:checked:border-primary"
+                                    type="checkbox" />
+                                <p class="text-base font-normal leading-normal text-[#181711] dark:text-gray-300">
+                                    Processing</p>
+                            </label>
+                            <label class="flex cursor-pointer items-center gap-x-3 py-2">
+                                <input
+                                    class="h-5 w-5 rounded border-2 border-[#e6e4db] bg-transparent text-primary checked:border-primary checked:bg-primary checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 dark:border-gray-600 dark:checked:border-primary"
+                                    type="checkbox" />
+                                <p class="text-base font-normal leading-normal text-[#181711] dark:text-gray-300">
+                                    Shipped</p>
+                            </label>
+                            <label class="flex cursor-pointer items-center gap-x-3 py-2">
+                                <input
+                                    class="h-5 w-5 rounded border-2 border-[#e6e4db] bg-transparent text-primary checked:border-primary checked:bg-primary checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 dark:border-gray-600 dark:checked:border-primary"
+                                    type="checkbox" />
+                                <p class="text-base font-normal leading-normal text-[#181711] dark:text-gray-300">
+                                    Completed</p>
+                            </label>
+                            <label class="flex cursor-pointer items-center gap-x-3 py-2">
+                                <input
+                                    class="h-5 w-5 rounded border-2 border-[#e6e4db] bg-transparent text-primary checked:border-primary checked:bg-primary checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 dark:border-gray-600 dark:checked:border-primary"
+                                    type="checkbox" />
+                                <p class="text-base font-normal leading-normal text-[#181711] dark:text-gray-300">
+                                    Cancelled</p>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Date Range -->
+                    <div>
+                        <p class="pb-2 text-base font-medium leading-normal text-[#181711] dark:text-gray-200">Date
+                            Range</p>
+                        <div class="flex flex-wrap items-end gap-4">
+                            <label class="flex flex-1 flex-col min-w-[150px]">
+                                <p class="pb-2 text-sm font-medium leading-normal text-[#6C757D] dark:text-gray-400">
+                                    From</p>
+                                <input
+                                    class="form-input flex h-12 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e6e4db] bg-white p-3 text-base font-normal leading-normal text-[#181711] placeholder:text-[#8c845f] focus:outline-0 focus:ring-0 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-200"
+                                    placeholder="Select date" type="date" value="" />
+                            </label>
+                            <label class="flex flex-1 flex-col min-w-[150px]">
+                                <p class="pb-2 text-sm font-medium leading-normal text-[#6C757D] dark:text-gray-400">To
+                                </p>
+                                <input
+                                    class="form-input flex h-12 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e6e4db] bg-white p-3 text-base font-normal leading-normal text-[#181711] placeholder:text-[#8c845f] focus:outline-0 focus:ring-0 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-200"
+                                    placeholder="Select date" type="date" value="" />
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Payment Method Dropdown -->
+                    <div>
+                        <label class="flex flex-col">
+                            <p class="pb-2 text-base font-medium leading-normal text-[#181711] dark:text-gray-200">
+                                Payment Method</p>
+                            <select
+                                class="form-input flex h-12 w-full min-w-0 flex-1 appearance-none resize-none overflow-hidden rounded-lg border border-[#e6e4db] bg-white bg-[image:--select-button-svg] bg-right-4 bg-no-repeat p-3 text-base font-normal leading-normal text-[#181711] focus:outline-0 focus:ring-0 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-200">
+                                <option value="all">All methods</option>
+                                <option value="vnpay">VNPay</option>
+                                <option value="momo">MoMo</option>
+                                <option value="stripe">Stripe</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap justify-end gap-3 border-t border-[#e6e4db] px-6 py-4 dark:border-gray-700">
+                    <button
+                        class="flex h-11 items-center justify-center rounded-lg border border-[#e6e4db] bg-transparent px-6 text-sm font-bold text-[#181711] transition-colors hover:bg-gray-100 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-700">Reset</button>
+                    <button
+                        class="flex h-11 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-[#231f0f] transition-opacity hover:opacity-80">Apply
+                        Filter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

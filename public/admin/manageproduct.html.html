@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TechNest - Manage Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f9d006",
+            "background-light": "#f8f8f5",
+            "background-dark": "#231f0f",
+            "content-light": "#ffffff",
+            "content-dark": "#1a1a1a",
+            "text-light-primary": "#181711",
+            "text-dark-primary": "#f8f8f5",
+            "text-light-secondary": "#8c845f",
+            "text-dark-secondary": "#a1a1aa",
+            "border-light": "#e6e4db",
+            "border-dark": "#3f3f46",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-text-light-primary dark:text-text-dark-primary">
+  <div class="relative flex min-h-screen w-full">
+    <!-- SideNavBar -->
+    <aside
+      class="flex flex-col w-64 p-4 bg-content-light dark:bg-content-dark border-r border-border-light dark:border-border-dark">
+      <div class="flex-grow">
+        <div class="flex items-center gap-3 mb-8">
+          <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+            data-alt="TechNest company logo"
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVX2GW6MEpsVlbHRwcJQhT126yuRZ3RCFJP1z4patawvGwG06_bhDgp-e-kRNkAlF6Lfo4m1ulpnvY-7krFSCos33j73mDQa8nhlST8hsnDs3U58AXR0jCxxabkwQg_AHUTi3haMKqFQuaWqoRaJY6GWLpl39CpZCtZkVh4XxlRknYZWpjeC3gzzpqVWmxGG3uaW2sCUDWA9dPVSOgINqtmBfk6HoSrxVXpID6ASw6xCPZRgl6MR5uHtECCOnDV8grtJg6n4OdqE0");'>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">
+              TechNest</h1>
+            <p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Admin
+              Panel</p>
+          </div>
+        </div>
+        <nav class="flex flex-col gap-2">
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark transition-colors"
+            href="#">
+            <span class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">dashboard</span>
+            <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Dashboard
+            </p>
+          </a>
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 dark:bg-primary/30" href="#">
+            <span
+              class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">inventory_2</span>
+            <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-bold leading-normal">Products</p>
+          </a>
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark transition-colors"
+            href="#">
+            <span
+              class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">receipt_long</span>
+            <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Orders</p>
+          </a>
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark transition-colors"
+            href="#">
+            <span class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">group</span>
+            <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Customers
+            </p>
+          </a>
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-background-light dark:hover:bg-background-dark transition-colors"
+            href="#">
+            <span class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">settings</span>
+            <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Settings
+            </p>
+          </a>
+        </nav>
+      </div>
+      <button
+        class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light-primary text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+        <span class="truncate">Add New Product</span>
+      </button>
+    </aside>
+    <!-- Main Content -->
+    <main class="flex-1 p-8 overflow-x-hidden">
+      <div class="w-full max-w-7xl mx-auto">
+        <!-- PageHeading -->
+        <header class="flex flex-wrap justify-between items-center gap-4 mb-6">
+          <h1
+            class="text-text-light-primary dark:text-text-dark-primary text-4xl font-black leading-tight tracking-[-0.033em]">
+            Manage Products</h1>
+          <button
+            class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light-primary text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity sm:hidden">
+            <span class="truncate">Add New Product</span>
+          </button>
+        </header>
+        <!-- Search and Filter Bar -->
+        <div
+          class="mb-6 p-4 bg-content-light dark:bg-content-dark rounded-xl border border-border-light dark:border-border-dark">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-center">
+            <!-- SearchBar -->
+            <div class="lg:col-span-2">
+              <label class="flex flex-col w-full h-12">
+                <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                  <div
+                    class="text-text-light-secondary dark:text-text-dark-secondary flex bg-background-light dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg">
+                    <span class="material-symbols-outlined">search</span>
+                  </div>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-text-light-primary dark:text-text-dark-primary focus:outline-0 focus:ring-2 focus:ring-primary focus:ring-inset border-none bg-background-light dark:bg-background-dark h-full placeholder:text-text-light-secondary placeholder:dark:text-text-dark-secondary pl-2 text-base font-normal leading-normal"
+                    placeholder="Search by product name..." value="" />
+                </div>
+              </label>
+            </div>
+            <!-- Chips/Filters -->
+            <div class="flex gap-3 flex-wrap items-center lg:col-span-2 justify-start md:justify-end">
+              <button
+                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark pl-4 pr-2 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">
+                  Category</p>
+                <span
+                  class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary text-base">expand_more</span>
+              </button>
+              <button
+                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark pl-4 pr-2 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Stock
+                  Status</p>
+                <span
+                  class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary text-base">expand_more</span>
+              </button>
+              <button
+                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark px-4 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                <p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Reset
+                </p>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Table -->
+        <div
+          class="overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-content-light dark:bg-content-dark">
+          <div class="overflow-x-auto">
+            <table class="min-w-full w-full">
+              <thead class="bg-background-light dark:bg-background-dark">
+                <tr>
+                  <th class="p-4 w-12 text-left">
+                    <input
+                      class="h-5 w-5 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                      type="checkbox" />
+                  </th>
+                  <th
+                    class="p-4 text-left text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary uppercase tracking-wider">
+                    Product</th>
+                  <th
+                    class="p-4 text-left text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary uppercase tracking-wider">
+                    Category</th>
+                  <th
+                    class="p-4 text-left text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary uppercase tracking-wider">
+                    Stock</th>
+                  <th
+                    class="p-4 text-left text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary uppercase tracking-wider">
+                    Price</th>
+                  <th
+                    class="p-4 text-left text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary uppercase tracking-wider">
+                    Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border-light dark:divide-border-dark">
+                <tr class="hover:bg-background-light dark:hover:bg-background-dark transition-colors">
+                  <td class="p-4 w-12"><input
+                      class="h-5 w-5 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                      type="checkbox" /></td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                      <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg w-10 h-10"
+                        data-alt="Graphics card product image"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfgqvgUegAQ1ktdCRxKOeDFaZ04ZEmUbV1g5SPWOLTmFkeUfn1RZwxkng_tZPid2Ssms-IbrDQ8deTvK0m-KBmWgUWaonjhKfmXC9q_FOhPFBEIQlRXRByM_bCwMftFyzh9TnXgz_-ZvMfj3FDvDIZMalitw572GoGWxVUwXFfmdfE5_bUTD9o26zy0AudGg6RVBPAtyObz1C-5Slu8W0qsjDz76EPD3UxK73F-pjWV4OJ3cBTnawbVLdPxm4EUb2je9csTl0b2MA");'>
+                      </div>
+                      <span class="font-medium text-text-light-primary dark:text-text-dark-primary">Graphics Card</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">GPU</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+                      <span class="text-text-light-primary dark:text-text-dark-primary">50 in stock</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">$1599.00
+                  </td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <button
+                        class="p-2 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-secondary dark:text-text-dark-secondary transition-colors"><span
+                          class="material-symbols-outlined">edit</span></button>
+                      <button class="p-2 rounded-lg hover:bg-red-500/20 text-red-500 transition-colors"><span
+                          class="material-symbols-outlined">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-background-light dark:hover:bg-background-dark transition-colors">
+                  <td class="p-4 w-12"><input
+                      class="h-5 w-5 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                      type="checkbox" /></td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                      <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg w-10 h-10"
+                        data-alt="CPU product image"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxjjsg7Fhx3ggUAgjQ-OrsHUaoFdHyd3pCArrgoBYQK6H1ValcQRmq_BGeNJqxnOSaTI1ZaTsarABxybOzVX5f7VaKsLCtEAD3cbFlEwwPMzA0aYd_J12P44P4URHp7UCC5V9Y_PBpAV-G3VaU80F_rFmC_oMv_7dVCjx1Ai7Ax8k4YlGxr2HSyZScDiY-J51qfuC2nzGRgVXeUvZaGyfYsTpuAPifq3iI0MkIbnwTUMoVuu00CpAmaIl3Qo4RySF8KGMn8qIw3Ao");'>
+                      </div>
+                      <span class="font-medium text-text-light-primary dark:text-text-dark-primary">Processor</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">CPU</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+                      <span class="text-text-light-primary dark:text-text-dark-primary">120 in stock</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">$549.00</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <button
+                        class="p-2 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-secondary dark:text-text-dark-secondary transition-colors"><span
+                          class="material-symbols-outlined">edit</span></button>
+                      <button class="p-2 rounded-lg hover:bg-red-500/20 text-red-500 transition-colors"><span
+                          class="material-symbols-outlined">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-background-light dark:hover:bg-background-dark transition-colors">
+                  <td class="p-4 w-12"><input
+                      class="h-5 w-5 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                      type="checkbox" /></td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                      <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg w-10 h-10"
+                        data-alt="RAM memory stick product image"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1J7MjgzJKGUsj6eLG7o9PGiGk7MPrLaWiueM2b9t29WL1cYTz1m5qSVYmMJJg0lQp1RQtJlGTspQ3oOyTDRRTx0PvJwbTZnvzA64w28oicsVavjejKXP-rgvTD1zXnNecVdD8Tl9bHf4o2LBj-Vwp_Z66J7ds2QwpncIQ3opH1lGwf6Yie3QcB8q5a7YdCzuP9OEzlqyq2RwVcuYTapq2duGWO3aIqWQv_w_TfSwC5cjbIVQdvcE1cjwB2my-Sa05Az7HQYy2RHk");'>
+                      </div>
+                      <span class="font-medium text-text-light-primary dark:text-text-dark-primary">Memory (RAM)</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">RAM</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <div class="w-2.5 h-2.5 rounded-full bg-orange-500"></div>
+                      <span class="text-text-light-primary dark:text-text-dark-primary">15 in stock</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">$99.99</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <button
+                        class="p-2 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-secondary dark:text-text-dark-secondary transition-colors"><span
+                          class="material-symbols-outlined">edit</span></button>
+                      <button class="p-2 rounded-lg hover:bg-red-500/20 text-red-500 transition-colors"><span
+                          class="material-symbols-outlined">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-background-light dark:hover:bg-background-dark transition-colors">
+                  <td class="p-4 w-12"><input
+                      class="h-5 w-5 rounded border-border-light dark:border-border-dark border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                      type="checkbox" /></td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                      <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg w-10 h-10"
+                        data-alt="Gaming mouse product image"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCdDpgLbM49h8wylLW70IPSFgp1lAWhbr7FfK-TpQwqh4xmbBOzpQsrW_u4Wj23ODTAngPHRydKmnMQNDEjR0xnj1zq4Hj8M5IQfqwxbrHXmtRzQCECOyAV08Bmp6vJZoNl6WJFN844WQQ5rcl7xXE-6L0vgjZk5byTUqfyrdqQXVVGATHS64ABUdNLrK_S767nKOEJ8Ch8l-ak8NWd9Lsk1NSa1FFAfeQm5qN4-GILJktMUx0hp6cDe2cq-GQtEsC6UyOt5q9QHJs");'>
+                      </div>
+                      <span class="font-medium text-text-light-primary dark:text-text-dark-primary">Gaming Mouse</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">Accessory
+                  </td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <div class="w-2.5 h-2.5 rounded-full bg-red-500"></div>
+                      <span class="text-text-light-primary dark:text-text-dark-primary">Out of stock</span>
+                    </div>
+                  </td>
+                  <td class="p-4 whitespace-nowrap text-text-light-secondary dark:text-text-dark-secondary">$159.00</td>
+                  <td class="p-4 whitespace-nowrap">
+                    <div class="flex items-center gap-2">
+                      <button
+                        class="p-2 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-secondary dark:text-text-dark-secondary transition-colors"><span
+                          class="material-symbols-outlined">edit</span></button>
+                      <button class="p-2 rounded-lg hover:bg-red-500/20 text-red-500 transition-colors"><span
+                          class="material-symbols-outlined">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Pagination -->
+          <div class="flex items-center justify-between p-4 border-t border-border-light dark:border-border-dark">
+            <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Showing 1 to 4 of 25 results</p>
+            <div class="flex items-center gap-2">
+              <button
+                class="flex items-center justify-center h-8 w-8 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                disabled="">
+                <span class="material-symbols-outlined text-base">chevron_left</span>
+              </button>
+              <button
+                class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary/30 text-text-light-primary dark:text-text-dark-primary font-bold text-sm">1</button>
+              <button
+                class="flex items-center justify-center h-8 w-8 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-primary dark:text-text-dark-primary font-medium text-sm transition-colors">2</button>
+              <button
+                class="flex items-center justify-center h-8 w-8 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 text-text-light-primary dark:text-text-dark-primary font-medium text-sm transition-colors">3</button>
+              <button
+                class="flex items-center justify-center h-8 w-8 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                <span class="material-symbols-outlined text-base">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TechNest - Admin Settings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f9d006",
+            "background-light": "#f8f8f5",
+            "background-dark": "#231f0f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="flex flex-grow">
+      <!-- SideNavBar -->
+      <aside
+        class="flex w-64 flex-col border-r border-[#e6e4db] dark:border-background-dark/20 bg-white dark:bg-black/10 p-4">
+        <div class="flex h-full flex-col justify-between">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="Admin profile picture"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC5OewDcJPx-KO4bSdaSLkBDIPINnr75YvszycsA0pUopMZ_Cu2A-rulIAhSHmq_h7P21qTx_GCW0WY-E6eIaW0dMnq0JTh87MHRnIgwkooy7fauLaMacG89iSz3-IyCC5MQabIEDlGxgy64_3AOYGRWwNx7Kt8Lr966HI87IieLujLSgx8udmKtsJH60KcLNSxAlebpKd_ssKNwJyELqHn00Tc43VUpvcZiWHlUFAGtwKH6ZaB4JnW8nzGkQyE3kTfZPxyKu0qfKk");'>
+              </div>
+              <div class="flex flex-col">
+                <h1 class="text-[#181711] dark:text-white text-base font-medium leading-normal">Admin</h1>
+                <p class="text-[#8c845f] dark:text-gray-400 text-sm font-normal leading-normal">TechNest</p>
+              </div>
+            </div>
+            <nav class="flex flex-col gap-2 mt-4">
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5"
+                href="#">
+                <span class="material-symbols-outlined">dashboard</span>
+                <p class="text-sm font-medium leading-normal">Dashboard</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5"
+                href="#">
+                <span class="material-symbols-outlined">shopping_cart</span>
+                <p class="text-sm font-medium leading-normal">Orders</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5"
+                href="#">
+                <span class="material-symbols-outlined">inventory_2</span>
+                <p class="text-sm font-medium leading-normal">Products</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-black dark:text-white dark:bg-primary/30"
+                href="#">
+                <span class="material-symbols-outlined fill">settings</span>
+                <p class="text-sm font-medium leading-normal">Settings</p>
+              </a>
+            </nav>
+          </div>
+          <div class="flex flex-col gap-1">
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5"
+              href="#">
+              <span class="material-symbols-outlined">logout</span>
+              <p class="text-sm font-medium leading-normal">Logout</p>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- Main Content -->
+      <main class="flex-1 p-6 lg:p-10">
+        <div class="mx-auto max-w-4xl">
+          <!-- Breadcrumbs -->
+          <div class="flex flex-wrap gap-2 pb-4">
+            <a class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal" href="#">Admin</a>
+            <span class="text-[#8c845f] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+            <span class="text-[#181711] dark:text-white text-sm font-medium leading-normal">Settings</span>
+          </div>
+          <!-- PageHeading -->
+          <div class="flex flex-wrap justify-between gap-3 pb-8">
+            <div class="flex min-w-72 flex-col gap-2">
+              <h1 class="text-[#181711] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Admin
+                Settings</h1>
+              <p class="text-[#8c845f] dark:text-gray-400 text-base font-normal leading-normal">Configure site-wide
+                options and preferences for TechNest.</p>
+            </div>
+          </div>
+          <!-- Settings Sections -->
+          <div class="flex flex-col gap-8">
+            <!-- General Settings Section -->
+            <div class="w-full rounded-xl border border-[#e6e4db] dark:border-white/10 bg-white dark:bg-black/10 p-6">
+              <h2 class="text-[#181711] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-5">
+                General Site Settings</h2>
+              <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <label class="flex flex-col w-full">
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Store Name</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-white/20 bg-transparent dark:bg-transparent h-12 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="Enter store name" value="TechNest" />
+                </label>
+                <label class="flex flex-col w-full">
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Store URL</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-white/20 bg-transparent dark:bg-transparent h-12 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="https://example.com" value="https://technest.com" />
+                </label>
+              </div>
+              <div class="mt-6 flex items-center justify-between">
+                <div>
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal">Maintenance Mode</p>
+                  <p class="text-sm text-[#8c845f] dark:text-gray-400">Temporarily take your store offline.</p>
+                </div>
+                <label class="relative inline-flex cursor-pointer items-center">
+                  <input class="peer sr-only" type="checkbox" value="" />
+                  <div
+                    class="peer h-6 w-11 rounded-full bg-[#e6e4db] dark:bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 dark:after:border-gray-600 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50">
+                  </div>
+                </label>
+              </div>
+            </div>
+            <!-- Appearance Section -->
+            <div class="w-full rounded-xl border border-[#e6e4db] dark:border-white/10 bg-white dark:bg-black/10 p-6">
+              <h2 class="text-[#181711] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-5">
+                Appearance</h2>
+              <div class="flex items-center gap-6">
+                <img class="h-16 w-16 object-contain rounded-lg bg-gray-100 p-2" data-alt="TechNest current store logo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSfjLm0exejlTQi7l_jf2trdM5fRdbwwaKr8PtLpZeS5Fzg5QjvHB8q_73bqSZLgfR5zKZCH9YDqtgi121uaFh4U6t4Cq4cAaV8NpHA8YRFjH8waWM3jR7EhvQURU6jCOgQbsgzriFv06d4QRvx8JR3bMMWhgFdSutlvgBXHZqnELH1_ilhXMhS8u6J52j5nuz-UMA7ivcTJtKOXydCmBXHE8P_MY9uhBtNX6zsmaWOWp-R2EfPwMPEPeoFzyO1zOjXg7VA4uzoI" />
+                <div>
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-1">Store Logo</p>
+                  <p class="text-sm text-[#8c845f] dark:text-gray-400 pb-2">Upload a logo for your store (PNG, JPG,
+                    SVG).</p>
+                  <button
+                    class="flex items-center justify-center rounded-lg border border-[#e6e4db] dark:border-white/20 bg-transparent px-4 py-2 text-sm font-medium text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5 transition-colors">Change
+                    Logo</button>
+                </div>
+              </div>
+            </div>
+            <!-- Payment Gateways Section -->
+            <div class="w-full rounded-xl border border-[#e6e4db] dark:border-white/10 bg-white dark:bg-black/10 p-6">
+              <h2 class="text-[#181711] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-5">
+                Payment Gateways</h2>
+              <div class="space-y-6">
+                <div class="flex items-start justify-between">
+                  <div>
+                    <p class="text-[#181711] dark:text-white text-base font-medium leading-normal">Stripe</p>
+                    <p class="text-sm text-[#8c845f] dark:text-gray-400">Accept payments via Stripe.</p>
+                  </div>
+                  <label class="relative inline-flex cursor-pointer items-center">
+                    <input checked="" class="peer sr-only" type="checkbox" value="" />
+                    <div
+                      class="peer h-6 w-11 rounded-full bg-[#e6e4db] dark:bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 dark:after:border-gray-600 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50">
+                    </div>
+                  </label>
+                </div>
+                <div class="flex items-start justify-between">
+                  <div>
+                    <p class="text-[#181711] dark:text-white text-base font-medium leading-normal">PayPal</p>
+                    <p class="text-sm text-[#8c845f] dark:text-gray-400">Accept payments via PayPal.</p>
+                  </div>
+                  <label class="relative inline-flex cursor-pointer items-center">
+                    <input checked="" class="peer sr-only" type="checkbox" value="" />
+                    <div
+                      class="peer h-6 w-11 rounded-full bg-[#e6e4db] dark:bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 dark:after:border-gray-600 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50">
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <!-- Contact Information Section -->
+            <div class="w-full rounded-xl border border-[#e6e4db] dark:border-white/10 bg-white dark:bg-black/10 p-6">
+              <h2 class="text-[#181711] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-5">
+                Contact Information</h2>
+              <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <label class="flex flex-col w-full">
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Public Email</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-white/20 bg-transparent dark:bg-transparent h-12 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="your@email.com" value="support@technest.com" />
+                </label>
+                <label class="flex flex-col w-full">
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Phone Number</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-white/20 bg-transparent dark:bg-transparent h-12 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="(555) 555-5555" value="(123) 456-7890" />
+                </label>
+                <label class="flex flex-col w-full md:col-span-2">
+                  <p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Physical Address
+                  </p>
+                  <textarea
+                    class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-white/20 bg-transparent dark:bg-transparent min-h-24 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="123 Tech Lane, Silicon Valley, CA">123 Component Drive, San Jose, CA 95134</textarea>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- Action Bar -->
+          <div
+            class="sticky bottom-0 mt-8 flex justify-end gap-3 border-t border-[#e6e4db] dark:border-white/10 bg-background-light dark:bg-background-dark py-4">
+            <button
+              class="flex items-center justify-center rounded-lg bg-transparent px-6 py-3 text-base font-semibold text-[#181711] dark:text-white hover:bg-black/5 dark:hover:bg-white/5 transition-colors">Discard</button>
+            <button
+              class="flex items-center justify-center rounded-lg bg-primary px-6 py-3 text-base font-semibold text-black hover:bg-primary/90 transition-colors">Save
+              Changes</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>

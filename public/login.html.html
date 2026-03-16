@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest - Login</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd400",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23200f",
+                        "text-primary-light": "#181710",
+                        "text-primary-dark": "#f8f8f5",
+                        "text-secondary-light": "#8d855e",
+                        "text-secondary-dark": "#a8a28f",
+                        "border-light": "#e7e4da",
+                        "border-dark": "#4d493a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .form-input {
+            background-color: white;
+        }
+
+        .dark .form-input {
+            background-color: #3a3723;
+        }
+
+        .form-input:focus {
+            border-color: #ffd400;
+        }
+    </style>
+</head>
+
+<body class="font-display">
+    <div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root"
+        style='font-family: Inter, "Noto Sans", sans-serif;'>
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="flex flex-1 items-stretch justify-center">
+                <div class="layout-content-container flex w-full max-w-6xl flex-1 flex-col p-4 md:p-8">
+                    <div class="flex w-full grow items-center justify-center">
+                        <div
+                            class="flex w-full max-w-4xl overflow-hidden rounded-xl bg-white dark:bg-background-dark shadow-lg">
+                            <div class="hidden md:flex md:w-1/2">
+                                <div class="w-full bg-cover bg-center bg-no-repeat aspect-auto"
+                                    data-alt="A close-up of a high-performance computer graphics card with glowing lights"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCrPpOqK-5k419gma3L_rhMbTtZqtMd-I2nxT3ej3g8QfhnCRP5gnMVXb2NdpTJNKZ4kaHF4IcSazQHzYtDkvBjyV2MlnhMHv7MbjGwsklKWLeE-A7loTM7OQxWAU8X9Qai91rBeJCkCnsXcANx1U3df2CM2t8GRHEfXZzKiYdQ9J0lMdB-e_qPURyclIAZG5qIPCIoIZM1zDkwGF5jqRho89A688zvJB0l88iUHuEmzLKs-cwkgdmBcYh8gHcxVU5-E5agCg1ko_Q");'>
+                                </div>
+                            </div>
+                            <div class="w-full p-8 sm:p-12 md:w-1/2 flex flex-col justify-center">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="material-symbols-outlined text-primary text-4xl">memory</span>
+                                    <h1 class="text-2xl font-bold text-text-primary-light dark:text-text-primary-dark">
+                                        TechNest</h1>
+                                </div>
+                                <div class="flex flex-wrap justify-between gap-3 mb-6">
+                                    <p
+                                        class="text-text-primary-light dark:text-text-primary-dark text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">
+                                        Welcome Back</p>
+                                </div>
+                                <form class="flex flex-col gap-4">
+                                    <label class="flex flex-col flex-1">
+                                        <p
+                                            class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2">
+                                            Username or Email</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-0 border border-border-light dark:border-border-dark bg-white dark:bg-background-dark focus:border-primary h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal"
+                                            placeholder="Enter your username or email" value="" />
+                                    </label>
+                                    <label class="flex flex-col flex-1">
+                                        <p
+                                            class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2">
+                                            Password</p>
+                                        <div class="flex w-full flex-1 items-stretch rounded-lg">
+                                            <input
+                                                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-0 border border-border-light dark:border-border-dark bg-white dark:bg-background-dark focus:border-primary h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] rounded-r-none border-r-0 pr-2 text-base font-normal leading-normal"
+                                                placeholder="Enter your password" type="password" value="" />
+                                            <div
+                                                class="text-text-secondary-light dark:text-text-secondary-dark flex border border-border-light dark:border-border-dark bg-white dark:bg-background-dark items-center justify-center pr-[15px] rounded-r-lg border-l-0">
+                                                <span
+                                                    class="material-symbols-outlined cursor-pointer text-2xl">visibility</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                    <p
+                                        class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal pb-3 pt-1 text-right underline cursor-pointer">
+                                        Forgot your password?</p>
+                                    <button
+                                        class="flex items-center justify-center text-center font-bold text-black bg-primary h-14 w-full rounded-lg text-base leading-6 transition-colors hover:bg-yellow-400"
+                                        type="submit">Log In</button>
+                                </form>
+                                <div class="relative flex items-center py-5">
+                                    <div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+                                    <span
+                                        class="mx-4 flex-shrink text-sm text-text-secondary-light dark:text-text-secondary-dark">For
+                                        Demonstration: Sandbox Login</span>
+                                    <div class="flex-grow border-t border-border-light dark:border-border-dark"></div>
+                                </div>
+                                <div class="grid grid-cols-3 gap-4">
+                                    <button
+                                        class="flex items-center justify-center gap-2 rounded-lg border border-border-light dark:border-border-dark p-3 text-sm font-medium text-text-primary-light dark:text-text-primary-dark hover:bg-background-light dark:hover:bg-opacity-10 dark:hover:bg-white"><img
+                                            alt="MoMo logo" class="h-6 w-6"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtCm634_ZDDql5q_YoPA9hTZDfLwVtzvFK5DbazS1rexBbp_xRtwrbhMxHcQxI65CbW6PjzQML1NrMMSXdldLKRylsUOd23EE4BlC303Zmdm5u9lNWiz68ECXa_i8W_RRNicFQzUvDkdlc_Ds9YY_eUcD73F5R1-JWzEBMQSS_Ndng4VW0C6EVXdam7GlxOTfDLmn3bFsIRWROCVtyYVgiADq5IvzV_8G8IE47ShQwynjiOsukbNUXobv0y7IxrItW4lJUE5WK2M8" />MoMo</button>
+                                    <button
+                                        class="flex items-center justify-center gap-2 rounded-lg border border-border-light dark:border-border-dark p-3 text-sm font-medium text-text-primary-light dark:text-text-primary-dark hover:bg-background-light dark:hover:bg-opacity-10 dark:hover:bg-white"><img
+                                            alt="VNPay logo" class="h-6 w-6"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIjqaAqZNJBNIL1d0uvRDlYB6autKvgOhewmSbbRzTiqjgNJJ_dsbGwOmrlOnXS2wrZ3bcnSthxWm493nFqKYBIQCSonpUfyzQskM9v497W7GiKOnC5hmJSJy1dAK1dpksU99hko0frfkRTQ6jNclyyHvRndhn1Hga4qqu2czx9t-AijmAYdkhGRSt_wLRhsTYdKHeqQmpGoluJMpKmKEP_iph6JQqB-JVTIUcnBIrwtZWuI9Uf5h3iaO4sdg97l4XWZwSR_lYvA0" />VNPay</button>
+                                    <button
+                                        class="flex items-center justify-center gap-2 rounded-lg border border-border-light dark:border-border-dark p-3 text-sm font-medium text-text-primary-light dark:text-text-primary-dark hover:bg-background-light dark:hover:bg-opacity-10 dark:hover:bg-white"><img
+                                            alt="Stripe logo" class="h-6 w-6"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9zrm-vmveuun9iKyf6RCt9xHAAPzJ_leCm1v8jC3LJ36BnMd_JU5u_9mrYx7fEmRjQFvNPL6jQsODP4OLZsMWy1N73ff8P6lUM9yJKfZTOql_TEVopgVYr81vj-S51tANQzfwzkC9ffWaL_0qKkreYJqRRbsfPBaAnlXAaTYqmgiMd--1q_YQRvdzKO8Lot0h7iCJxzVxq-FuvHBIoSHezupgw6kmqBI9x4x4LKBbrxbIObWbMNpAhmEIFhLQN8pKI9DnJvzj4Mg" />Stripe</button>
+                                </div>
+                                <p
+                                    class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal text-center mt-8">
+                                    Don't have an account? <a class="font-medium text-primary hover:underline"
+                                        href="#">Sign Up</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

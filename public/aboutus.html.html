@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>About Us - TechNest</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f9d006",
+            "background-light": "#f8f8f5",
+            "background-dark": "#181711",
+            "text-light": "#181711",
+            "text-dark": "#f8f8f5",
+            "card-light": "#ffffff",
+            "card-dark": "#231f0f",
+            "border-light": "#e6e4db",
+            "border-dark": "#3a362a"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <header
+        class="sticky top-0 z-50 flex items-center justify-center border-b border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+        <nav class="flex items-center justify-between whitespace-nowrap px-4 sm:px-10 py-3 w-full max-w-7xl">
+          <div class="flex items-center gap-8">
+            <div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+              <span class="material-symbols-outlined text-primary text-2xl">memory</span>
+              <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+              <a class="text-sm font-medium leading-normal" href="#">Home</a>
+              <a class="text-sm font-medium leading-normal" href="#">Products</a>
+              <a class="text-primary text-sm font-bold leading-normal" href="#">About Us</a>
+              <a class="text-sm font-medium leading-normal" href="#">Contact</a>
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end items-center gap-2">
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-black/5 dark:hover:bg-white/5">
+              <span class="material-symbols-outlined text-xl">search</span>
+            </button>
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-black/5 dark:hover:bg-white/5">
+              <span class="material-symbols-outlined text-xl">shopping_cart</span>
+            </button>
+            <button
+              class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em]">
+              <span class="truncate">Login</span>
+            </button>
+            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              data-alt="User profile picture"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBFS92eAKUk3G6Xrhk3vigVPTgdK_iJE7nXXBi2r3ndanWokxwiCnIbfPTcBrKBIyDfoSr9VQcFRzQYMghtBPYjiCcceL6YNmGkURrLUaYcCHLLyaBvtmyUsxqCQDBPtC3pIyXxkhjQIUleTS9IIkAjxllF9on8ZRMJEpR4rSs1kNK2v8xHJy9AFprNqw-XF1alV7vWf5l2sXeJn54Aox9lp34ippQh5L7gLn5IjcvBRbjOMtIvZ4jrqpY8ymjuNyaVY9S2eqHd-uA");'>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main class="flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col max-w-7xl flex-1 px-4 sm:px-10">
+          <!-- Hero Section -->
+          <div class="w-full @container">
+            <div class="@[480px]:p-4">
+              <div
+                class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4"
+                style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEtuHk3-mcsYTssaIzA9mIiQFik_Zuto-TOGCQdNSWFqqhehtnMoEVwSKGUHm5-KXlZtaPLV3sOjsX-dGWy3AwnJkNBmQ9vmmDA8bq9G0cGod4elkMKYSOZmZzYvFZCRbks08GSbvsKKspL7oTtyzNtaNbT1Ew8h163AX1DaTp1facudMDUoNNhcp14UavjqZMyVoo_4bhLVjY2kjJZ_AYnOocpTa0e0QIZlFiG0NTdaPEKbAw9Io4MrBnr6TaCCF5tUzZMCEpRck')">
+                <div class="flex flex-col gap-2 text-center">
+                  <h1
+                    class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                    Building the Future of PC Tech, Together.
+                  </h1>
+                  <h2
+                    class="text-white/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                    Discover the story, mission, and people behind TechNest.
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Section: Who We Are -->
+          <h2
+            class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-12 sm:pt-16">
+            Who We Are</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4">
+            <div
+              class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col">
+              <span class="material-symbols-outlined text-primary text-3xl">history</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Our Story</h3>
+                <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">
+                  Discover the journey of how TechNest was founded and grew into a leading provider of PC components.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col">
+              <span class="material-symbols-outlined text-primary text-3xl">rocket_launch</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Our Mission</h3>
+                <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">
+                  To empower builders and gamers with the highest quality components and unparalleled customer service.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 flex-col">
+              <span class="material-symbols-outlined text-primary text-3xl">visibility</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Our Vision</h3>
+                <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">To be the most
+                  trusted and innovative destination for PC enthusiasts worldwide.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Section: Our Values -->
+          <h2
+            class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-12 sm:pt-16">
+            Our Values</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-4">
+            <div
+              class="flex flex-col gap-3 items-center text-center rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+              <span class="material-symbols-outlined text-primary text-3xl">lightbulb</span>
+              <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Innovation</h3>
+              <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Pushing the
+                boundaries of performance and technology.</p>
+            </div>
+            <div
+              class="flex flex-col gap-3 items-center text-center rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+              <span class="material-symbols-outlined text-primary text-3xl">verified</span>
+              <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Quality</h3>
+              <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Providing only the
+                best, most reliable components.</p>
+            </div>
+            <div
+              class="flex flex-col gap-3 items-center text-center rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+              <span class="material-symbols-outlined text-primary text-3xl">groups</span>
+              <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Community</h3>
+              <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Building a
+                passionate and supportive enthusiast network.</p>
+            </div>
+            <div
+              class="flex flex-col gap-3 items-center text-center rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+              <span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+              <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Customer-Centric</h3>
+              <p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Putting our
+                customers at the heart of everything we do.</p>
+            </div>
+          </div>
+          <!-- Section: Meet Our Team -->
+          <h2
+            class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-12 sm:pt-16">
+            Meet Our Team</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-4">
+            <div class="flex flex-col items-center gap-4 text-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-32"
+                data-alt="Team member Jane Doe"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjWjI97fyPa3IEsDlMpSqcziYvoPs-HCR0w31aQKyM668w0JsxSYec2fNrF1tqmW5cL_esqS0PiDUa5oa9AmI5B1PJUij5390KoU9sIuye0q6lNbwCXFskoYkE3EZPSmvjDxhJu8ccprRTW29yNxij6mwSIIaK8je5ajFxLjwm5I-jEVXWJ8Lz_lhf3DsTWETZOXHEPZWlEGf_4VXZJFiab2xYSn5D7VP0m_6Ipx4jyDIzdtqnfMfBAsthTTi7DL8ysXRNdDCNoEc");'>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Jane Doe</h3>
+                <p class="text-primary text-sm font-medium leading-normal">Founder &amp; CEO</p>
+              </div>
+            </div>
+            <div class="flex flex-col items-center gap-4 text-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-32"
+                data-alt="Team member John Smith"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcMxQTniwnU1cMAD3QZFiI6AcjA062huGeZuI7w51t4Z3YDuvFpLDddrUAkBtQ-zqKAHPA6DFfbwu0s_q3SZfKvHnEJplIMWNYlWcjOav9peZL64qLtzcr4DsSn1hj_oK61dJcNLOjNFSZFYPBYOSebZ8urAW310LEBgMzxRxnnU5wREsOnbxvLLWtBwTo44qCLk-NPepohxef2ljGLIPicy1m-8NSX82APqPJ8PcsIM7aHEUZ_uI4QGvbX_GjmI9B3M53dMW5dMM");'>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">John Smith</h3>
+                <p class="text-primary text-sm font-medium leading-normal">Chief Technology Officer</p>
+              </div>
+            </div>
+            <div class="flex flex-col items-center gap-4 text-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-32"
+                data-alt="Team member Emily Jones"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDS_KS-fCrZRICYu5sQC0fGSfARKkc01-wKiGNEOvG8EWfvq2cLCDxl3gN6BEoRO21HG6b9NskzLQ3jyy99aPKBLmiTPvib6UySq7rdpTQXveNhNc-nAPZ7Hi5oDIsvC51-XpV02LDCDE9fOmPDGWUP7VBS6Mf8YxOwGylRBgFuUSfXp1ii74wPG3sGp5fk4W-Xx0EZ2lARPkJy98vZcWtmyL04riAYbTFZgF3R95tKtZ8B_4Vi71Gf6lL7MsU9WjCZRj32lEQW4YY");'>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Emily Jones</h3>
+                <p class="text-primary text-sm font-medium leading-normal">Head of Product</p>
+              </div>
+            </div>
+            <div class="flex flex-col items-center gap-4 text-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-32"
+                data-alt="Team member Michael Brown"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3okTXfYHyZ0mBTqnRd-PbVdWx_bp5gxsk-qw9LlJljJ_y3tu21T2meTi9u85G6pmZV7D8nGWPvi4P2b30THuEbYte_kFAAhVtuANhByqAFFBtlDcpE5XzfzeuV7edhJzasd6qUYU3VxhVI0XlVW8s58sSca8T9UN2tqwUubldYWPmq92H4sVGgfUBchJSuJGoWJf0wtfAqNZ2yQ1TgoXa65jPk3F9iDADOHUOrJsaxkASg9aTgfUOF10VhbYkin5cJBGSClXquKY");'>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Michael Brown</h3>
+                <p class="text-primary text-sm font-medium leading-normal">Lead Engineer</p>
+              </div>
+            </div>
+          </div>
+          <!-- CTA Section -->
+          <div
+            class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl p-8 sm:p-12 my-16 flex flex-col items-center justify-center text-center gap-4">
+            <h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em]">Join
+              Our Team</h2>
+            <p class="text-text-light/70 dark:text-text-dark/70 text-base font-normal leading-normal max-w-lg">We're
+              always looking for passionate people to join us on our mission. If you love technology and want to make an
+              impact, check out our open positions.</p>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 mt-4 bg-primary text-text-light text-base font-bold leading-normal tracking-[0.015em]">
+              <span class="truncate">View Careers</span>
+            </button>
+          </div>
+        </div>
+      </main>
+      <!-- Footer -->
+      <footer
+        class="bg-card-light dark:bg-card-dark border-t border-border-light dark:border-border-dark w-full flex justify-center mt-10">
+        <div class="w-full max-w-7xl p-8 sm:p-10">
+          <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+            <div class="col-span-2 lg:col-span-1 flex flex-col gap-4">
+              <div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+                <span class="material-symbols-outlined text-primary text-2xl">memory</span>
+                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+              </div>
+              <p class="text-text-light/70 dark:text-text-dark/70 text-sm">Your destination for high-quality PC
+                components and accessories.</p>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-bold text-text-light dark:text-text-dark">Shop</h4>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Processors</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Graphics
+                Cards</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Motherboards</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Storage</a>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-bold text-text-light dark:text-text-dark">Company</h4>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">About Us</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Careers</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Blog</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Contact Us</a>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-bold text-text-light dark:text-text-dark">Support</h4>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">FAQ</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Shipping</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Returns</a>
+              <a class="text-sm text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">Warranty</a>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-bold text-text-light dark:text-text-dark">Follow Us</h4>
+              <div class="flex gap-4">
+                <a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">FB</a>
+                <a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">TW</a>
+                <a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary" href="#">IG</a>
+              </div>
+            </div>
+          </div>
+          <div
+            class="border-t border-border-light dark:border-border-dark mt-8 pt-6 text-center text-sm text-text-light/50 dark:text-text-dark/50">
+            <p>© 2024 TechNest. All Rights Reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+
+</html>

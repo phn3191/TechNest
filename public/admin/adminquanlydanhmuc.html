@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quản lý Danh mục sản phẩm - TechNest Admin</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#F2C94C",
+            "background-light": "#f8f8f5",
+            "background-dark": "#1a1a1a",
+            "gray-50": "#F9F9F9",
+            "gray-100": "#F2F2F2",
+            "gray-200": "#E0E0E0",
+            "gray-400": "#BDBDBD",
+            "gray-800": "#4F4F4F",
+            "dark-text": "#2C2C2C",
+            "green-status": "#27AE60"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "8px",
+            "lg": "8px",
+            "xl": "8px",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'subtle': '0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05)',
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full group/design-root">
+<!-- SideNavBar -->
+<aside class="flex flex-col w-64 bg-white dark:bg-zinc-900 border-r border-gray-200 dark:border-zinc-800 shrink-0">
+<div class="p-4 flex items-center justify-center border-b border-gray-200 dark:border-zinc-800 h-16">
+<h1 class="text-2xl font-bold text-dark-text dark:text-white">TechNest</h1>
+</div>
+<div class="flex flex-col justify-between flex-1 p-4">
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium">Tổng quan</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<p class="text-sm font-medium">Quản lý Sản phẩm</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded bg-primary/20 text-dark-text dark:bg-primary/30 dark:text-white" href="#">
+<span class="material-symbols-outlined fill-1">category</span>
+<p class="text-sm font-medium">Quản lý Danh mục</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<p class="text-sm font-medium">Quản lý Đơn hàng</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium">Quản lý Khách hàng</p>
+</a>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium">Cài đặt</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium">Đăng xuất</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="w-full max-w-7xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<h1 class="text-dark-text dark:text-white text-3xl font-bold leading-tight">Quản lý Danh mục sản phẩm</h1>
+<button class="flex items-center justify-center gap-2 min-w-[84px] cursor-pointer rounded h-10 px-4 bg-primary text-dark-text text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+<span class="truncate">Thêm danh mục mới</span>
+</button>
+</div>
+<!-- Content Card -->
+<div class="bg-white dark:bg-zinc-900 rounded shadow-subtle overflow-hidden">
+<!-- Toolbar -->
+<div class="p-4 border-b border-gray-200 dark:border-zinc-800 flex flex-wrap items-center gap-4">
+<!-- SearchBar -->
+<div class="flex-1 min-w-[250px]">
+<label class="flex flex-col h-10 w-full">
+<div class="flex w-full flex-1 items-stretch rounded h-full">
+<div class="text-gray-400 flex bg-gray-100 dark:bg-zinc-800 items-center justify-center pl-3 rounded-l">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded text-dark-text dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-gray-100 dark:bg-zinc-800 h-full placeholder:text-gray-400 dark:placeholder:text-zinc-500 px-3 rounded-l-none text-sm font-normal leading-normal" placeholder="Tìm kiếm danh mục…"/>
+</div>
+</label>
+</div>
+<!-- Filters -->
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<label class="text-sm text-gray-800 dark:text-gray-400 shrink-0" for="status-filter">Hiển thị:</label>
+<select class="form-select h-10 rounded border-gray-200 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-sm text-dark-text dark:text-white focus:ring-primary/50 focus:border-primary/50" id="status-filter">
+<option>Tất cả</option>
+<option>Đang hoạt động</option>
+<option>Ẩn</option>
+</select>
+</div>
+<button class="flex items-center justify-center gap-2 min-w-[84px] cursor-pointer rounded h-10 px-4 bg-gray-100 dark:bg-zinc-800 text-dark-text dark:text-white text-sm font-medium hover:bg-gray-200 dark:hover:bg-zinc-700 transition-colors">
+<span class="material-symbols-outlined text-lg">refresh</span>
+<span>Làm mới</span>
+</button>
+</div>
+</div>
+<!-- Data Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-left text-dark-text dark:text-gray-300">
+<thead class="text-xs uppercase bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-gray-400">
+<tr>
+<th class="px-6 py-3 font-medium" scope="col">ID</th>
+<th class="px-6 py-3 font-medium" scope="col">Tên danh mục</th>
+<th class="px-6 py-3 font-medium" scope="col">Ngày tạo</th>
+<th class="px-6 py-3 font-medium" scope="col">Trạng thái</th>
+<th class="px-6 py-3 font-medium text-right" scope="col">Thao tác</th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white dark:bg-zinc-900 border-b dark:border-zinc-800 hover:bg-gray-50 dark:hover:bg-zinc-800/50">
+<td class="px-6 py-4">CAT001</td>
+<td class="px-6 py-4 font-medium">Điện thoại</td>
+<td class="px-6 py-4">15/07/2023</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đang hoạt động</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="p-1 text-gray-500 hover:text-dark-text dark:hover:text-white"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-1 text-gray-500 hover:text-red-600"><span class="material-symbols-outlined">delete</span></button>
+</td>
+</tr>
+<tr class="bg-white dark:bg-zinc-900 border-b dark:border-zinc-800 hover:bg-gray-50 dark:hover:bg-zinc-800/50">
+<td class="px-6 py-4">CAT002</td>
+<td class="px-6 py-4 font-medium">Máy tính bảng</td>
+<td class="px-6 py-4">12/06/2023</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-zinc-800 dark:text-gray-300">Ẩn</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="p-1 text-gray-500 hover:text-dark-text dark:hover:text-white"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-1 text-gray-500 hover:text-red-600"><span class="material-symbols-outlined">delete</span></button>
+</td>
+</tr>
+<tr class="bg-white dark:bg-zinc-900 border-b dark:border-zinc-800 hover:bg-gray-50 dark:hover:bg-zinc-800/50">
+<td class="px-6 py-4">CAT003</td>
+<td class="px-6 py-4 font-medium">Laptop</td>
+<td class="px-6 py-4">10/05/2023</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đang hoạt động</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="p-1 text-gray-500 hover:text-dark-text dark:hover:text-white"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-1 text-gray-500 hover:text-red-600"><span class="material-symbols-outlined">delete</span></button>
+</td>
+</tr>
+<tr class="bg-white dark:bg-zinc-900 border-b dark:border-zinc-800 hover:bg-gray-50 dark:hover:bg-zinc-800/50">
+<td class="px-6 py-4">CAT004</td>
+<td class="px-6 py-4 font-medium">Phụ kiện</td>
+<td class="px-6 py-4">01/04/2023</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đang hoạt động</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="p-1 text-gray-500 hover:text-dark-text dark:hover:text-white"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-1 text-gray-500 hover:text-red-600"><span class="material-symbols-outlined">delete</span></button>
+</td>
+</tr>
+<tr class="bg-white dark:bg-zinc-900 hover:bg-gray-50 dark:hover:bg-zinc-800/50">
+<td class="px-6 py-4">CAT005</td>
+<td class="px-6 py-4 font-medium">Đồng hồ thông minh</td>
+<td class="px-6 py-4">25/03/2023</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-zinc-800 dark:text-gray-300">Ẩn</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="p-1 text-gray-500 hover:text-dark-text dark:hover:text-white"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-1 text-gray-500 hover:text-red-600"><span class="material-symbols-outlined">delete</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-4 flex flex-wrap justify-between items-center gap-4">
+<span class="text-sm text-gray-800 dark:text-gray-400">Trang 1 / 10</span>
+<nav class="flex items-center gap-2">
+<a class="flex items-center justify-center size-8 rounded text-gray-500 hover:bg-gray-100 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">chevron_left</span>
+</a>
+<a class="flex items-center justify-center size-8 rounded text-dark-text bg-primary" href="#">1</a>
+<a class="flex items-center justify-center size-8 rounded text-gray-500 hover:bg-gray-100 dark:hover:bg-zinc-800" href="#">2</a>
+<a class="flex items-center justify-center size-8 rounded text-gray-500 hover:bg-gray-100 dark:hover:bg-zinc-800" href="#">3</a>
+<span class="text-gray-500">...</span>
+<a class="flex items-center justify-center size-8 rounded text-gray-500 hover:bg-gray-100 dark:hover:bg-zinc-800" href="#">10</a>
+<a class="flex items-center justify-center size-8 rounded text-gray-500 hover:bg-gray-100 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">chevron_right</span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

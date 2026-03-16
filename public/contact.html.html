@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Us - TechNest</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9d006",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#181711",
+                        "text-light": "#181711",
+                        "text-dark": "#f8f8f5",
+                        "muted-light": "#8c845f",
+                        "muted-dark": "#8c845f",
+                        "border-light": "#e6e4db",
+                        "border-dark": "#3a382d",
+                        "card-light": "#ffffff",
+                        "card-dark": "#231f0f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-8 lg:px-16 py-4">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-3 text-text-light dark:text-text-dark">
+                        <div class="size-6 text-primary">
+                            <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-8">
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Products</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Build a PC</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Deals</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Support</a>
+                        <a class="text-sm font-medium text-primary" href="#">Contact</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 rounded-lg hover:bg-primary/20 transition-colors">
+                        <span class="material-symbols-outlined text-text-light dark:text-text-dark">shopping_cart</span>
+                    </button>
+                    <button class="p-2 rounded-lg hover:bg-primary/20 transition-colors">
+                        <span
+                            class="material-symbols-outlined text-text-light dark:text-text-dark">account_circle</span>
+                    </button>
+                </div>
+            </header>
+            <main class="flex-1 px-4 sm:px-8 lg:px-16 py-12 md:py-20">
+                <div class="max-w-7xl mx-auto">
+                    <div class="mb-12 md:mb-16">
+                        <h1 class="text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Get in Touch</h1>
+                        <p class="text-muted-light dark:text-muted-dark text-lg mt-2">We'd love to hear from you. Fill
+                            out the form below or use our contact details to reach us.</p>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
+                        <div
+                            class="lg:col-span-2 bg-card-light dark:bg-card-dark p-8 rounded-xl border border-border-light dark:border-border-dark">
+                            <form class="space-y-6">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <label class="flex flex-col">
+                                        <p class="text-base font-medium leading-normal pb-2">Full Name</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-12 placeholder:text-muted-light dark:placeholder:text-muted-dark px-4 text-base font-normal leading-normal"
+                                            placeholder="Enter your full name" type="text" />
+                                    </label>
+                                    <label class="flex flex-col">
+                                        <p class="text-base font-medium leading-normal pb-2">Email Address</p>
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-12 placeholder:text-muted-light dark:placeholder:text-muted-dark px-4 text-base font-normal leading-normal"
+                                            placeholder="you@example.com" type="email" />
+                                    </label>
+                                </div>
+                                <label class="flex flex-col">
+                                    <p class="text-base font-medium leading-normal pb-2">Subject</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-12 placeholder:text-muted-light dark:placeholder:text-muted-dark px-4 text-base font-normal leading-normal"
+                                        placeholder="e.g., Question about an order" type="text" />
+                                </label>
+                                <label class="flex flex-col">
+                                    <p class="text-base font-medium leading-normal pb-2">Message</p>
+                                    <textarea
+                                        class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark min-h-36 placeholder:text-muted-light dark:placeholder:text-muted-dark p-4 text-base font-normal leading-normal"
+                                        placeholder="Write your message here..."></textarea>
+                                </label>
+                                <div>
+                                    <button
+                                        class="flex items-center justify-center rounded-lg h-12 bg-primary text-background-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] px-6 w-full sm:w-auto hover:brightness-90 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-primary"
+                                        type="submit">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="space-y-8">
+                            <div
+                                class="bg-card-light dark:bg-card-dark p-8 rounded-xl border border-border-light dark:border-border-dark space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                                    <div>
+                                        <h3 class="font-bold text-lg">Address</h3>
+                                        <p class="text-muted-light dark:text-muted-dark">123 Tech Avenue, Silicon
+                                            Valley, CA 94043, USA</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">call</span>
+                                    <div>
+                                        <h3 class="font-bold text-lg">Phone</h3>
+                                        <p class="text-muted-light dark:text-muted-dark">(+1) 234-567-890</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">mail</span>
+                                    <div>
+                                        <h3 class="font-bold text-lg">Email</h3>
+                                        <p class="text-muted-light dark:text-muted-dark">support@technest.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-xl w-full"
+                                data-alt="A stylized, abstract map showing streets and locations in a city."
+                                data-location="Silicon Valley, CA"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3Ub7Ez0yhoQtJSHs2Kzn0VT6JbDAyjDnFwCMhLtbYu2i0JJh5Eq-f41XAabxz7QE22JTll67yBTgMFSk4VGR1n2-LPWNozC_nw8ru-tNlxNiClHEkYSjx3-Om-75-5Ns1sUqcjqPlesRSRPOsDXTWOuqZqJ08eYz3mHVoaA0-Nyag3X4jXQEVInK_fP4QkfcaUgDzEtxH9av_-W6EF-UxuZScj_wYf68SQXX9tzvuUboSkD53-nh8xf4R89dcxHjdyJ_2qH3mx08");'>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20 md:mt-24">
+                        <div class="text-center mb-10">
+                            <h2 class="text-3xl font-bold tracking-tight">Quick Support</h2>
+                            <p class="text-muted-light dark:text-muted-dark mt-2">Find answers to common questions
+                                without waiting.</p>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <a class="group block bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark text-center hover:border-primary hover:-translate-y-1 transition-all"
+                                href="#">
+                                <div
+                                    class="bg-primary/20 text-primary rounded-lg size-12 flex items-center justify-center mx-auto mb-4">
+                                    <span class="material-symbols-outlined">local_shipping</span>
+                                </div>
+                                <h3 class="font-bold text-lg">Order Status</h3>
+                                <p class="text-muted-light dark:text-muted-dark text-sm mt-1">Track your package and
+                                    view order history.</p>
+                            </a>
+                            <a class="group block bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark text-center hover:border-primary hover:-translate-y-1 transition-all"
+                                href="#">
+                                <div
+                                    class="bg-primary/20 text-primary rounded-lg size-12 flex items-center justify-center mx-auto mb-4">
+                                    <span class="material-symbols-outlined">assignment_return</span>
+                                </div>
+                                <h3 class="font-bold text-lg">Return Policy</h3>
+                                <p class="text-muted-light dark:text-muted-dark text-sm mt-1">Learn about our warranty
+                                    and returns process.</p>
+                            </a>
+                            <a class="group block bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark text-center hover:border-primary hover:-translate-y-1 transition-all"
+                                href="#">
+                                <div
+                                    class="bg-primary/20 text-primary rounded-lg size-12 flex items-center justify-center mx-auto mb-4">
+                                    <span class="material-symbols-outlined">quiz</span>
+                                </div>
+                                <h3 class="font-bold text-lg">FAQ Page</h3>
+                                <p class="text-muted-light dark:text-muted-dark text-sm mt-1">Browse frequently asked
+                                    questions.</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer class="bg-card-light dark:bg-card-dark border-t border-border-light dark:border-border-dark">
+                <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                        <div class="md:col-span-1">
+                            <div class="flex items-center gap-3 text-text-light dark:text-text-dark mb-4">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+                            </div>
+                            <p class="text-sm text-muted-light dark:text-muted-dark">Your one-stop shop for
+                                high-performance PC components.</p>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:col-span-3 gap-8">
+                            <div>
+                                <h4 class="font-bold mb-3">Shop</h4>
+                                <ul class="space-y-2 text-sm text-muted-light dark:text-muted-dark">
+                                    <li><a class="hover:text-primary" href="#">Components</a></li>
+                                    <li><a class="hover:text-primary" href="#">Pre-builts</a></li>
+                                    <li><a class="hover:text-primary" href="#">Peripherals</a></li>
+                                    <li><a class="hover:text-primary" href="#">Deals</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-3">Support</h4>
+                                <ul class="space-y-2 text-sm text-muted-light dark:text-muted-dark">
+                                    <li><a class="hover:text-primary" href="#">Contact Us</a></li>
+                                    <li><a class="hover:text-primary" href="#">FAQs</a></li>
+                                    <li><a class="hover:text-primary" href="#">Shipping</a></li>
+                                    <li><a class="hover:text-primary" href="#">Returns</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-3">Company</h4>
+                                <ul class="space-y-2 text-sm text-muted-light dark:text-muted-dark">
+                                    <li><a class="hover:text-primary" href="#">About Us</a></li>
+                                    <li><a class="hover:text-primary" href="#">Careers</a></li>
+                                    <li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+                                    <li><a class="hover:text-primary" href="#">Terms of Service</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="mt-8 pt-8 border-t border-border-light dark:border-border-dark flex flex-col sm:flex-row justify-between items-center text-sm text-muted-light dark:text-muted-dark">
+                        <p>© 2024 TechNest. All rights reserved.</p>
+                        <div class="flex space-x-4 mt-4 sm:mt-0">
+                            <a class="hover:text-primary" href="#"><svg class="size-5" fill="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M22.46 6c-.77.35-1.6.58-2.46.67.88-.53 1.56-1.37 1.88-2.38-.83.49-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.22-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.94.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21c7.34 0 11.35-6.08 11.35-11.35 0-.17 0-.34-.01-.51.78-.57 1.45-1.29 1.99-2.07z">
+                                    </path>
+                                </svg></a>
+                            <a class="hover:text-primary" href="#"><svg class="size-5" fill="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69a3.6 3.6 0 0 1 .1-2.64s.84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.54 1.28.16 2.3.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.33 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48C21.13 20.17 24 16.42 24 12c0-5.52-4.48-10-10-10z">
+                                    </path>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

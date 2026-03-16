@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Thư viện Component Admin - TechNest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#F2C94C",
+            "background-light": "#f8f8f6",
+            "background-dark": "#221d10",
+            "text-light": "#2C2C2C",
+            "text-dark": "#E0E0E0",
+            "success": "#27AE60",
+            "error": "#EB5757",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "8px",
+            "lg": "8px",
+            "xl": "8px",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'subtle': '0 4px 12px rgba(0, 0, 0, 0.08)',
+          }
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <!-- Toast Notifications -->
+    <div class="absolute top-6 right-6 flex flex-col gap-4 z-50">
+      <!-- Success -->
+      <div
+        class="flex items-center gap-3 w-80 p-4 rounded-lg bg-white dark:bg-gray-800 shadow-subtle border-l-4 border-success">
+        <span class="material-symbols-outlined text-success">check_circle</span>
+        <div class="flex flex-col">
+          <p class="font-bold text-text-light dark:text-text-dark">Thành công</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Thao tác đã được thực hiện thành công.</p>
+        </div>
+        <button class="ml-auto text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+          <span class="material-symbols-outlined text-base">close</span>
+        </button>
+      </div>
+      <!-- Error -->
+      <div
+        class="flex items-center gap-3 w-80 p-4 rounded-lg bg-white dark:bg-gray-800 shadow-subtle border-l-4 border-error">
+        <span class="material-symbols-outlined text-error">error</span>
+        <div class="flex flex-col">
+          <p class="font-bold text-text-light dark:text-text-dark">Thất bại</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Đã có lỗi xảy ra. Vui lòng thử lại.</p>
+        </div>
+        <button class="ml-auto text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+          <span class="material-symbols-outlined text-base">close</span>
+        </button>
+      </div>
+      <!-- Warning -->
+      <div
+        class="flex items-center gap-3 w-80 p-4 rounded-lg bg-white dark:bg-gray-800 shadow-subtle border-l-4 border-primary">
+        <span class="material-symbols-outlined text-primary">warning</span>
+        <div class="flex flex-col">
+          <p class="font-bold text-text-light dark:text-text-dark">Cảnh báo</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Thông tin bạn nhập chưa được lưu.</p>
+        </div>
+        <button class="ml-auto text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+          <span class="material-symbols-outlined text-base">close</span>
+        </button>
+      </div>
+    </div>
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col w-full">
+          <!-- Page Heading -->
+          <div class="flex flex-wrap justify-between gap-3 p-4">
+            <div class="flex min-w-72 flex-col gap-3">
+              <p class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">Thư
+                viện Component Admin</p>
+              <p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Tập hợp các pop-up và
+                thông báo cho trang quản trị TechNest</p>
+            </div>
+          </div>
+          <!-- Pop-ups Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-8 p-4">
+            <!-- Pop-up Voucher -->
+            <div class="flex flex-col w-full max-w-lg bg-white dark:bg-gray-800 rounded-xl shadow-subtle">
+              <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-xl font-bold text-text-light dark:text-text-dark">Chỉnh sửa Voucher</h2>
+                <button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"><span
+                    class="material-symbols-outlined">close</span></button>
+              </div>
+              <div class="p-6 space-y-4">
+                <div class="flex gap-4">
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">ID Voucher
+                    </p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      disabled="" value="1024" />
+                  </label>
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Mã Voucher
+                    </p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      value="SALE50" />
+                  </label>
+                </div>
+                <div class="flex gap-4">
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Ngày bắt đầu
+                    </p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="date" value="2023-10-26" />
+                  </label>
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Ngày kết thúc
+                    </p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="date" value="2023-11-26" />
+                  </label>
+                </div>
+                <label class="flex flex-col min-w-40 flex-1">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Loại</p>
+                  <select
+                    class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                    <option>Giảm theo %</option>
+                    <option>Giảm theo số tiền</option>
+                  </select>
+                </label>
+                <div class="flex gap-4">
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Giá trị</p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="number" value="50" />
+                  </label>
+                  <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Đơn hàng tối
+                      thiểu</p>
+                    <input
+                      class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="number" value="500000" />
+                  </label>
+                </div>
+              </div>
+              <div class="flex justify-end gap-4 p-6 bg-gray-50 dark:bg-gray-900 rounded-b-xl">
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-gray-300 dark:border-gray-600 text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700">Huỷ</button>
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold bg-primary text-gray-800 hover:brightness-95">Lưu</button>
+              </div>
+            </div>
+            <!-- Pop-up Payment -->
+            <div class="flex flex-col w-full max-w-lg bg-white dark:bg-gray-800 rounded-xl shadow-subtle">
+              <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-xl font-bold text-text-light dark:text-text-dark">Thêm Thanh toán</h2>
+                <button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"><span
+                    class="material-symbols-outlined">close</span></button>
+              </div>
+              <div class="p-6 space-y-4">
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">ID Giao dịch
+                  </p>
+                  <input
+                    class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700 h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    disabled="" value="Tự động tạo" />
+                </label>
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Người dùng</p>
+                  <select
+                    class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                    <option>user_01 - Nguyễn Văn A</option>
+                    <option>user_02 - Trần Thị B</option>
+                  </select>
+                </label>
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Phương thức
+                    thanh toán</p>
+                  <select
+                    class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                    <option>MoMo</option>
+                    <option>VNPay</option>
+                    <option>Stripe</option>
+                    <option>COD</option>
+                  </select>
+                </label>
+                <div class="flex gap-4 pt-2">
+                  <span
+                    class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-red-800">MoMo</span>
+                  <span
+                    class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800">VNPay</span>
+                  <span
+                    class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-indigo-100 text-indigo-800">Stripe</span>
+                  <span
+                    class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-gray-100 text-gray-800">COD</span>
+                </div>
+              </div>
+              <div class="flex justify-end gap-4 p-6 bg-gray-50 dark:bg-gray-900 rounded-b-xl mt-auto">
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-gray-300 dark:border-gray-600 text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700">Huỷ</button>
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold bg-primary text-gray-800 hover:brightness-95">Lưu</button>
+              </div>
+            </div>
+            <!-- Pop-up Product Images -->
+            <div class="flex flex-col w-full max-w-lg bg-white dark:bg-gray-800 rounded-xl shadow-subtle">
+              <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-xl font-bold text-text-light dark:text-text-dark">Thêm Ảnh Sản phẩm</h2>
+                <button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"><span
+                    class="material-symbols-outlined">close</span></button>
+              </div>
+              <div class="p-6 space-y-4">
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Sản phẩm</p>
+                  <select
+                    class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                    <option>SP001 - iPhone 14 Pro Max</option>
+                    <option>SP002 - Samsung Galaxy S23 Ultra</option>
+                  </select>
+                </label>
+                <div>
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">URL Hình ảnh
+                  </p>
+                  <div
+                    class="flex items-center border border-gray-300 dark:border-gray-600 rounded-lg focus-within:ring-2 focus-within:ring-primary/50 focus-within:border-primary">
+                    <input
+                      class="form-input flex-1 w-full p-3 bg-transparent border-0 focus:ring-0 text-base font-normal leading-normal placeholder:text-gray-400 dark:placeholder:text-gray-500"
+                      placeholder="https://example.com/image.jpg" />
+                    <button
+                      class="px-4 py-2.5 text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-text-light dark:text-text-dark rounded-r-lg border-l border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-600">Tải
+                      lên</button>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-40 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center border-2 border-dashed border-gray-300 dark:border-gray-600">
+                  <p class="text-gray-500">Xem trước ảnh</p>
+                </div>
+                <div class="flex items-end gap-4">
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Loại ảnh</p>
+                    <select
+                      class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                      <option>Thumbnail</option>
+                      <option>Gallery</option>
+                      <option>Banner</option>
+                    </select>
+                  </label>
+                  <div class="flex items-center pb-3">
+                    <input
+                      class="form-checkbox h-5 w-5 rounded text-primary focus:ring-primary/50 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700"
+                      id="is_main_checkbox" type="checkbox" />
+                    <label class="ml-2 text-sm font-medium text-text-light dark:text-text-dark"
+                      for="is_main_checkbox">Đặt làm ảnh chính</label>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-end gap-4 p-6 bg-gray-50 dark:bg-gray-900 rounded-b-xl">
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-gray-300 dark:border-gray-600 text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700">Huỷ</button>
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold bg-primary text-gray-800 hover:brightness-95">Lưu</button>
+              </div>
+            </div>
+            <!-- Pop-up Products -->
+            <div class="flex flex-col w-full max-w-lg bg-white dark:bg-gray-800 rounded-xl shadow-subtle">
+              <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-xl font-bold text-text-light dark:text-text-dark">Thêm/Chỉnh sửa Sản phẩm</h2>
+                <button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"><span
+                    class="material-symbols-outlined">close</span></button>
+              </div>
+              <div class="p-6 space-y-4">
+                <div class="flex gap-4">
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">ID</p>
+                    <input
+                      class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700 h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      disabled="" value="SP001" />
+                  </label>
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Giá (VND)</p>
+                    <input
+                      class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="text" value="25,000,000" />
+                  </label>
+                </div>
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Tên sản phẩm
+                  </p>
+                  <input
+                    class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    value="iPhone 14 Pro Max" />
+                </label>
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Mô tả</p>
+                  <textarea
+                    class="form-textarea flex w-full min-w-0 resize-y overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-24 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">Mô tả chi tiết sản phẩm...</textarea>
+                </label>
+                <div class="flex gap-4">
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Trạng thái
+                    </p>
+                    <select
+                      class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                      <option>Đang kinh doanh</option>
+                      <option>Ngừng kinh doanh</option>
+                      <option>Ẩn</option>
+                    </select>
+                  </label>
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Thương hiệu
+                    </p>
+                    <select
+                      class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                      <option>Apple</option>
+                      <option>Samsung</option>
+                    </select>
+                  </label>   
+                </div>
+                <div class="flex gap-4">
+                    <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Danh mục sản phẩm
+                    </p>
+                    <select
+                      class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                      <option>Bo mạch chủ</option>
+                      <option>Card màn hình</option>
+                    </select>
+                  </label>  
+                </div>
+              </div>
+              <div class="flex justify-end gap-4 p-6 bg-gray-50 dark:bg-gray-900 rounded-b-xl">
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-gray-300 dark:border-gray-600 text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700">Huỷ</button>
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold bg-primary text-gray-800 hover:brightness-95">Lưu</button>
+              </div>
+            </div>
+            <!-- Pop-up Product Variants -->
+            <div class="flex flex-col w-full max-w-lg bg-white dark:bg-gray-800 rounded-xl shadow-subtle">
+              <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-xl font-bold text-text-light dark:text-text-dark">Thêm Biến thể</h2>
+                <button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"><span
+                    class="material-symbols-outlined">close</span></button>
+              </div>
+              <div class="p-6 space-y-4">
+                <label class="flex flex-col w-full">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Sản phẩm</p>
+                  <select
+                    class="form-select flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal">
+                    <option>SP001 - iPhone 14 Pro Max</option>
+                    <option>SP002 - Samsung Galaxy S23 Ultra</option>
+                  </select>
+                </label>
+                <div class="flex items-end gap-4">
+                  <label class="flex flex-col flex-1">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Tuỳ chọn</p>
+                    <input
+                      class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      placeholder="VD: 8GB RAM, Đen" />
+                  </label>
+                  <label class="flex flex-col w-24">
+                    <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Số lượng</p>
+                    <input
+                      class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                      type="number" value="100" />
+                  </label>
+                </div>
+                <div class="pt-2">
+                  <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Các tuỳ chọn đã
+                    thêm</p>
+                  <div class="flex flex-wrap gap-2">
+                    <span
+                      class="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-text-light dark:text-text-dark">8GB
+                      RAM <button
+                        class="ml-2 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"><span
+                          class="material-symbols-outlined text-sm">close</span></button></span>
+                    <span
+                      class="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-text-light dark:text-text-dark">16GB
+                      RAM <button
+                        class="ml-2 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"><span
+                          class="material-symbols-outlined text-sm">close</span></button></span>
+                    <span
+                      class="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-text-light dark:text-text-dark">Đen
+                      <button
+                        class="ml-2 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"><span
+                          class="material-symbols-outlined text-sm">close</span></button></span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-end gap-4 p-6 bg-gray-50 dark:bg-gray-900 rounded-b-xl mt-auto">
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-gray-300 dark:border-gray-600 text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-700">Huỷ</button>
+                <button
+                  class="px-6 py-2.5 rounded-lg text-sm font-semibold bg-primary text-gray-800 hover:brightness-95">Lưu</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

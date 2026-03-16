@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thêm / Chỉnh sửa Danh Mục</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9d006",
+              "background-light": "#f8f8f5",
+              "background-dark": "#231f0f",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-gray-900/40 p-4" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex w-full max-w-2xl flex-col rounded-lg bg-white shadow-lg">
+<div class="flex items-center justify-between gap-3 border-b border-[#e6e4db] p-6">
+<p class="text-2xl font-bold leading-tight tracking-tight text-[#181711]">Thêm danh mục mới</p>
+<button class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full text-[#8c845f] hover:bg-gray-100">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-4 p-6">
+<label class="flex flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-[#181711]">Tên danh mục</p>
+<input class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e6e4db] bg-white p-[15px] text-base font-normal leading-normal text-[#181711] placeholder:text-[#8c845f] focus:border-[#f9d006] focus:outline-0 focus:ring-2 focus:ring-[#f9d006]/50" placeholder="Nhập tên danh mục" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-[#181711]">Hình ảnh</p>
+<input type="file">
+<!-- <label class="flex flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-[#181711]">Trạng thái</p>
+<div class="relative">
+<select class="form-select h-14 w-full appearance-none rounded-lg border border-[#e6e4db] bg-white p-[15px] text-base font-normal leading-normal text-[#181711] focus:border-[#f9d006] focus:outline-0 focus:ring-2 focus:ring-[#f9d006]/50">
+<option value="active">Đang hoạt động</option>
+<option value="hidden">Ẩn</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[#8c845f]">unfold_more</span>
+</div>
+</label> -->
+</div>
+<div class="flex flex-wrap justify-end gap-3 border-t border-[#e6e4db] p-6">
+<button class="flex h-10 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-gray-300 bg-white px-4 text-sm font-bold leading-normal tracking-[0.015em] text-[#181711] hover:bg-gray-50">
+<span class="truncate">Huỷ</span>
+</button>
+<button class="flex h-10 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold leading-normal tracking-[0.015em] text-[#181711] hover:brightness-95">
+<span class="truncate">Lưu</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

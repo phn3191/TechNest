@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TechNest - My Profile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f2cc0d",
+            "background-light": "#f8f8f5",
+            "background-dark": "#221f10",
+            
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#212529] dark:text-gray-200">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="flex flex-grow">
+      <!-- SideNavBar -->
+      <aside
+        class="flex-shrink-0 w-64 bg-white dark:bg-black/10 p-4 border-r border-[#E0E0E0] dark:border-gray-700 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-3 mb-6 p-2">
+            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQZCq0CQ57Xtt9WCG6n4u8JWzWAZ4stPAicb4DozVODz_KKXpiXfijMPvSxZW8m6UOARtyWvGeqISGZ5D4qnX1fNgLI8n_8KkzEE3PyDkKfCYME_TWcj4XBQ37yCnnmXvE7q8QlhS-dMnp3b0YrM7PEEVLp554M1YSZwaNC5fAIFMiQ9_cga8RPFhg4zTchhbFYOR1ZyTtpcumAH6mtnhLByvGnHkX34WjwcR1vLf28o12GyQMpKK_Aai2s-cuO5IjJWy-QYEsrSg");'>
+            </div>
+            <div class="flex flex-col">
+              <h1 class="text-[#212529] dark:text-white text-base font-medium leading-normal">Alex Doe</h1>
+              <p class="text-[#6c757d] dark:text-gray-400 text-sm font-normal leading-normal">alex.doe@email.com</p>
+            </div>
+          </div>
+          <nav class="flex flex-col gap-2">
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 dark:bg-primary/30" href="#">
+              <span class="material-symbols-outlined text-[#212529] dark:text-primary">person</span>
+              <p class="text-[#212529] dark:text-white text-sm font-medium leading-normal">Profile</p>
+            </a>
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/10" href="#">
+              <span class="material-symbols-outlined text-[#212529] dark:text-gray-300">receipt_long</span>
+              <p class="text-[#212529] dark:text-gray-300 text-sm font-medium leading-normal">Orders</p>
+            </a>
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/10" href="#">
+              <span class="material-symbols-outlined text-[#212529] dark:text-gray-300">settings</span>
+              <p class="text-[#212529] dark:text-gray-300 text-sm font-medium leading-normal">Settings</p>
+            </a>
+          </nav>
+        </div>
+        <div class="flex flex-col gap-1">
+          <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/10" href="#">
+            <span class="material-symbols-outlined text-[#212529] dark:text-gray-300">logout</span>
+            <p class="text-[#212529] dark:text-gray-300 text-sm font-medium leading-normal">Logout</p>
+          </a>
+        </div>
+      </aside>
+      <!-- Main Content Area -->
+      <main class="flex-1 p-6 sm:p-8 md:p-10">
+        <div class="max-w-4xl mx-auto">
+          <!-- Page Heading -->
+          <div class="mb-8">
+            <h1 class="text-[#212529] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">My Profile
+            </h1>
+          </div>
+          <!-- Personal Information Section -->
+          <div
+            class="bg-white dark:bg-black/10 rounded-xl shadow-sm border border-[#E0E0E0] dark:border-gray-700 p-6 mb-8">
+            <div class="flex justify-between items-center border-b border-[#E0E0E0] dark:border-gray-700 pb-4 mb-6">
+              <h2 class="text-[#212529] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">
+                Personal Details</h2>
+              <button
+                class="flex items-center gap-2 px-4 py-2 text-sm font-medium border border-[#E0E0E0] dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-700 rounded-lg hover:bg-gray-50">
+                <span class="material-symbols-outlined text-base">edit</span>
+                Edit
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="flex flex-col">
+                <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">Full Name</p>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#212529] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                  value="Alex Doe" />
+              </div>
+              <div class="flex flex-col">
+                <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">Phone</p>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#212529] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                  value="+1 234 567 890" />
+              </div>
+              <div class="md:col-span-2 flex flex-col">
+                <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">Email</p>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#6c757d] dark:text-gray-400 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-gray-50 dark:bg-gray-900 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                  readonly="" value="alex.doe@email.com" />
+              </div>
+            </div>
+            <div class="mt-6 flex justify-end gap-3">
+              <button
+                class="px-5 py-2.5 text-sm font-semibold text-[#212529] dark:text-gray-300 bg-white dark:bg-gray-700 border border-[#E0E0E0] dark:border-gray-600 rounded-lg shadow-sm hover:bg-gray-50 dark:hover:bg-gray-600">Cancel</button>
+              <button
+                class="px-5 py-2.5 text-sm font-semibold text-[#212529] bg-primary rounded-lg shadow-sm hover:bg-yellow-400">Save
+                Changes</button>
+            </div>
+          </div>
+          <!-- Saved Addresses Section -->
+          <div
+            class="bg-white dark:bg-black/10 rounded-xl shadow-sm border border-[#E0E0E0] dark:border-gray-700 p-6 mb-8">
+            <div class="flex justify-between items-center border-b border-[#E0E0E0] dark:border-gray-700 pb-4 mb-6">
+              <h2 class="text-[#212529] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Saved
+                Shipping Addresses</h2>
+              <button
+                class="px-5 py-2.5 text-sm font-semibold text-[#212529] bg-primary rounded-lg shadow-sm hover:bg-yellow-400">Add
+                New Address</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <!-- Address Card 1 -->
+              <div class="p-4 border border-[#E0E0E0] dark:border-gray-700 rounded-lg bg-gray-50 dark:bg-gray-900/50">
+                <div class="flex justify-between items-start">
+                  <div>
+                    <p class="font-bold text-[#212529] dark:text-white">Home</p>
+                    <p class="text-sm text-[#6c757d] dark:text-gray-400 mt-1">123 Market St, San Francisco, CA 94103</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <button class="p-1.5 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700"><span
+                        class="material-symbols-outlined text-lg text-[#6c757d] dark:text-gray-400">edit</span></button>
+                    <button class="p-1.5 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700"><span
+                        class="material-symbols-outlined text-lg text-[#6c757d] dark:text-gray-400">delete</span></button>
+                  </div>
+                </div>
+              </div>
+              <!-- Address Card 2 -->
+              <div class="p-4 border border-[#E0E0E0] dark:border-gray-700 rounded-lg bg-gray-50 dark:bg-gray-900/50">
+                <div class="flex justify-between items-start">
+                  <div>
+                    <p class="font-bold text-[#212529] dark:text-white">Work</p>
+                    <p class="text-sm text-[#6c757d] dark:text-gray-400 mt-1">456 Tech Way, Mountain View, CA 94043</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <button class="p-1.5 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700"><span
+                        class="material-symbols-outlined text-lg text-[#6c757d] dark:text-gray-400">edit</span></button>
+                    <button class="p-1.5 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700"><span
+                        class="material-symbols-outlined text-lg text-[#6c757d] dark:text-gray-400">delete</span></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Password Management Section -->
+          <div class="bg-white dark:bg-black/10 rounded-xl shadow-sm border border-[#E0E0E0] dark:border-gray-700 p-6">
+            <div class="border-b border-[#E0E0E0] dark:border-gray-700 pb-4 mb-6">
+              <h2 class="text-[#212529] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Change
+                Password</h2>
+            </div>
+            <div class="space-y-6">
+              <div class="flex flex-col">
+                <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">Current Password
+                </p>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#212529] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                  placeholder="Enter your current password" type="password" />
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex flex-col">
+                  <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">New Password
+                  </p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#212529] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                    placeholder="Enter new password" type="password" />
+                </div>
+                <div class="flex flex-col">
+                  <p class="text-[#6c757d] dark:text-gray-400 text-base font-medium leading-normal pb-2">Confirm New
+                    Password</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#212529] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#E0E0E0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-[#6c757d] p-[15px] text-base font-normal leading-normal"
+                    placeholder="Confirm new password" type="password" />
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 flex justify-end">
+              <button
+                class="px-5 py-2.5 text-sm font-semibold text-[#212529] bg-primary rounded-lg shadow-sm hover:bg-yellow-400">Update
+                Password</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TechNest - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FFD700",
+              "background-light": "#FFFFFF",
+              "background-dark": "#333333",
+              "text-light": "#333333",
+              "text-dark": "#FFFFFF",
+              "border-light": "#E0E0E0",
+              "border-dark": "#4a4a4a",
+              "neutral-light": "#f8f8f8",
+              "neutral-dark": "#404040"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="w-full border-b border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark sticky top-0 z-20">
+<div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap py-3">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-xl font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center items-center gap-9">
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary" href="#">Categories</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary" href="#">Deals</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary" href="#">Build a PC</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">person</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col gap-6">
+<!-- SearchBar -->
+<div class="px-0">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full border border-border-light dark:border-border-dark focus-within:ring-2 focus-within:ring-primary focus-within:border-primary">
+<div class="text-text-light/70 dark:text-text-dark/70 flex bg-neutral-light dark:bg-neutral-dark items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-none text-text-light dark:text-text-dark focus:outline-0 focus:ring-0 border-none bg-neutral-light dark:bg-neutral-dark h-full placeholder:text-text-light/50 dark:placeholder:text-text-dark/50 px-4 text-base font-normal leading-normal" placeholder="Search for components..." value="RTX 4080"/>
+<div class="flex items-center justify-center rounded-r-lg border-none bg-neutral-light dark:bg-neutral-dark pr-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] h-auto min-w-0 px-0">
+<span class="material-symbols-outlined text-2xl text-text-light/70 dark:text-text-dark/70">cancel</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+<!-- HeadlineText -->
+<h3 class="text-text-light dark:text-text-dark tracking-light text-2xl font-bold leading-tight px-0 pb-2">Showing 128 results for 'RTX 4080'</h3>
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Filtering Sidebar -->
+<aside class="w-full lg:w-64 xl:w-72 flex-shrink-0">
+<div class="space-y-6">
+<div class="border-b border-border-light dark:border-border-dark pb-4">
+<h4 class="font-bold text-lg mb-3">Category</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-2"><input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>GPUs</label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>CPUs</label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>Motherboards</label>
+</div>
+</div>
+<div class="border-b border-border-light dark:border-border-dark pb-4">
+<h4 class="font-bold text-lg mb-3">Brand</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-2"><input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>Gigabyte</label>
+<label class="flex items-center gap-2"><input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>ASUS</label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>MSI</label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>NVIDIA</label>
+</div>
+</div>
+<div class="border-b border-border-light dark:border-border-dark pb-4">
+<h4 class="font-bold text-lg mb-3">Price Range</h4>
+<input class="w-full h-2 bg-neutral-light dark:bg-neutral-dark rounded-lg appearance-none cursor-pointer accent-primary" type="range"/>
+<div class="flex justify-between text-sm mt-1">
+<span>$1000</span>
+<span>$1500</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-3">Rating</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-2"><input class="form-radio text-primary focus:ring-primary/50" name="rating" type="radio"/>4 ★ &amp; Up</label>
+<label class="flex items-center gap-2"><input class="form-radio text-primary focus:ring-primary/50" name="rating" type="radio"/>3 ★ &amp; Up</label>
+<label class="flex items-center gap-2"><input class="form-radio text-primary focus:ring-primary/50" name="rating" type="radio"/>2 ★ &amp; Up</label>
+</div>
+</div>
+<div class="flex flex-col gap-2 pt-4">
+<button class="w-full h-10 px-4 rounded-lg bg-primary text-black font-bold text-sm">Apply Filters</button>
+<button class="w-full h-10 px-4 rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark font-bold text-sm">Reset</button>
+</div>
+</div>
+</aside>
+<!-- Main Content: Sort + Grid -->
+<div class="flex-1">
+<!-- Chips / Sorting -->
+<div class="flex justify-between items-center mb-4">
+<div class="flex gap-2 overflow-x-auto pb-2">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-neutral-light dark:bg-neutral-dark pl-4 pr-2">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Category</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-neutral-light dark:bg-neutral-dark pl-4 pr-2">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Price</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-neutral-light dark:bg-neutral-dark pl-4 pr-2">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Brand</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm font-medium hidden sm:block">Sort by:</span>
+<select class="form-select rounded-lg border-border-light dark:border-border-dark bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark focus:ring-primary focus:border-primary">
+<option>Relevance</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Top Rated</option>
+</select>
+</div>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Gigabyte GeForce RTX 4080 Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjmLAgLfEfOSK72fwIykfzqfOYRdFj-CK6qoZuEV-ChHyTZSN_irEjA-NFXK3JHHPFKEWy6qmiUzkICt3SmLJ9u57NuCl9C7N1H3AbZkMMYON5dU-PwPmFe86WV40fA6IdkNT-5xSYrXCpOsWDDV0GoOwbRPuwd_JBa4bTgzm29BGKkMvyltpCBTLe9knTWblC2yUMfZvvsgqERmfIYXF7sZe-37-pppuJTWXzLEo8ZZXUIjDQ7xEUbKF6wIjrKif6mdWSbgxlWbY"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Gigabyte GeForce RTX 4080</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(124)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,199.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="ASUS ROG Strix RTX 4080 Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdCV7itsOUw9KIn4WEAOYRBSA5mOF_-9nqTZcToTg3hv07_2Q94_I_Ua0qAgKnBkohHu09lfu5RZv-kYuVLtxcZDh79EFfopEx0CPDYIqemk-iCXGOiK7tzrM6ZN_gNGiSMkfrHz-dnTIBpZzYoya2ZtKJ18zvCueKDopxsy6nX1CrrirNIJkp9wBZSqjVhfURKZhgy86_Rzv8VFGOtB1Ixgt-WY7QkS8mCBMsLWY_Vu8xwcRz2DsK2d7ta-Z19r0uzyanfsQtuXU"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">ASUS ROG Strix RTX 4080</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★★</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(310)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,299.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="MSI Gaming X Trio RTX 4080 Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6UdjKUNCZHxxlua0O7lYV2pXlZ11c_fHKlYrl25sFS_9G_rc0Fqi49BHlDuc-hSZxlRJgFSY_pmIg4_tKv9FH7NfeRjJsSNG8EFsmurKePkEbSGqltm_Sxn8cCWBRxTm3UCyF8MltmoACf4dxTGxKhtHh46UvFQd-bsV7U0LDvKoLHShlElY1UwekQTn-1Wl37Rz9eLhrkEIZenxVMjhqqINqA9bZwsH7RTlCJzUk1-9dalWIVhw6tjUA_9YTuYGWjViO70dltAU"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">MSI Gaming X Trio RTX 4080</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★★</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(250)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,249.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="NVIDIA RTX 4080 Founders Edition Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2WOhnrq25v8QqIKtJ_0-K_RHMAaHWNHa0T0V953mYGW80NG9AIuPhgo3ZyDFMpcy3gA9lpfQZ8ukQgAwY4klKNXIzSCMH_FPNzaq0pZqMHUi0Dqs-OV1VGQoKwCaqgvq3qCMT3RyuMWFBMNp3W2Urr_o2NCC57mW3QCmXVzPjix8BM-nu1fUQ8mtBk3tI2zaWgh5TG1-5gUO4vdJuQCk9YP-DpzCyWQmk3wuzX87H8M3_rIMZtS-XqYdnNUAVzVaF6-lzNl6kbhs"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">NVIDIA RTX 4080 Founders Edition</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(450)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,199.00</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="ZOTAC GAMING Trinity OC RTX 4080 Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdv0dU2qLDr9NEeZvtipuQMrKrrT9fjqBJNPfEjRGj5rt4ZIKXsbwGUrVlHa-f4DEKNtAn_KlXorm3SNkgpOjqaxr6Fsw6x5y2XW5Zh_bPl8aYI0YBtAiaqpySBbnx5-mdVdVz2tNz7oKWCNM-j06ZrlQOoKRsFEPZx1cLB95cYIIAHskDgukK0sP98i4GRWW1uqM8zT71GvLl05ETPw7vpsCM2_s9yUVqSc3CeszJyHFjYGbHkXJC6lS_CDBwKWSBMvJv6DSnvqs"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">ZOTAC GAMING Trinity OC RTX 4080</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(98)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,189.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="PNY GeForce RTX 4080 VERTO Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXKgpDsefMOj8OkGv_NRbEV0mpCHWT3bv3jhTp8o3xCQUyAohWNq0FTXYF4CdT35S7q0iDa9CMnM8CJqZhkB5kF3ie27MI9i_mPsrlhyszJ1aj55dYfLyqJ0daJoEwcZnZJiMXnu-On7c2v61URpoMuMkA_l4elobKIWkk-4o6sO2Mh7qg0zlB1WhTpo-hTNN1sfLW2jOHrawRkL9Recp5iG1k9hBvJGOl0kBCItHCm7N9jpeTLoGwgTy97Yl2mXnc1lYFknYGOW0"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">PNY GeForce RTX 4080 VERTO</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(75)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,199.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="INNO3D GeForce RTX 4080 iCHILL Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsFQwLWgCD8f_XPf6a1MRYtA1zNoXSR3DeUHerDovls1On8RfkqdQlXm7BJibjLpEOyPQUt23QRgmwuMljt3Yrve-rXOIJKReScfnIZqm_CR380njJHcBrUHv9oD9anp_fgwaVaBxrrTA_Q01GzOzXizf1jkpIwVMP6MEULg6kfPA4dog1J9I2hC5Y_hH63ydSPoNde0gu4vT7D5C6OW2k-57z_zbHsjJ1pTa5PwudAXqbp0XL0VA9JJiiVl_5LJoJvHOduULt3oM"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">INNO3D GeForce RTX 4080 iCHILL</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(60)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,219.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-neutral-light dark:bg-neutral-dark"></div>
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Palit GeForce RTX 4080 GameRock Graphics Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJmMGlM9PW_vbqqtwcJxM3Of5MP0xKKaRObVlyp_tre4zHc0O65uvOVGBXSjMiTFg0CWvPkOOW_qA0ImX1-rc-Wn4LjSZf9-5G7QGGXrxvqtbFswOpO2ekB1puwc8ijab6nTK3QjEzqBHvneCNfgGIfBlHKep_-HQLoCm5KSq9Qkw3Pejs2--LuP4HXzPHiyvAPrxCxDXV07_bMPn2pLtP7JM2HliYwyjrcJ37m8PsSczHOBWG6PUn1imOTWe_bDJrjg4vrj2bEIE"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Palit GeForce RTX 4080 GameRock</p>
+<div class="flex items-center">
+<span class="text-primary text-sm">★★★★☆</span>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal ml-1">(82)</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">$1,209.99</p>
+<button class="w-full mt-2 h-9 px-3 rounded-lg bg-primary text-black font-bold text-sm hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center items-center mt-8 space-x-2">
+<button class="flex items-center justify-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark hover:bg-neutral-light/80 dark:hover:bg-neutral-dark/80 disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</button>
+<button class="w-9 h-9 flex items-center justify-center rounded-lg bg-primary text-black font-bold">1</button>
+<button class="w-9 h-9 flex items-center justify-center rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark hover:bg-neutral-light/80 dark:hover:bg-neutral-dark/80">2</button>
+<button class="w-9 h-9 flex items-center justify-center rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark hover:bg-neutral-light/80 dark:hover:bg-neutral-dark/80">3</button>
+<span class="text-text-light dark:text-text-dark">...</span>
+<button class="w-9 h-9 flex items-center justify-center rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark hover:bg-neutral-light/80 dark:hover:bg-neutral-dark/80">16</button>
+<button class="flex items-center justify-center p-2 rounded-lg bg-neutral-light dark:bg-neutral-dark text-text-light dark:text-text-dark hover:bg-neutral-light/80 dark:hover:bg-neutral-dark/80">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

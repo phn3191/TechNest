@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Checkout - TechNest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ffd400",
+            "background-light": "#f8f8f5",
+            "background-dark": "#23200f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#212121] dark:text-background-light">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <header
+      class="w-full bg-background-light dark:bg-background-dark border-b border-solid border-[#e7e4da] dark:border-background-dark/50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between whitespace-nowrap py-4">
+          <div class="flex items-center gap-4 text-[#181710] dark:text-background-light">
+            <div class="size-6 text-primary">
+              <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+          </div>
+          <div class="flex flex-1 justify-end">
+            <div class="flex items-center">
+              <a class="text-sm font-medium leading-normal text-[#181710] dark:text-background-light hover:text-primary dark:hover:text-primary transition-colors"
+                href="#">Back to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="w-full flex-1">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
+        <div class="flex flex-col max-w-7xl mx-auto">
+          <!-- Page Heading -->
+          <div class="flex flex-wrap justify-between gap-3 p-4">
+            <p class="text-[#181710] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">
+              Checkout</p>
+          </div>
+          <!-- Progress Bar -->
+          <div class="flex flex-col gap-2 p-4 mb-8">
+            <div class="flex gap-6 justify-between">
+              <p class="text-[#181710] dark:text-white text-base font-medium leading-normal">Shipping</p>
+              <p class="text-[#181710]/50 dark:text-white/50 text-base font-medium leading-normal">Payment</p>
+              <p class="text-[#181710]/50 dark:text-white/50 text-base font-medium leading-normal">Review</p>
+            </div>
+            <div class="rounded-full bg-[#e7e4da] dark:bg-background-dark/50 h-2">
+              <div class="h-2 rounded-full bg-primary" style="width: 33%;"></div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 xl:gap-12">
+            <!-- Left Column: Forms -->
+            <div class="lg:col-span-2 flex flex-col gap-10">
+              <!-- Delivery Address Form -->
+              <section>
+                <h2
+                  class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 border-b border-[#e7e4da] dark:border-background-dark/50 mb-6">
+                  1. Delivery Address</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-6 px-4">
+                  <div class="sm:col-span-2">
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">Full Name</p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="Enter your full name" value="" />
+                    </label>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">Address</p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="1234 Main St" value="" />
+                    </label>
+                  </div>
+                  <div>
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">City</p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="San Francisco" value="" />
+                    </label>
+                  </div>
+                  <div>
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">Country</p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="United States" value="" />
+                    </label>
+                  </div>
+                  <div>
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">Postal Code
+                      </p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="94103" value="" />
+                    </label>
+                  </div>
+                  <div>
+                    <label class="flex flex-col">
+                      <p class="text-[#181710] dark:text-white text-base font-medium leading-normal pb-2">Phone Number
+                      </p>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-14 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 p-[15px] text-base font-normal leading-normal"
+                        placeholder="+1 (555) 123-4567" value="" />
+                    </label>
+                  </div>
+                  <div class="sm:col-span-2 flex items-center gap-3 mt-2">
+                    <input class="form-checkbox h-5 w-5 rounded-md border-[#e7e4da] text-primary focus:ring-primary"
+                      id="save-address" type="checkbox" />
+                    <label class="text-sm font-medium text-[#181710] dark:text-white" for="save-address">Save this
+                      address for future use</label>
+                  </div>
+                </div>
+              </section>
+              <!-- Payment Method -->
+              <section>
+                <h2
+                  class="text-[#181710] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 border-b border-[#e7e4da] dark:border-background-dark/50 mb-6">
+                  2. Payment Method</h2>
+                <div class="flex flex-col gap-4 px-4">
+                  <label
+                    class="flex items-center gap-4 p-4 rounded-xl border-2 border-primary bg-primary/20 dark:bg-primary/10 cursor-pointer">
+                    <input checked=""
+                      class="form-radio h-5 w-5 text-primary focus:ring-primary/50 bg-white dark:bg-background-dark"
+                      name="payment-method" type="radio" />
+                    <img alt="VNPay Logo" class="h-8 w-auto object-contain" data-alt="VNPay Logo"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfnb-DsBXRfC5Frf19gKOiCdeb-RQnQ8JUlmq8L85Jjl8bB77k7vIRf6vHx8AknuVIm3vZ1Wdp8N8JXga2dkZq8p2YP6RMFkneUHlxnXd_bAVYWyJK4KhK6csQ8l1UepornAjCSo0ssEjmhOWznRsBwraKat5c4uWBHkD-R9C9WS8MN0D0J4JIfh2iMi1r-i1iJ_PUOATODfCECineFTYNMMI4xUqoIzbQNODyxPxoDOfNpcInAIu2SiTH3qhUFxUB9G99kTT_SRQ" />
+                    <span class="flex-1 font-medium">VNPay</span>
+                  </label>
+                  <label
+                    class="flex items-center gap-4 p-4 rounded-xl border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 cursor-pointer hover:border-primary/50 dark:hover:border-primary/50">
+                    <input
+                      class="form-radio h-5 w-5 text-primary focus:ring-primary/50 bg-white dark:bg-background-dark"
+                      name="payment-method" type="radio" />
+                    <img alt="MoMo Logo" class="h-8 w-auto object-contain" data-alt="MoMo Logo"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs-cd4z7PJs-nG2mmuVqpJKWLb9S6cSZYejiz2F0Zq6tZHOQ9uEXapee8faTvzwUMYpXHgso5nWeHQ04-TutC6C3OaGaTBIzOlxUC5Wm27kaCDah5J_mtOk-9YKjlfJvSS-WlDe7TixM254aQxO6a1VMOIuofSJlQxAh2tAw1l6m0oFMG3q8sB4c1AG6Ky7Q4QO3L0n4ny8XSmwq3dk0F0e0JKNVHPkDXQjSGxYNzaVNNWYL507BFns7dhoAtkoxZ8yv_C8PFfFZY" />
+                    <span class="flex-1 font-medium">MoMo</span>
+                  </label>
+                  <label
+                    class="flex items-center gap-4 p-4 rounded-xl border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 cursor-pointer hover:border-primary/50 dark:hover:border-primary/50">
+                    <input
+                      class="form-radio h-5 w-5 text-primary focus:ring-primary/50 bg-white dark:bg-background-dark"
+                      name="payment-method" type="radio" />
+                    <img alt="Stripe Logo" class="h-8 w-auto object-contain" data-alt="Stripe Logo"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUcJ-VBfoXdlO1NE_I0fQ3iDS8pcODlTSigAXOE7LL7jASlVEVBEoKX3RQB8wpzHq6e-jmYtrhb7Pysq2u-6gM38Hug7zUwdXmrss-4laJesWhIbR3LU5apZ3jG-koYEFqobov0uvzJB3irn2CZcpLT2Ios3XWVhVkAQhS2llq6cCNJCDY6sSre0Piciqc7cU90_TkRiFOXR2NpHY8tbiV3lFpc8iZcNRnO0kMRwTak3YMF1NIE19LHjFyuXGspk2Qu-2sC8woff8" />
+                    <span class="flex-1 font-medium">Stripe Sandbox</span>
+                  </label>
+                </div>
+                <div
+                  class="px-4 mt-4 flex items-center justify-start gap-2 text-sm text-[#8d855e] dark:text-background-light/60">
+                  <span class="material-symbols-outlined text-base">lock</span>
+                  <span>Secure SSL encrypted payment</span>
+                </div>
+              </section>
+            </div>
+            <!-- Right Column: Order Summary -->
+            <aside class="lg:col-span-1">
+              <div
+                class="sticky top-8 bg-white dark:bg-background-dark/20 rounded-xl border border-[#e7e4da] dark:border-background-dark/50 p-6 flex flex-col gap-6">
+                <h3 class="text-[#181710] dark:text-white text-xl font-bold">Order Summary</h3>
+                <div class="flex flex-col gap-4 border-b border-[#e7e4da] dark:border-background-dark/50 pb-4">
+                  <div class="flex items-start justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                      <div class="w-16 h-16 rounded-lg bg-[#f5f4f0] dark:bg-background-dark/50 overflow-hidden">
+                        <img class="w-full h-full object-contain" data-alt="Graphic Card"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuLBDZ0_yIrEqZ4X7vF1Thm_a8dADWh0tkuckU33hJBWHsYLkrk_jwNZKL-2Et30f32mOXfGUstE3_F9IqF-XC9YceyTlquW-FWdrdkwC61O_eYLK1L8NlFZx96CDchiBorOnSdPQiOQAGqXhYN9K6-k6twmypV6jsW50L8W1LwOWKCcAchrQ6pFSekZ4UtWxBISgvsneDlDhWBjzOtEgNyr9R_xPVhI-x8cBjKLdWJnKEDPrWqXSu76piC2zyRYAm4UirozRPNJs" />
+                      </div>
+                      <div>
+                        <p class="font-medium text-[#181710] dark:text-white">AeroGlide RTX 4090</p>
+                        <p class="text-sm text-[#8d855e] dark:text-background-light/60">Qty: 1</p>
+                      </div>
+                    </div>
+                    <p class="font-medium whitespace-nowrap text-[#181710] dark:text-white">$1,599.00</p>
+                  </div>
+                  <div class="flex items-start justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                      <div class="w-16 h-16 rounded-lg bg-[#f5f4f0] dark:bg-background-dark/50 overflow-hidden">
+                        <img class="w-full h-full object-contain p-2" data-alt="RAM Stick"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUwMl8LnkN9hhK7w5AN3M8J_JmpYT4CdDak-TdTBY_8L-u0L2R76eQP23j677n5KEpUIPEam4y7Jk4VI4G7ztzeTlaAdogspK_iyOfnENWU0B-Ht7R8zFjU7m6Qe_LSLrrWyav1rGP6mKY5VTl9Xp3bmPHZto3I-MqqjmEBn8uul-B4KysLfv6QZMyk7gxU_W4b6AKBRDp27ZE4rOUt0wb5A3aZqsA9-KOn1ebvz0IGLXFQtzJcMK6Jk-wkC3R8E22621e168Vpmg" />
+                      </div>
+                      <div>
+                        <p class="font-medium text-[#181710] dark:text-white">Vengeance DDR5 32GB</p>
+                        <p class="text-sm text-[#8d855e] dark:text-background-light/60">Qty: 2</p>
+                      </div>
+                    </div>
+                    <p class="font-medium whitespace-nowrap text-[#181710] dark:text-white">$258.00</p>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-3">
+                  <p class="text-[#181710] dark:text-white font-medium">Promo Code</p>
+                  <div class="flex gap-2">
+                    <input
+                      class="form-input flex-grow w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e7e4da] dark:border-background-dark/50 bg-white dark:bg-background-dark/20 h-12 placeholder:text-[#8d855e] dark:placeholder:text-background-light/40 px-4 text-base font-normal"
+                      placeholder="Enter code" value="" />
+                    <button
+                      class="px-5 h-12 rounded-lg bg-[#212121] dark:bg-background-light text-white dark:text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">Apply</button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2 border-b border-[#e7e4da] dark:border-background-dark/50 pb-4">
+                  <div class="flex justify-between text-[#8d855e] dark:text-background-light/80">
+                    <span>Subtotal</span>
+                    <span>$1,857.00</span>
+                  </div>
+                  <div class="flex justify-between text-[#8d855e] dark:text-background-light/80">
+                    <span>Shipping</span>
+                    <span>$15.00</span>
+                  </div>
+                  <div class="flex justify-between text-[#8d855e] dark:text-background-light/80">
+                    <span>Taxes</span>
+                    <span>$148.56</span>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center">
+                  <p class="text-lg font-bold text-[#181710] dark:text-white">Total</p>
+                  <p class="text-2xl font-black tracking-tight text-[#181710] dark:text-white">$2,020.56</p>
+                </div>
+                <button
+                  class="w-full h-14 rounded-xl bg-primary text-[#212121] text-base font-bold flex items-center justify-center gap-2 hover:brightness-95 transition-all disabled:opacity-50 disabled:cursor-not-allowed">
+                  <span>Confirm &amp; Pay</span>
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="w-full border-t border-[#e7e4da] dark:border-background-dark/50 mt-16">
+      <div
+        class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-[#8d855e] dark:text-background-light/60">
+        <div class="flex justify-center gap-6">
+          <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+          <a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+          <a class="hover:text-primary transition-colors" href="#">Contact Us</a>
+        </div>
+        <p class="mt-4">© 2024 TechNest. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

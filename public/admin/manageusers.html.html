@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Manage Users - TechNest Admin</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFD700",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#1a1a1a",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#2a2a2a",
+                        "text-light-primary": "#212529",
+                        "text-dark-primary": "#f8f9fa",
+                        "text-light-secondary": "#6C757D",
+                        "text-dark-secondary": "#adb5bd",
+                        "border-light": "#dee2e6",
+                        "border-dark": "#495057",
+                        "success": "#28a745",
+                        "danger": "#dc3545",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #FFD700;
+        }
+
+        .toggle-checkbox:checked+.toggle-label {
+            background-color: #FFD700;
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-row">
+        <!-- SideNavBar -->
+        <aside
+            class="flex h-screen min-h-full flex-col justify-between bg-surface-light dark:bg-surface-dark p-4 border-r border-border-light dark:border-border-dark w-64 sticky top-0">
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-3 px-3">
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                        data-alt="TechNest company logo"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgpul4pOJRXCK5Qpw__Gy5xUfYMIwpXWFVO2DMmHCcU43f8YaU84dRdFIG1Z_F1VHTX0cv79sYpW2pSCCFb9wB60r0elxWfCxLHjTyRs54rtIoSP0U076a4T_45OJSWu4N_i_DnzIU-BxK4Ghm-VqEG5pqAEBVHoOTuBakh9THgGHzffRz-4EbSB_up1QrXEAhvMKk0qM-QtJ-ZCWNzna6BZHbKRlRFDVxsjm_YIufYobZC3Q0IAKXRYPyD8INRmIKaDUREjfJ2Hc");'>
+                    </div>
+                    <div class="flex flex-col">
+                        <h1
+                            class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-normal">
+                            TechNest</h1>
+                        <p
+                            class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                            Admin Panel</p>
+                    </div>
+                </div>
+                <nav class="flex flex-col gap-2">
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20"
+                        href="#">
+                        <span class="material-symbols-outlined">dashboard</span>
+                        <p class="text-sm font-medium leading-normal">Dashboard</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20"
+                        href="#">
+                        <span class="material-symbols-outlined">inventory_2</span>
+                        <p class="text-sm font-medium leading-normal">Products</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20"
+                        href="#">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <p class="text-sm font-medium leading-normal">Orders</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-text-light-primary dark:text-text-dark-primary"
+                        href="#">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+                        <p class="text-sm font-bold leading-normal">Users</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20"
+                        href="#">
+                        <span class="material-symbols-outlined">settings</span>
+                        <p class="text-sm font-medium leading-normal">Settings</p>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="flex-1 p-8">
+            <div class="flex flex-col max-w-7xl mx-auto gap-6">
+                <!-- PageHeading -->
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <p
+                        class="text-text-light-primary dark:text-text-dark-primary text-4xl font-black leading-tight tracking-tight">
+                        Manage Users</p>
+                    <button
+                        class="flex items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light-primary text-sm font-bold leading-normal tracking-[0.015em]">
+                        <span class="material-symbols-outlined">add</span>
+                        <span class="truncate">Add New User</span>
+                    </button>
+                </div>
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-light dark:border-border-dark">
+                    <!-- SearchBar and Actions -->
+                    <div
+                        class="p-4 flex flex-wrap items-center justify-between gap-4 border-b border-border-light dark:border-border-dark">
+                        <label class="flex flex-col h-12 w-full max-w-md">
+                            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                                <div
+                                    class="text-text-light-secondary dark:text-text-dark-secondary flex bg-background-light dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg border border-border-light dark:border-border-dark border-r-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </div>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light-primary dark:text-text-dark-primary focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark h-full placeholder:text-text-light-secondary dark:placeholder:text-text-dark-secondary px-4 rounded-l-none border-l-0 text-base font-normal leading-normal"
+                                    placeholder="Search by name or email..." value="" />
+                            </div>
+                        </label>
+                        <button
+                            class="flex items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-danger/10 text-danger text-sm font-bold leading-normal tracking-[0.015em] opacity-50 cursor-not-allowed"
+                            disabled="">
+                            <span class="material-symbols-outlined">delete</span>
+                            <span class="truncate">Delete Selected</span>
+                        </button>
+                    </div>
+                    <!-- Table -->
+                    <div class="@container overflow-x-auto">
+                        <table class="w-full">
+                            <thead class="bg-background-light dark:bg-background-dark">
+                                <tr class="border-b border-border-light dark:border-border-dark">
+                                    <th class="px-4 py-3 w-16 text-left">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded border-border-light dark:border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-offset-0 focus:ring-primary/50"
+                                            type="checkbox" />
+                                    </th>
+                                    <th
+                                        class="px-4 py-3 text-left text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">
+                                        User</th>
+                                    <th
+                                        class="px-4 py-3 text-left text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">
+                                        Email</th>
+                                    <th
+                                        class="px-4 py-3 text-left text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">
+                                        Role</th>
+                                    <th
+                                        class="px-4 py-3 text-left text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">
+                                        Status</th>
+                                    <th
+                                        class="px-4 py-3 text-left text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">
+                                        Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-border-light dark:border-border-dark hover:bg-primary/10">
+                                    <td class="h-[72px] px-4 py-2">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded border-border-light dark:border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-offset-0 focus:ring-primary/50"
+                                            type="checkbox" />
+                                    </td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-primary dark:text-text-dark-primary text-sm font-normal leading-normal">
+                                        Alex Johnson</td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                                        alex.j@example.com</td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <span
+                                            class="inline-flex items-center justify-center rounded-full h-8 px-4 bg-primary/20 text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Admin</span>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <label class="flex items-center cursor-pointer" for="toggle1">
+                                            <div class="relative">
+                                                <input checked="" class="sr-only toggle-checkbox" id="toggle1"
+                                                    type="checkbox" />
+                                                <div
+                                                    class="block bg-border-light dark:bg-border-dark w-12 h-6 rounded-full toggle-label">
+                                                </div>
+                                                <div
+                                                    class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform">
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <div class="flex items-center gap-2">
+                                            <button
+                                                class="p-2 rounded-lg hover:bg-primary/20 text-text-light-secondary dark:text-text-dark-secondary"><span
+                                                    class="material-symbols-outlined">edit</span></button>
+                                            <button class="p-2 rounded-lg hover:bg-danger/10 text-danger"><span
+                                                    class="material-symbols-outlined">delete</span></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-border-light dark:border-border-dark hover:bg-primary/10">
+                                    <td class="h-[72px] px-4 py-2">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded border-border-light dark:border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-offset-0 focus:ring-primary/50"
+                                            type="checkbox" />
+                                    </td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-primary dark:text-text-dark-primary text-sm font-normal leading-normal">
+                                        Maria Garcia</td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                                        maria.g@example.com</td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <span
+                                            class="inline-flex items-center justify-center rounded-full h-8 px-4 bg-gray-200 dark:bg-gray-700 text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Customer</span>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <label class="flex items-center cursor-pointer" for="toggle2">
+                                            <div class="relative">
+                                                <input checked="" class="sr-only toggle-checkbox" id="toggle2"
+                                                    type="checkbox" />
+                                                <div
+                                                    class="block bg-border-light dark:bg-border-dark w-12 h-6 rounded-full toggle-label">
+                                                </div>
+                                                <div
+                                                    class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform">
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <div class="flex items-center gap-2">
+                                            <button
+                                                class="p-2 rounded-lg hover:bg-primary/20 text-text-light-secondary dark:text-text-dark-secondary"><span
+                                                    class="material-symbols-outlined">edit</span></button>
+                                            <button class="p-2 rounded-lg hover:bg-danger/10 text-danger"><span
+                                                    class="material-symbols-outlined">delete</span></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-border-light dark:border-border-dark hover:bg-primary/10">
+                                    <td class="h-[72px] px-4 py-2">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded border-border-light dark:border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-offset-0 focus:ring-primary/50"
+                                            type="checkbox" />
+                                    </td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-primary dark:text-text-dark-primary text-sm font-normal leading-normal">
+                                        James Smith</td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                                        james.s@example.com</td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <span
+                                            class="inline-flex items-center justify-center rounded-full h-8 px-4 bg-gray-200 dark:bg-gray-700 text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Customer</span>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <label class="flex items-center cursor-pointer" for="toggle3">
+                                            <div class="relative">
+                                                <input class="sr-only toggle-checkbox" id="toggle3" type="checkbox" />
+                                                <div
+                                                    class="block bg-border-light dark:bg-border-dark w-12 h-6 rounded-full toggle-label">
+                                                </div>
+                                                <div
+                                                    class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform">
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <div class="flex items-center gap-2">
+                                            <button
+                                                class="p-2 rounded-lg hover:bg-primary/20 text-text-light-secondary dark:text-text-dark-secondary"><span
+                                                    class="material-symbols-outlined">edit</span></button>
+                                            <button class="p-2 rounded-lg hover:bg-danger/10 text-danger"><span
+                                                    class="material-symbols-outlined">delete</span></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-border-light dark:border-border-dark hover:bg-primary/10">
+                                    <td class="h-[72px] px-4 py-2">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded border-border-light dark:border-border-dark bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-offset-0 focus:ring-primary/50"
+                                            type="checkbox" />
+                                    </td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-primary dark:text-text-dark-primary text-sm font-normal leading-normal">
+                                        Patricia Williams</td>
+                                    <td
+                                        class="h-[72px] px-4 py-2 text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                                        patricia.w@example.com</td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <span
+                                            class="inline-flex items-center justify-center rounded-full h-8 px-4 bg-gray-200 dark:bg-gray-700 text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Customer</span>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <label class="flex items-center cursor-pointer" for="toggle4">
+                                            <div class="relative">
+                                                <input checked="" class="sr-only toggle-checkbox" id="toggle4"
+                                                    type="checkbox" />
+                                                <div
+                                                    class="block bg-border-light dark:bg-border-dark w-12 h-6 rounded-full toggle-label">
+                                                </div>
+                                                <div
+                                                    class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform">
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td class="h-[72px] px-4 py-2">
+                                        <div class="flex items-center gap-2">
+                                            <button
+                                                class="p-2 rounded-lg hover:bg-primary/20 text-text-light-secondary dark:text-text-dark-secondary"><span
+                                                    class="material-symbols-outlined">edit</span></button>
+                                            <button class="p-2 rounded-lg hover:bg-danger/10 text-danger"><span
+                                                    class="material-symbols-outlined">delete</span></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="p-4 flex flex-wrap items-center justify-between gap-4">
+                        <p
+                            class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">
+                            Showing 1 to 10 of 150 users</p>
+                        <div class="flex items-center gap-2">
+                            <button
+                                class="flex items-center justify-center rounded-lg h-10 px-4 border border-border-light dark:border-border-dark text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Previous</button>
+                            <button
+                                class="flex items-center justify-center rounded-lg h-10 px-4 border border-border-light dark:border-border-dark text-text-light-primary dark:text-text-dark-primary text-sm font-medium">Next</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <style>
+        .toggle-checkbox:checked+.toggle-label {
+            background-color: #FFD700;
+        }
+
+        .toggle-checkbox:checked+.toggle-label+.dot {
+            transform: translateX(1.5rem);
+        }
+    </style>
+</body>
+
+</html>

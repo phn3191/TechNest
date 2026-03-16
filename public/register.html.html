@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Create Your Account - TechNest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ffd400",
+            "background-light": "#f8f8f5",
+            "background-dark": "#23200f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181710] dark:text-gray-200">
+  <div class="relative flex min-h-screen w-full flex-col items-center justify-center p-4">
+    <header
+      class="absolute top-0 left-0 right-0 flex items-center justify-between whitespace-nowrap p-6 lg:px-10 lg:py-5">
+      <div class="flex items-center gap-3 text-[#181710] dark:text-white">
+        <div class="size-6 text-primary">
+          <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+              fill="currentColor"></path>
+          </svg>
+        </div>
+        <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+      </div>
+    </header>
+    <main class="w-full max-w-md space-y-8 py-16">
+      <div class="text-center">
+        <h1 class="text-4xl font-black leading-tight tracking-[-0.033em] text-[#181710] dark:text-white">Create Your
+          Account</h1>
+      </div>
+      <div class="space-y-6">
+        <div class="flex flex-col">
+          <label class="pb-2 text-base font-medium text-[#181710] dark:text-gray-200" for="full-name">Full Name</label>
+          <input
+            class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e7e4da] bg-white p-[15px] text-base font-normal leading-normal text-[#181710] placeholder:text-[#8d855e] focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/40 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400"
+            id="full-name" placeholder="Enter your full name" type="text" value="" />
+        </div>
+        <div class="flex flex-col">
+          <label class="pb-2 text-base font-medium text-[#181710] dark:text-gray-200" for="email">Email Address</label>
+          <input
+            class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e7e4da] bg-white p-[15px] text-base font-normal leading-normal text-[#181710] placeholder:text-[#8d855e] focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/40 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400"
+            id="email" placeholder="Enter your email address" type="email" value="" />
+        </div>
+        <div class="flex flex-col">
+          <label class="pb-2 text-base font-medium text-[#181710] dark:text-gray-200" for="password">Password</label>
+          <div class="relative flex w-full flex-1 items-stretch">
+            <input
+              class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e7e4da] bg-white p-[15px] pr-12 text-base font-normal leading-normal text-[#181710] placeholder:text-[#8d855e] focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/40 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400"
+              id="password" placeholder="Enter your password" type="password" value="" />
+            <button
+              class="absolute inset-y-0 right-0 flex cursor-pointer items-center justify-center px-4 text-[#8d855e] dark:text-gray-400">
+              <span class="material-symbols-outlined" data-icon="Eye">visibility</span>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <label class="pb-2 text-base font-medium text-[#181710] dark:text-gray-200" for="confirm-password">Confirm
+            Password</label>
+          <div class="relative flex w-full flex-1 items-stretch">
+            <input
+              class="form-input flex h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#e7e4da] bg-white p-[15px] pr-12 text-base font-normal leading-normal text-[#181710] placeholder:text-[#8d855e] focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/40 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:placeholder-gray-400"
+              id="confirm-password" placeholder="Confirm your password" type="password" value="" />
+            <button
+              class="absolute inset-y-0 right-0 flex cursor-pointer items-center justify-center px-4 text-[#8d855e] dark:text-gray-400">
+              <span class="material-symbols-outlined" data-icon="Eye">visibility</span>
+            </button>
+          </div>
+        </div>
+        <button
+          class="flex h-14 min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-base font-bold leading-normal tracking-[0.015em] text-[#181710] transition-transform hover:scale-[1.02] active:scale-[0.98]">
+          <span class="truncate">Create Account</span>
+        </button>
+      </div>
+      <div class="flex items-center justify-center gap-4">
+        <hr class="w-full border-t border-[#e7e4da] dark:border-gray-600" />
+        <span class="whitespace-nowrap text-sm text-[#8d855e] dark:text-gray-400">Or register with</span>
+        <hr class="w-full border-t border-[#e7e4da] dark:border-gray-600" />
+      </div>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <button
+          class="flex h-12 w-full items-center justify-center gap-2 rounded-lg border border-[#e7e4da] bg-white px-4 text-sm font-medium text-[#181710] transition-colors hover:bg-gray-50 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:hover:bg-white/10">
+          <img alt="VNPay logo" class="h-6 w-auto object-contain" data-alt="VNPay logo"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIgjC6kQPkPjB-dU9efVNMvFGD8KXMaLaIKcOxQj0aanRzavL7BXjM6SLsoqPgbU7OGwQBw6tN6_fvyrcp2g_3pDX6GLlnzWDf75ELLhQzFb-e1vpVXq5nyStC9XeO3XRmmTNSfI6OonZnNq-GB4Yd1iM2lVeqxtdu64dkuItF9YqSuvWBalgH-CwEYQ749tyBoyzqhd7gJfb8WHrdynaq6V1JydBnj29WoB_hpajGhiKtTECJ7h86xQvPz1xIB4dsN5mAyiy3XqY" />
+          <span>VNPay</span>
+        </button>
+        <button
+          class="flex h-12 w-full items-center justify-center gap-2 rounded-lg border border-[#e7e4da] bg-white px-4 text-sm font-medium text-[#181710] transition-colors hover:bg-gray-50 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:hover:bg-white/10">
+          <img alt="MoMo logo" class="h-6 w-auto object-contain" data-alt="MoMo logo"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiHg-zJG3o_CJk8fjHtDtwVsLMT0pvYGlakN77h9EmKv6sTVfUY_Yv34ZLFF7PHjjjvC0gtrcBcK6bKPbWoQZ2WpVLMp6C7wBqEhNfUOkUGHrWA1-ldkHdNlhzXmpkIdz6YD1FTeDW0Gx35etsi-Fw3kEF4qIDqzXDAYIPMbsCnso94hxxJIR1YJKd-m-JuSl5PQsO_DXfyUsC6T6yrXGSIn3_UoJqOv_FPdW7OQVnhwwWEcbBSGX4wc1JvkWDIykjRrV5yKAkkv4" />
+          <span>MoMo</span>
+        </button>
+        <button
+          class="flex h-12 w-full items-center justify-center gap-2 rounded-lg border border-[#e7e4da] bg-white px-4 text-sm font-medium text-[#181710] transition-colors hover:bg-gray-50 dark:border-gray-600 dark:bg-background-dark dark:text-white dark:hover:bg-white/10">
+          <img alt="Stripe logo" class="h-6 w-auto object-contain" data-alt="Stripe logo"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfoRROU_LsLEkqfFFbXjRzC-rbYoPd-eGyiwQl95wVbMmFLFuL6xT2coIbr0ddMUdgstJOyN9c8186yAeqQBTXQznc87UHe66hM6pU8gwAwu2MXN_SVjcGgjyXBnRfzX0CLv8bO-MCBWm_2IStQ-U0C9ErYRNP7rXs916KWeSgbJmIjNS2f-L0fer0EgyeXhjPw-1bq6_glW9dZigAqXS0LHXhIpzGJAUw4DOIj0kkXOP6-k1sAbRlGdkoSnBYDO9_wdwWZ0ML9zs" />
+          <span>Stripe</span>
+        </button>
+      </div>
+      <div class="text-center">
+        <p class="text-base text-[#8d855e] dark:text-gray-400">
+          Already have an account?
+          <a class="font-medium text-[#181710] underline decoration-primary/50 decoration-2 underline-offset-2 transition-colors hover:decoration-primary dark:text-white"
+            href="#">Log in</a>
+        </p>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

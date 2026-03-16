@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TechNest - Trạng Thái Thanh Toán</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ffd400",
+              "background-light": "#f8f8f5",
+              "background-dark": "#231f0f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-[#181711] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Payment Status Notifications</p>
+<p class="text-[#8c845f] dark:text-gray-400 text-base font-normal leading-normal">A showcase of toast notifications for different payment outcomes.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Toast Notifications Container -->
+<div class="absolute top-6 right-6 flex flex-col gap-4 w-full max-w-sm">
+<!-- Success Toast -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800 p-4 min-h-14 justify-between rounded-lg shadow-lg w-full">
+<div class="flex items-center gap-4">
+<div class="text-green-500 dark:text-green-400 flex items-center justify-center shrink-0 size-10">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<p class="text-green-600 dark:text-green-400 text-base font-medium leading-normal flex-1 truncate">Thanh toán thành công</p>
+</div>
+<div class="shrink-0">
+<button aria-label="Close notification" class="text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-white flex size-7 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+</button>
+</div>
+</div>
+<!-- Failure Toast -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800 p-4 min-h-[72px] justify-between rounded-lg shadow-lg w-full">
+<div class="flex items-center gap-4">
+<div class="text-red-500 dark:text-red-400 flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined">cancel</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-red-600 dark:text-red-400 text-base font-medium leading-normal line-clamp-1">Thanh toán thất bại</p>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal line-clamp-2">Vui lòng thử lại.</p>
+</div>
+</div>
+<div class="shrink-0 self-start mt-1">
+<button aria-label="Close notification" class="text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-white flex size-7 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+</button>
+</div>
+</div>
+<!-- Warning Toast -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800 p-4 min-h-[72px] justify-between rounded-lg shadow-lg w-full">
+<div class="flex items-center gap-4">
+<div class="text-yellow-500 dark:text-yellow-400 flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-yellow-600 dark:text-yellow-400 text-base font-medium leading-normal line-clamp-1">Không thể kết nối</p>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal line-clamp-2">Vui lòng thử lại sau.</p>
+</div>
+</div>
+<div class="shrink-0 self-start mt-1">
+<button aria-label="Close notification" class="text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-white flex size-7 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

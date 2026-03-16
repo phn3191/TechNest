@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TechNest - NVIDIA GeForce RTX 4090 Founders Edition</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd400",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23200f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        body {
+            @apply font-display bg-background-light dark:bg-background-dark text-[#212529] dark:text-background-light;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <!-- TopNavBar Component -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-solid border-black/10 dark:border-white/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+            <div class="container mx-auto px-4">
+                <div class="flex items-center justify-between whitespace-nowrap py-3">
+                    <div class="flex items-center gap-8">
+                        <div class="flex items-center gap-2 text-[#181710] dark:text-white">
+                            <span class="material-symbols-outlined text-primary text-3xl">hub</span>
+                            <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+                        </div>
+                    </div>
+                    <nav class="hidden md:flex flex-1 justify-center gap-8">
+                        <a class="text-[#181710] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors"
+                            href="#">Components</a>
+                        <a class="text-[#181710] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors"
+                            href="#">Accessories</a>
+                        <a class="text-[#181710] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors"
+                            href="#">Deals</a>
+                        <a class="text-[#181710] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors"
+                            href="#">Support</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+                            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                                <div
+                                    class="text-[#8d855e] flex border-none bg-black/5 dark:bg-white/10 items-center justify-center pl-3 rounded-l-lg border-r-0">
+                                    <span class="material-symbols-outlined">search</span>
+                                </div>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181710] dark:text-white focus:outline-0 focus:ring-0 border-none bg-black/5 dark:bg-white/10 focus:border-none h-full placeholder:text-[#8d855e] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                                    placeholder="Search" value="" />
+                            </div>
+                        </label>
+                        <div class="flex gap-2">
+                            <button
+                                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-black/5 dark:bg-white/10 text-[#181710] dark:text-white hover:bg-black/10 dark:hover:bg-white/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 transition-colors">
+                                <span class="material-symbols-outlined text-xl">person</span>
+                            </button>
+                            <button
+                                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-black/5 dark:bg-white/10 text-[#181710] dark:text-white hover:bg-black/10 dark:hover:bg-white/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 transition-colors">
+                                <span class="material-symbols-outlined text-xl">shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="layout-container flex h-full grow flex-col">
+            <div class="container mx-auto px-4 py-8">
+                <div class="layout-content-container flex flex-col w-full flex-1">
+                    <!-- Breadcrumbs Component -->
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <a class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary"
+                            href="#">Home</a>
+                        <span class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <a class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary"
+                            href="#">Components</a>
+                        <span class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <a class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary"
+                            href="#">GPUs</a>
+                        <span class="text-[#6C757D] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+                        <span class="text-[#212529] dark:text-white text-sm font-medium leading-normal">NVIDIA GeForce
+                            RTX 4090</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                        <!-- Left Column: Image Gallery -->
+                        <div class="flex flex-col gap-4">
+                            <!-- HeaderImage Component (Main Image) -->
+                            <div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-xl min-h-80 lg:min-h-[480px] shadow-sm bg-white dark:bg-background-dark"
+                                data-alt="NVIDIA GeForce RTX 4090 Founders Edition graphics card on a clean background"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbkp15ODUZKoQiTClt9odt1HN70NcsMnNYXkBwuhaIQRNUK9AXP7Fy61Sz82kyXsncvgw3dJrX0u45ls8u475dR8DVf-8M_6n48opFH9mT00XHqkH3uWaFOB9Wtj8els1B5Y1uU931R6wl2IeH_dls-n8DcypqD5oiXxBT2PBdSedC_Nm79OGgrgGnfSCqZb9UwZgTHuCx8klJECqHGuEQDkDAIqkT4tLikdnrYBUtuxVaWWZec7o4o9aqNMMD7AEh3FXaTY49_No");'>
+                            </div>
+                            <!-- ImageGrid Component (Thumbnails) -->
+                            <div class="grid grid-cols-[repeat(auto-fit,minmax(80px,1fr))] gap-3">
+                                <div class="flex flex-col gap-3">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg ring-2 ring-primary cursor-pointer"
+                                        data-alt="Side view of the RTX 4090"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0PUgW7PUmq61wscxzq00Unfl501Wo4yLqvG1Kitaf_R6OHZri1CqZKl9n1tEqQPl2g5UN2ytMdgiG72ycvHwMqGXNA_t4oNCEJ5sszkjv0RuALUaDvbVOyqe3HWAURXXszHDmsLxygllfyrPc542hhKda2sOaLmbspnLYnB6ZemhxxZ8osurb9S2Afu2ZkFFZopovn4hZiUtKxWeZKz7SywOGW_MaZxlTO6srr16lkWTU2WllwmhEXQFL1mnRP9ZOFCeDakSLDBY");'>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-3">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 cursor-pointer transition-opacity"
+                                        data-alt="Close-up of the RTX 4090 fans"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBXvQU9r85kjv6_JBzKT3UUAAH75x0Pt1nrk38zQozL17y45odO2tIYg4mFOPq3N1vllkVMHEP6NgLt2ciMhMHOYSChn4JkvXaINgTVVD-5bXNN2_GunPg8xxROeytogn43dzyLWEvfRMsGg7I7T8Ft3mM1T27fmHR3SPPhC_KPeS-ijJ9kia4YFBpjh-Y6MDSX1kFsTGhpUJRV_q3cl4TJCsCicUvXQGt46TFNPUr4EIIEQf9ZdgA7L8hpp1112_XNsz03UJQVJjE");'>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-3">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 cursor-pointer transition-opacity"
+                                        data-alt="RTX 4090 ports view"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASl2gtHlC89-UI5xSOTUGox72tsPWLibum1wqzcDmiH1YDF5NCT7uR8CDcWWcm9gsjHi438XpBJiuKgvfLLQBO6ghoJlH0wWy4NKozoBrXfWPEIMfJ6-yRxi9OfDCFuIqjwDu6cN6v8Zj1SxjnRxwn_ylvXVkryNQZY8WGXXXqFIiYriS2MmVAuU8P99ImI5N2_w3DrK6X0KzmqEfHDB7WyW1iXnCPnDEnov90fE0KaUj3ZgTQtuxD0bRAMApclSzH37_2xwj0LAs");'>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-3">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 cursor-pointer transition-opacity"
+                                        data-alt="RTX 4090 installed in a PC case"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFd2Xq6Fj1v8gucR_PsKTwX2KbvjedQKDd2SfOfy1rtzQ43x3KYo_vzUf4TOuETgB0ondKIRvNAOf2knrDYoP2uW8Eg99VhcF3q-gj3wMsuwr1ysp640Un1on-noyT4Uf4y1wtc9sVzPolSD3KhXrjJ2a-oYhym_q3IsmfPco9cLHNkDS_5w07JyX58XulC19fVzdp06Rw5WDI0UfPYpEkhSHNTU8Z3jsIUUXAhS5y1YJsHhj_PeiaWjBs92ikcClkkLpc5fwroDM");'>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Right Column: Product Info & Actions -->
+                        <div class="flex flex-col gap-6">
+                            <!-- PageHeading Component -->
+                            <div class="flex flex-col gap-2">
+                                <p
+                                    class="text-[#212529] dark:text-white text-3xl lg:text-4xl font-black leading-tight tracking-[-0.033em]">
+                                    NVIDIA GeForce RTX 4090 Founders Edition</p>
+                                <p class="text-green-600 dark:text-green-400 text-base font-bold leading-normal">In
+                                    Stock</p>
+                            </div>
+                            <p class="text-4xl lg:text-5xl font-black text-[#212529] dark:text-white">$1,599.00</p>
+                            <p class="text-[#6C757D] dark:text-gray-400">The NVIDIA® GeForce RTX® 4090 is the ultimate
+                                GeForce GPU. It brings an enormous leap in performance, efficiency, and AI-powered
+                                graphics. Experience ultra-high performance gaming, incredibly detailed virtual worlds,
+                                unprecedented productivity, and new ways to create.</p>
+                            <!-- Quantity Selector -->
+                            <div class="flex items-center gap-4">
+                                <label class="font-bold text-[#212529] dark:text-white" for="quantity">Quantity:</label>
+                                <div class="flex items-center rounded-lg border border-black/10 dark:border-white/10">
+                                    <button
+                                        class="flex items-center justify-center p-3 h-10 w-10 text-[#6C757D] hover:bg-black/5 dark:hover:bg-white/10 transition-colors rounded-l-md">
+                                        <span class="material-symbols-outlined text-base">remove</span>
+                                    </button>
+                                    <input
+                                        class="w-12 h-10 text-center bg-transparent border-x border-black/10 dark:border-white/10 focus:ring-0 focus:outline-none text-[#212529] dark:text-white"
+                                        id="quantity" type="text" value="1" />
+                                    <button
+                                        class="flex items-center justify-center p-3 h-10 w-10 text-[#6C757D] hover:bg-black/5 dark:hover:bg-white/10 transition-colors rounded-r-md">
+                                        <span class="material-symbols-outlined text-base">add</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- CTA Button -->
+                            <button
+                                class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary text-[#212529] gap-2 text-base font-bold leading-normal tracking-[0.015em] hover:brightness-90 transition-all shadow-lg shadow-primary/20">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Information Tabs Section -->
+                    <div class="mt-12 lg:mt-16">
+                        <div class="border-b border-black/10 dark:border-white/10">
+                            <nav aria-label="Tabs" class="flex -mb-px space-x-8">
+                                <a class="whitespace-nowrap py-4 px-1 border-b-2 font-bold text-base text-primary border-primary"
+                                    href="#">Specifications</a>
+                                <a class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base text-[#6C757D] dark:text-gray-400 border-transparent hover:text-[#212529] dark:hover:text-white hover:border-gray-300 dark:hover:border-gray-500"
+                                    href="#">Reviews (128)</a>
+                                <a class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base text-[#6C757D] dark:text-gray-400 border-transparent hover:text-[#212529] dark:hover:text-white hover:border-gray-300 dark:hover:border-gray-500"
+                                    href="#">Q&amp;A</a>
+                            </nav>
+                        </div>
+                        <!-- Specifications Content -->
+                        <div class="py-8">
+                            <h3 class="text-2xl font-bold mb-6 text-[#212529] dark:text-white">Detailed Specifications
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">GPU</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">NVIDIA GeForce RTX
+                                        4090</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">CUDA Cores</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">16384</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Boost Clock</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">2.52 GHz</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Memory Size</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">24 GB</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Memory Type</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">GDDR6X</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Power Connectors</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">1x 16-pin</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Display Outputs</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">HDMI 2.1, 3x DisplayPort
+                                        1.4a</span>
+                                </div>
+                                <div class="flex justify-between border-b border-black/5 dark:border-white/5 py-3">
+                                    <span class="text-[#6C757D] dark:text-gray-400">Dimensions</span>
+                                    <span class="font-medium text-[#212529] dark:text-white">304mm x 137mm x 61mm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer Component -->
+        <footer class="bg-black/5 dark:bg-white/5 mt-12">
+            <div class="container mx-auto px-4 py-12">
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                    <div class="col-span-2 lg:col-span-1">
+                        <div class="flex items-center gap-2 text-[#181710] dark:text-white mb-4">
+                            <span class="material-symbols-outlined text-primary text-3xl">hub</span>
+                            <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">TechNest</h2>
+                        </div>
+                        <p class="text-[#6C757D] dark:text-gray-400 text-sm">Your one-stop shop for the latest and
+                            greatest in PC components.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[#212529] dark:text-white mb-4">Shop</h4>
+                        <ul class="space-y-2">
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Components</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Accessories</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Deals</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">New
+                                    Arrivals</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[#212529] dark:text-white mb-4">Support</h4>
+                        <ul class="space-y-2">
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">Contact
+                                    Us</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Returns</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">FAQ</a>
+                            </li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Warranty</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[#212529] dark:text-white mb-4">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">About
+                                    Us</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Careers</a></li>
+                            <li><a class="text-sm text-[#6C757D] dark:text-gray-400 hover:text-primary"
+                                    href="#">Press</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[#212529] dark:text-white mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a class="text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">X</a>
+                            <a class="text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">Facebook</a>
+                            <a class="text-[#6C757D] dark:text-gray-400 hover:text-primary" href="#">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="mt-12 border-t border-black/10 dark:border-white/10 pt-6 text-center text-sm text-[#6C757D] dark:text-gray-400">
+                    <p>© 2024 TechNest. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

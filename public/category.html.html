@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TechNest - PC Components</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ffd400",
+            "background-light": "#f8f8f5",
+            "background-dark": "#23200f",
+            "text-light": "#181710",
+            "text-dark": "#e8e8e3",
+            "text-muted-light": "#8d855e",
+            "text-muted-dark": "#94948a",
+            "surface-light": "#ffffff",
+            "surface-dark": "#2c2813",
+            "border-light": "#f0f0ed",
+            "border-dark": "#3c3823",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+  <div class="relative flex min-h-screen w-full flex-col">
+    <!-- TopNavBar Component -->
+    <header
+      class="sticky top-0 z-50 flex items-center justify-center border-b border-solid border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+      <div class="flex items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 w-full max-w-7xl py-3">
+        <div class="flex items-center gap-8">
+          <div class="flex items-center gap-3 text-text-light dark:text-text-dark">
+            <div class="size-6 text-primary">
+              <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold tracking-tighter">TechNest</h2>
+          </div>
+          <nav class="hidden items-center gap-8 md:flex">
+            <a class="text-sm font-medium hover:text-primary" href="#">CPUs</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">GPUs</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">Motherboards</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">RAM</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">Storage</a>
+          </nav>
+        </div>
+        <div class="flex flex-1 items-center justify-end gap-2 sm:gap-4">
+          <label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+              <div
+                class="text-text-muted-light dark:text-text-muted-dark flex border-none bg-background-light dark:bg-surface-dark items-center justify-center pl-3 rounded-l-lg border-r-0">
+                <span class="material-symbols-outlined text-xl">search</span>
+              </div>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border-border-light dark:border-border-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 bg-background-light dark:bg-surface-dark h-full placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                placeholder="Search" value="" />
+            </div>
+          </label>
+          <button
+            class="flex md:hidden max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+            <span class="material-symbols-outlined text-2xl">search</span>
+          </button>
+          <button
+            class="hidden sm:flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+            <span class="material-symbols-outlined text-2xl">person</span>
+          </button>
+          <button
+            class="relative flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-text-light dark:text-text-dark gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+            <span class="material-symbols-outlined text-2xl">shopping_cart</span>
+            <div
+              class="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-text-light">
+              2</div>
+          </button>
+          <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image"
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEGS-A-_hgcgKqOlxOQagd-bKlK8w9IgFwsHM4p6xqn8dLDWvzsR1avs4PzLd-Ii2_q6GBe94IaaRyNuDSvvZB7uMhqbTN6HapljM9pNvt3J44nNkWkVed52P_SW19iVt6ezPuLS0zCKIXej0TKnCvoSsoSE_fgiRegCBaIN6l6renVnMEWvJ_Xzo3FDmW4MpfoW4k2TAvNmckOVR5ELtPX737I6ABAQ2PUcznoGRs4VS_Ua8GnCBJnZw4IaXqsK8cqE_QOV0WSlE");'>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <!-- PageHeading Component -->
+      <div class="flex flex-wrap justify-between gap-4 p-4 mb-6">
+        <div class="flex min-w-72 flex-col gap-2">
+          <p class="text-4xl font-black leading-tight tracking-tighter">Graphics Cards</p>
+          <p class="text-base font-normal leading-normal text-text-muted-light dark:text-text-muted-dark">Find the best
+            GPUs for your next build</p>
+        </div>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-8">
+        <!-- Filter Sidebar Component -->
+        <aside class="w-full lg:w-1/4 xl:w-1/5 space-y-6">
+          <div class="flex justify-between items-center">
+            <h3 class="text-xl font-bold">Filters</h3>
+            <button
+              class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary">Reset</button>
+          </div>
+          <!-- Price Filter -->
+          <div class="border-t border-border-light dark:border-border-dark pt-4">
+            <h4 class="font-semibold mb-3">Price Range</h4>
+            <div class="relative h-2 w-full rounded-full bg-gray-200 dark:bg-gray-700">
+              <div class="absolute h-2 rounded-full bg-primary" style="left: 10%; right: 30%;"></div>
+              <div
+                class="absolute -top-1.5 h-5 w-5 rounded-full bg-white dark:bg-gray-300 border-2 border-primary cursor-pointer"
+                style="left: 10%;"></div>
+              <div
+                class="absolute -top-1.5 h-5 w-5 rounded-full bg-white dark:bg-gray-300 border-2 border-primary cursor-pointer"
+                style="left: 70%;"></div>
+            </div>
+            <div class="flex justify-between mt-3 text-sm text-text-muted-light dark:text-text-muted-dark">
+              <span>$100</span>
+              <span>$1500</span>
+            </div>
+          </div>
+          <!-- Brand Filter -->
+          <div class="border-t border-border-light dark:border-border-dark pt-4 space-y-2">
+            <h4 class="font-semibold">Brand</h4>
+            <label class="flex items-center space-x-2"><input checked=""
+                class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox" /><span>NVIDIA
+                (48)</span></label>
+            <label class="flex items-center space-x-2"><input
+                class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox" /><span>AMD
+                (32)</span></label>
+            <label class="flex items-center space-x-2"><input checked=""
+                class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox" /><span>ASUS
+                (22)</span></label>
+            <label class="flex items-center space-x-2"><input
+                class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox" /><span>MSI
+                (18)</span></label>
+            <label class="flex items-center space-x-2"><input
+                class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox" /><span>Gigabyte
+                (15)</span></label>
+          </div>
+          <!-- Rating Filter -->
+          <div class="border-t border-border-light dark:border-border-dark pt-4 space-y-2">
+            <h4 class="font-semibold">Rating</h4>
+            <div class="flex items-center space-x-2 cursor-pointer">
+              <div class="flex text-primary"><span class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span></div>
+              <span class="text-sm">&amp; up</span>
+            </div>
+            <div class="flex items-center space-x-2 cursor-pointer">
+              <div class="flex text-primary"><span class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base text-gray-300">star</span></div>
+              <span class="text-sm">&amp; up</span>
+            </div>
+            <div class="flex items-center space-x-2 cursor-pointer">
+              <div class="flex text-primary"><span class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base">star</span><span
+                  class="material-symbols-outlined text-base text-gray-300">star</span><span
+                  class="material-symbols-outlined text-base text-gray-300">star</span></div>
+              <span class="text-sm">&amp; up</span>
+            </div>
+          </div>
+          <button
+            class="w-full flex items-center justify-center h-11 px-6 rounded-lg bg-primary text-text-light font-bold text-sm tracking-wide hover:bg-yellow-300">Apply
+            Filters</button>
+        </aside>
+        <!-- Main Content Area -->
+        <div class="w-full lg:w-3/4 xl:w-4/5">
+          <!-- Sorting and Results Bar -->
+          <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-4">
+            <!-- MetaText Component -->
+            <p class="text-sm font-normal leading-normal text-text-muted-light dark:text-text-muted-dark">Showing 12 of
+              128 results</p>
+            <!-- Sorting Chips/Dropdown Component -->
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-medium shrink-0">Sort by:</p>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark px-4">
+                <p class="text-sm font-medium leading-normal">Newest</p>
+                <span class="material-symbols-outlined text-xl">expand_more</span>
+              </button>
+            </div>
+          </div>
+          <!-- ImageGrid Component -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+            <!-- Product Card 1 -->
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4"
+                  data-alt="GeForce RTX 4090 Graphics Card"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsYrS72hnOalPZhZ36o9FTRY6ljW719Ewt8pB_SkTMkm9gdqYj9_lSwmMWkCnD7PFq5bYU4EYpY320cSNQqn3qdGz6IVn3XKnyf8hXfKBQRSpkeWbjJ8vgBJCBuBslWpGj-FjLkeDbH2f2WMrV6S69eijwwIUaJtFRmFnf3jTjFcqzWn6qKV_cf2ZSYQmYM8j4XvbQgikoyJzVie8zqgrg1P_6nOH61CzpxZB1BuUeAFXsoV0SkWR63soFBMFl9jaRhBs_yqu44hs"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+                  <span class="material-symbols-outlined text-xl">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">GeForce RTX 4090 Graphics Card</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(2,345)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal text-text-light dark:text-text-dark mb-3">$1599.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+            <!-- Other product cards, repeated for demonstration -->
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4"
+                  data-alt="Radeon RX 7900 XTX Graphics Card"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPI8t_gRq78XsTfpXsmcgBcnscCfiwHzZQ9TtCX-sNHgFGIFVeRemUb7eveTNizj9tBnk50wCWo59fkucZc6uev-NCnTp00bHLkY25Dwgi9pAqMdZoTMsynYy_AC8pbuqtrhMKk-XpxhXPTybiHw52q0Dqp7IcKimZSKxG0SA4O2whTDv6B5Njsljc6SH8WOZWOgTyw5tt32CE6CQzCg13eBztRSHWerDkCa8UqPNl-MVRnbiEPnewKGb1K4p9i4HnY0o7wfoQcc0"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity"><span
+                    class="material-symbols-outlined text-xl">favorite</span></button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">Radeon RX 7900 XTX Graphics Card</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base text-gray-300">star</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(1,102)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal mb-3">$999.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4"
+                  data-alt="GeForce RTX 4070 Ti SUPER"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDBHIXQJmZtieeThJ_pRoUDuVPblQjhYZeYuihVNVXp4UlZqnAgwAXIet84bU9unXnL1G9irQlpJoJzCgmgQap3faJS1zUP-AfMOrOteDdgtpx2pmVSpcFrww44g6gv_DN3TnM9PfQ_u_F_kPL92ElcavB_eFeS2uspSVz_qCzD4TOtRyNe38CW4p0fkGUiqOA8_ck6h2wi9FU-aswfMPqib4h5UNB-k5JC-C_W4g8q5Bz4lysxAkctIBgkQjcWutTLdoaVXpQNs8"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity"><span
+                    class="material-symbols-outlined text-xl">favorite</span></button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">GeForce RTX 4070 Ti SUPER</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(1,543)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal mb-3">$799.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4" data-alt="ASUS ROG Strix RTX 4080"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLdGygnCotxhW6pQd8o1F0SLVX6emgRWR8qvPTicTGfAoLubowiKagZ15iWkgLr7NQZuTjjW3lwJNJwpqUrCoEvwPvP-JwPRXg1kJ5hT-w2EREqnvFqQx6goGW2J4B8_Z_Ih22kR9n6qzidKoz9sVCW_G1xzw19qaRrYjjDMg-rnQi7NmlRAp1YnxCPwe91DveHE_87LSjo2NoTRY-Zr9HTWLaAetHz-1xHu1-LjTDP1_H63YLF6rLh5KBdPRcHJW9qdElTTKFwWo"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity"><span
+                    class="material-symbols-outlined text-xl">favorite</span></button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">ASUS ROG Strix RTX 4080</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star_half</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(976)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal mb-3">$1199.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4"
+                  data-alt="MSI Gaming X Trio RTX 4070"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9_kyXCQYORrfCZORsSlVZE2RGTVmzx4Onz8VUFYhs7lbtnvS5VLx7AEHVcC08yXyrLwHnljg0s7HbWsX8cd2lfdOmXL2dllkZgltOcNcJt0tQJeed9zG11d13utA9N5X4CmtRhtvLOqeSRsZnhCcze94i3rRCZ-bqa5Nl979qEUzk12MVwpSVpRDx78qUhZ4Fmv5g1CSAltEJs8e7fHWCBIqJqh0O4IaXBVaq4CArfROaPEyRKjNUiUnS3x83Imu0uQl9QWkK5w0"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity"><span
+                    class="material-symbols-outlined text-xl">favorite</span></button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">MSI Gaming X Trio RTX 4070</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base text-gray-300">star</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(2,112)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal mb-3">$649.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+            <div
+              class="group flex flex-col rounded-xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div class="relative">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover p-4"
+                  data-alt="Gigabyte AORUS Master RTX 4090"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAdBhmAuqlU-7x-byphoO7T0CywWqOsUK89b3njWo11nDprJrGEEMvhQIBc606MYzSnrnMWWdEgey8tdY6TWBdiSB5-YuWU3Xphj87_w5fv1YSMmAnNletsXSVSkMIcokMfQUTRFosySZCN4kstUa2mR3aCiY2f-dHgOGBr4gaf9wh0mDFdUnV4RYry4V75ANWkPHeTV0Z5jfukLoDUCBgLMlILbai3wJpZszjOMw8ujPizMepazs8koX8fAm6fPQDKcRMoK0IsNkA"); background-color: #f8f8f8;'>
+                </div>
+                <button
+                  class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 dark:bg-black/50 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity"><span
+                    class="material-symbols-outlined text-xl">favorite</span></button>
+              </div>
+              <div class="p-4 flex flex-col flex-grow">
+                <p class="text-base font-semibold leading-normal flex-grow">Gigabyte AORUS Master RTX 4090</p>
+                <div class="flex items-center text-sm text-primary my-1">
+                  <span class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span><span
+                    class="material-symbols-outlined text-base">star</span>
+                  <span class="text-text-muted-light dark:text-text-muted-dark ml-1">(1,833)</span>
+                </div>
+                <p class="text-lg font-bold leading-normal mb-3">$1799.99</p>
+                <button
+                  class="w-full flex items-center justify-center h-10 px-4 rounded-lg bg-primary/20 text-primary font-bold text-sm tracking-wide hover:bg-primary hover:text-text-light transition-colors">Add
+                  to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Pagination Component -->
+          <div class="mt-12 flex justify-center">
+            <nav aria-label="Pagination" class="flex items-center gap-2">
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-border-light dark:border-border-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary"
+                href="#">
+                <span class="material-symbols-outlined text-xl">chevron_left</span>
+              </a>
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-primary text-text-light dark:text-text-dark bg-primary"
+                href="#">1</a>
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-border-light dark:border-border-dark hover:border-primary hover:text-primary"
+                href="#">2</a>
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-border-light dark:border-border-dark hover:border-primary hover:text-primary"
+                href="#">3</a>
+              <span class="flex h-9 w-9 items-center justify-center rounded-lg">...</span>
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-border-light dark:border-border-dark hover:border-primary hover:text-primary"
+                href="#">11</a>
+              <a class="flex h-9 w-9 items-center justify-center rounded-lg border border-border-light dark:border-border-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary"
+                href="#">
+                <span class="material-symbols-outlined text-xl">chevron_right</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+     <footer class="bg-[#1A1A1A] text-neutral mt-10">
+                <div class="w-full max-w-7xl px-4 sm:px-8 lg:px-10 mx-auto py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-white text-lg font-bold">TechNest</h2>
+                            </div>
+                            <p class="text-sm text-neutral/70">Your one-stop shop for high-performance PC components and
+                                accessories.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">About Us</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Contact</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Blog</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Careers</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Customer Service</h3>
+                            <ul class="space-y-2">
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">FAQs</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Shipping Policy</a>
+                                </li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Returns &amp;
+                                        Refunds</a></li>
+                                <li><a class="text-sm text-neutral/70 hover:text-primary" href="#">Privacy Policy</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white mb-4">Follow Us</h3>
+                            <div class="flex gap-4">
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path
+                                            d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                                        </path>
+                                    </svg></a>
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path clip-rule="evenodd"
+                                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                            fill-rule="evenodd"></path>
+                                    </svg></a>
+                                <a class="text-neutral/70 hover:text-primary" href="#"><svg aria-hidden="true"
+                                        class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24">
+                                        <path clip-rule="evenodd"
+                                            d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zM12 7.177a4.823 4.823 0 100 9.646 4.823 4.823 0 000-9.646zm0 7.924a3.102 3.102 0 110-6.204 3.102 3.102 0 010 6.204zM16.949 5.345a1.238 1.238 0 10-2.475.001 1.238 1.238 0 002.475-.001z"
+                                            fill-rule="evenodd"></path>
+                                    </svg></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-t border-neutral/20 mt-8 pt-6 text-center text-sm text-neutral/50">
+                        <p>© 2024 TechNest. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </footer>
+  </div>
+</body>
+
+</html>

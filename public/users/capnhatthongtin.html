@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thông tin cá nhân</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9d006",
+              "background-light": "#f8f8f5",
+              "background-dark": "#231f0f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden font-display">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 sm:py-10 md:py-20 px-4">
+<div class="layout-content-container flex flex-col w-full max-w-[560px] flex-1">
+<div class="flex flex-col gap-8">
+<div class="flex flex-wrap justify-between gap-3 px-4">
+<p class="text-[#181711] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Thông tin cá nhân</p>
+</div>
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpeDqiokrxXtwSilIK5JFWvdnzUMgK7IdxIYUrWRmK_M1cuxY0I2xcqGvwpm2gTIVcgnJLNbzAhiOQ2K-QvnrBzSyY9lrppCY46VuVpw35MAYJwHOKi8JogkLFP-NhUbPHLByicdXoPcHDYceE39Q7B2zgBgFLRw-jlnm8TLoH5-McIliysokzdgplYvZV4B-p7MVD5AZ8vAyO3KAhrZybtDQAPF-2ph48bGJGIZkjIsT2ZPwwFANrARgAD8V59BYXvTvh5vIEiIU");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[#181711] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Lê Huỳnh Đức</p>
+<p class="text-[#8c845f] dark:text-gray-400 text-base font-normal leading-normal text-center">lehuynhduc@email.com</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f5f4f0] dark:bg-gray-700 text-[#181711] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+<span class="truncate">Thay đổi ảnh đại diện</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col w-full items-center gap-4 px-4">
+<label class="flex flex-col w-full">
+<p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Họ và tên</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-600 bg-white dark:bg-gray-800 h-14 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" value="Lê Huỳnh Đức"/>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#8c845f] dark:text-gray-400 focus:outline-0 focus:ring-0 border border-[#e6e4db] dark:border-gray-600 bg-background-light dark:bg-gray-900 h-14 p-[15px] text-base font-normal leading-normal cursor-not-allowed" disabled="" value="lehuynhduc@email.com"/>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Số điện thoại</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-600 bg-white dark:bg-gray-800 h-14 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" value="0905123456"/>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-[#181711] dark:text-white text-base font-medium leading-normal pb-2">Ngày sinh <span class="text-[#8c845f] dark:text-gray-400 font-normal">(không bắt buộc)</span></p>
+<div class="relative w-full">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181711] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6e4db] dark:border-gray-600 bg-white dark:bg-gray-800 h-14 placeholder:text-[#8c845f] dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" type="date" value="1995-08-15"/>
+</div>
+</label>
+</div>
+</div>
+<div class="flex w-full items-center justify-center p-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-primary text-[#181711] text-base font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] hover:bg-yellow-400 transition-colors">
+<span class="truncate">Lưu thay đổi</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
